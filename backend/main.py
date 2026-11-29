@@ -2,12 +2,16 @@ import os
 import json
 import time
 import random
+import urllib.parse
+import urllib.request
 from urllib.parse import urlparse, parse_qs
 
 import numpy as np
 from dotenv import load_dotenv
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, Header, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
 from google import genai
+from pydantic import BaseModel
 from sentence_transformers import SentenceTransformer
 from youtube_transcript_api import YouTubeTranscriptApi
 
@@ -25,6 +29,14 @@ gemini_client = genai.Client(api_key=GEMINI_API_KEY)
 
 app = FastAPI(title="Smart Video Learning Assistant API")
 
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
 # Initialize the database (creates tables if they don't exist)
 db.init_db()
 
@@ -36,6 +48,26 @@ print("Model loaded successfully!")
 VALID_DIFFICULTIES = ("easy", "medium", "hard", "mixed")
 
 
+class SignupRequest(BaseModel):
+    name: str
+    email: str
+    password: str
+
+
+class LoginRequest(BaseModel):
+    email: str
+    password: str
+
+
+def resolve_user(x_user_id: int | None):
+    if x_user_id is None:
+        raise HTTPException(status_code=401, detail="Please sign up or log in first.")
+    user = db.get_user_by_id(x_user_id)
+    if not user:
+        raise HTTPException(status_code=401, detail="Invalid user session. Please log in again.")
+    return user
+
+
 @app.get("/")
 def read_root():
     return {"status": "Backend is running!", "message": "Smart Video Learning Assistant API"}
@@ -44,6 +76,30 @@ def read_root():
 @app.get("/health")
 def health_check():
     return {"status": "healthy"}
+
+
+@app.post("/auth/signup")
+def auth_signup(payload: SignupRequest):
+    if len(payload.name.strip()) < 2 or "@" not in payload.email or len(payload.password) < 4:
+        raise HTTPException(
+            status_code=400,
+            detail="Provide valid name, email, and password (min 4 chars).",
+        )
+    created = db.create_user(payload.name, payload.email, payload.password)
+    if not created:
+        raise HTTPException(
+            status_code=409,
+            detail="Account already exists with this email. Please log in.",
+        )
+    return {"user": created}
+
+
+@app.post("/auth/login")
+def auth_login(payload: LoginRequest):
+    user = db.authenticate_user(payload.email, payload.password)
+    if not user:
+        raise HTTPException(status_code=401, detail="Invalid email or password.")
+    return {"user": user}
 
 
 # ---------------------------------------------------------------------------
@@ -62,6 +118,21 @@ def extract_video_id(url: str) -> str:
             return query_params["v"][0]
 
     raise ValueError("Could not extract video ID from URL")
+
+
+def fetch_video_title(video_id: str, video_url: str) -> str:
+    try:
+        canonical = f"https://www.youtube.com/watch?v={video_id}"
+        oembed_url = f"https://www.youtube.com/oembed?url={urllib.parse.quote(canonical)}&format=json"
+        req = urllib.request.Request(oembed_url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=5) as resp:
+            payload = json.loads(resp.read().decode("utf-8"))
+            title = (payload.get("title") or "").strip()
+            if title:
+                return title
+    except Exception:
+        pass
+    return f"Lecture ({video_id})"
 
 
 def fetch_raw_transcript(video_id: str):
@@ -497,6 +568,7 @@ def process_video(
     difficulty: str = "medium",
     questions_per_segment: int = 2,
     mode: str = "semantic",
+    x_user_id: int | None = Header(default=None),
 ):
     """
     Full pipeline: transcript -> segments -> notes + quiz + relevance
@@ -504,6 +576,8 @@ def process_video(
     difficulty: easy, medium, hard, or mixed (cycles easy/medium/hard).
     mode: 'semantic' (our method) or 'baseline' (fixed-size windows).
     """
+    user = resolve_user(x_user_id)
+
     if difficulty not in VALID_DIFFICULTIES:
         raise HTTPException(status_code=400, detail="difficulty must be 'easy', 'medium', 'hard', or 'mixed'")
 
@@ -523,6 +597,7 @@ def process_video(
             detail=f"Could not fetch transcript. Error type: {type(e).__name__}. Message: {str(e)}"
         )
 
+    video_title = fetch_video_title(video_id, video_url)
     chunks = group_into_chunks(raw_segments, captions_per_chunk=captions_per_chunk)
     if mode == "baseline":
         segments = fixed_segment(chunks)
@@ -561,11 +636,19 @@ def process_video(
             "questions": questions,
         })
 
-    video_history_id = db.save_processed_video(video_id, video_url, results, mode=mode)
+    video_history_id = db.save_processed_video(
+        video_id,
+        video_url,
+        results,
+        mode=mode,
+        user_id=user["id"],
+        video_title=video_title,
+    )
 
     return {
         "video_history_id": video_history_id,
         "video_id": video_id,
+        "video_title": video_title,
         "total_segments_found": len(segments),
         "segments_processed": len(results),
         "results": results,
@@ -573,15 +656,17 @@ def process_video(
 
 
 @app.get("/history")
-def get_history():
-    """Returns a list of all previously processed videos."""
-    return {"history": db.get_all_history()}
+def get_history(x_user_id: int | None = Header(default=None)):
+    """Returns processed videos belonging to the logged-in user."""
+    user = resolve_user(x_user_id)
+    return {"history": db.get_all_history(user_id=user["id"])}
 
 
 @app.get("/history/{video_history_id}")
-def get_history_detail(video_history_id: int):
-    """Returns the full saved detail (segments, notes, quiz) for one processed video."""
-    detail = db.get_video_detail(video_history_id)
+def get_history_detail(video_history_id: int, x_user_id: int | None = Header(default=None)):
+    """Returns the full saved detail (segments, notes, quiz) if owned by the logged-in user."""
+    user = resolve_user(x_user_id)
+    detail = db.get_video_detail(video_history_id, user_id=user["id"])
     if detail is None:
         raise HTTPException(status_code=404, detail="No history found with this ID")
     return detail
