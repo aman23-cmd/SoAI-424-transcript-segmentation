@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-11-25T20:55:29.279619+00:00",
+  "run_utc": "2026-11-29T06:29:24.641925+00:00",
   "python": "3.13.7",
   "embedder": "Embedder",
   "smoke_test_only": false,
@@ -40,29 +40,29 @@
   "dev_grid": {
     "semantic": {
       "0.35": {
-        "boundary_f1": 0.5240125035521455,
+        "boundary_f1": 0.5179738562091503,
         "mrr": 0.9022222222222224
       },
       "0.45": {
-        "boundary_f1": 0.4190283400809716,
+        "boundary_f1": 0.44087069525666017,
         "mrr": 0.9222222222222222
       },
       "0.55": {
-        "boundary_f1": 0.4583333333333333,
+        "boundary_f1": 0.47474747474747475,
         "mrr": 0.8962962962962964
       }
     },
     "fixed": {
       "100": {
-        "boundary_f1": 0.49723846653671216,
+        "boundary_f1": 0.511633428300095,
         "mrr": 0.7761904761904762
       },
       "228": {
-        "boundary_f1": 0.36494355317884725,
+        "boundary_f1": 0.3636260301221938,
         "mrr": 0.7888888888888888
       },
       "250": {
-        "boundary_f1": 0.3747474747474748,
+        "boundary_f1": 0.37342995169082127,
         "mrr": 0.8055555555555555
       }
     }
@@ -71,7 +71,7 @@
   "n_test_videos": 7,
   "data_sha256": {
     "videos.csv": "4b8234c9b9181a2f3fd1b85bf7e50b63be198cfeb95815768b63cb89a0b5b78f",
-    "boundaries_final.csv": "53e6436dc1fbb3b18972d785c01010190dae7fcd0632c05620bcda22a3fd127f",
+    "boundaries_final.csv": "4263caad05b85ce08ff7b96f2d564d22b2fb5ec2b6b8cbf8b57100a9f48d3c3c",
     "queries.csv": "d0c8c227113d7dc767c844c69b6d7a198cf4e73c9c1de63214323c0ea3ebfa0e"
   },
   "sensitivity_override_window": 250,

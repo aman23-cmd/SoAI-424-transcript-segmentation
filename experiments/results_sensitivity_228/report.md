@@ -1,6 +1,6 @@
 # Results report (auto-generated)
 
-Run: 2026-11-25T20:54:36.926921+00:00  |  dev videos: 3, test videos: 7
+Run: 2026-11-29T06:29:05.777816+00:00  |  dev videos: 3, test videos: 7
 Chosen on development videos: semantic threshold = 0.35; baseline W = 228 (grid [100, 228, 250]); baseline window = 228.
 
 ## Mean over test videos (± std)
