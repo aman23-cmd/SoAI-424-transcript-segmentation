@@ -1,0 +1,857 @@
+[
+ {
+  "text": "so here we have this course variable set\nto Python programming as I told you",
+  "start": 3.29,
+  "duration": 5.11
+ },
+ {
+  "text": "before whenever you work with text you\nshould surround your text with quotes",
+  "start": 8.4,
+  "duration": 4.199
+ },
+ {
+  "text": "you can either use double quotes or\nsingle quotes that's more of a personal",
+  "start": 12.599,
+  "duration": 4.741
+ },
+ {
+  "text": "preference but quite often we use double\nquotes",
+  "start": 17.34,
+  "duration": 3.24
+ },
+ {
+  "text": "you also have triple quotes and we use\nthem to format a long string for example",
+  "start": 20.58,
+  "duration": 6.15
+ },
+ {
+  "text": "if you have let's say a variable message\nthat is the message we want to include",
+  "start": 26.73,
+  "duration": 6.15
+ },
+ {
+  "text": "in the body of an email\nyou can use triple quotes to format it",
+  "start": 32.88,
+  "duration": 5.18
+ },
+ {
+  "text": "like this hi John this is Marsh from\ncode with marsh comm blah blah blah so",
+  "start": 38.06,
+  "duration": 9.0
+ },
+ {
+  "text": "that's when we use triple quotes now we\ndon't need this in this lecture so",
+  "start": 47.06,
+  "duration": 5.34
+ },
+ {
+  "text": "delete let me show you a few useful\nthings you can do with strings first of",
+  "start": 52.4,
+  "duration": 5.07
+ },
+ {
+  "text": "all we have this built-in function in\nPython for getting the lengths of",
+  "start": 57.47,
+  "duration": 5.01
+ },
+ {
+  "text": "strings what is a function a function is\nbasically a reusable piece of code that",
+  "start": 62.48,
+  "duration": 5.7
+ },
+ {
+  "text": "carries out a task as a metaphor think\nof the remote control of your TV on this",
+  "start": 68.18,
+  "duration": 6.03
+ },
+ {
+  "text": "remote control you have buttons for\ndifferent functions like turn on turn",
+  "start": 74.21,
+  "duration": 4.08
+ },
+ {
+  "text": "off change the channel and so on these\nare the built-in functions in your TV in",
+  "start": 78.29,
+  "duration": 5.219
+ },
+ {
+  "text": "Python and many other programming\nlanguages we have the exact same concept",
+  "start": 83.509,
+  "duration": 4.351
+ },
+ {
+  "text": "so we have functions that are built into\nthe language on the platform you can",
+  "start": 87.86,
+  "duration": 4.92
+ },
+ {
+  "text": "reuse these functions to perform various\ntasks so here we can use the built-in",
+  "start": 92.78,
+  "duration": 4.86
+ },
+ {
+  "text": "Len function to get the length of a\nstring which means the number of",
+  "start": 97.64,
+  "duration": 4.38
+ },
+ {
+  "text": "characters in that string now whenever\nyou want to use a function you should",
+  "start": 102.02,
+  "duration": 4.62
+ },
+ {
+  "text": "use parentheses now we say you're\ncalling this function which basically",
+  "start": 106.64,
+  "duration": 5.399
+ },
+ {
+  "text": "means we are using this function now\nsome functions take additional data",
+  "start": 112.039,
+  "duration": 5.131
+ },
+ {
+  "text": "which we refer to as arguments these\narguments are inputs to these functions",
+  "start": 117.17,
+  "duration": 5.699
+ },
+ {
+  "text": "so this Len function takes an input or\nan argument here we pass our course",
+  "start": 122.869,
+  "duration": 6.901
+ },
+ {
+  "text": "variable and this will return the number\nof characters in this string so let's",
+  "start": 129.77,
+  "duration": 5.28
+ },
+ {
+  "text": "print that and see what we get run the\nprogram we get 18 because we have 18",
+  "start": 135.05,
+  "duration": 7.86
+ },
+ {
+  "text": "characters here let's look at another\nexample if you want to get access to a",
+  "start": 142.91,
+  "duration": 5.64
+ },
+ {
+  "text": "specific character in this string you\nuse the square bracket notation so here",
+  "start": 148.55,
+  "duration": 5.43
+ },
+ {
+  "text": "we add course square brackets to get the\nfirst character you use the index 0 so",
+  "start": 153.98,
+  "duration": 7.65
+ },
+ {
+  "text": "in Python like many other languages\nstrings are 0 index which means the",
+  "start": 161.63,
+  "duration": 5.85
+ },
+ {
+  "text": "index of the first\nactor or the first element is zero so",
+  "start": 167.48,
+  "duration": 4.63
+ },
+ {
+  "text": "now when we print this",
+  "start": 172.11,
+  "duration": 3.17
+ },
+ {
+  "text": "we'll get P okay now you can also use a\nnegative index like minus one what does",
+  "start": 175.489,
+  "duration": 9.67
+ },
+ {
+  "text": "that mean\nwell if zero represents the first",
+  "start": 185.159,
+  "duration": 5.011
+ },
+ {
+  "text": "character here what do you think\nnegative one represents that takes us",
+  "start": 190.17,
+  "duration": 5.069
+ },
+ {
+  "text": "back to the end of this string so that\nreturns the first character from the end",
+  "start": 195.239,
+  "duration": 4.92
+ },
+ {
+  "text": "of this string let's run this program\nyou will see it will get G there you go",
+  "start": 200.159,
+  "duration": 6.95
+ },
+ {
+  "text": "using a similar syntax you can slice\nstrings let me show you so I'm gonna",
+  "start": 207.109,
+  "duration": 6.401
+ },
+ {
+  "text": "duplicate this line and remove negative\none now let's say we want to extract the",
+  "start": 213.51,
+  "duration": 5.94
+ },
+ {
+  "text": "first string characters in this string\nso here we need two indexes the start",
+  "start": 219.45,
+  "duration": 5.52
+ },
+ {
+  "text": "index colon the end index so this will\nreturn a new string that contains the",
+  "start": 224.97,
+  "duration": 6.78
+ },
+ {
+  "text": "first three characters in this course\nvariable that will be P Y and T so the",
+  "start": 231.75,
+  "duration": 6.75
+ },
+ {
+  "text": "index of these characters are 0 1 & 2 so\nthat means the character at the end",
+  "start": 238.5,
+  "duration": 6.06
+ },
+ {
+  "text": "index is not included ok let's run the\nprogram and make sure we get the right",
+  "start": 244.56,
+  "duration": 6.149
+ },
+ {
+  "text": "result there you go\npy T now what if we don't include the",
+  "start": 250.709,
+  "duration": 4.92
+ },
+ {
+  "text": "end index what do you think we're gonna\nget it's common sense",
+  "start": 255.629,
+  "duration": 5.16
+ },
+ {
+  "text": "we start from index 0 and go all the way\nto the end of this string so this will",
+  "start": 260.789,
+  "duration": 5.521
+ },
+ {
+  "text": "return a new string that is exactly the\nsame as the original string let's take a",
+  "start": 266.31,
+  "duration": 5.639
+ },
+ {
+  "text": "look so we get python programming now\nwhat if we don't include the start index",
+  "start": 271.949,
+  "duration": 7.891
+ },
+ {
+  "text": "but include the end index what do you\nthink we're gonna get once again it's",
+  "start": 279.84,
+  "duration": 5.759
+ },
+ {
+  "text": "common sense so by default Python will\nput 0 here so it will start from the",
+  "start": 285.599,
+  "duration": 4.771
+ },
+ {
+  "text": "beginning of this string so when I run\nthis program we should get py t one more",
+  "start": 290.37,
+  "duration": 5.07
+ },
+ {
+  "text": "time there you go and finally as the\nlast example if we don't include the",
+  "start": 295.44,
+  "duration": 6.17
+ },
+ {
+  "text": "start\nand the end index this will return a",
+  "start": 301.61,
+  "duration": 3.55
+ },
+ {
+  "text": "copy of the original string let's look\nat this so we get Python programming now",
+  "start": 305.16,
+  "duration": 8.13
+ },
+ {
+  "text": "you don't have to memorize any of these\njust remember we use the Len function to",
+  "start": 313.29,
+  "duration": 4.56
+ },
+ {
+  "text": "get the length of a string we use\nbracket notation to get access to a",
+  "start": 317.85,
+  "duration": 4.41
+ },
+ {
+  "text": "specific element or a specific character\nand we use this notation to a slice a",
+  "start": 322.26,
+  "duration": 5.31
+ },
+ {
+  "text": "string",
+  "start": 327.57,
+  "duration": 2.51
+ },
+ {
+  "text": "so we have this string here Python\nprogramming now let's say we want to put",
+  "start": 334.98,
+  "duration": 5.2
+ },
+ {
+  "text": "a double quote in the middle of this\nstring there is a problem here",
+  "start": 340.18,
+  "duration": 4.88
+ },
+ {
+  "text": "Python interpreter sees this second\nstring as the end of the string so the",
+  "start": 345.06,
+  "duration": 6.4
+ },
+ {
+  "text": "rest of the code is meaningless and\ninvalid how do you solve this problem",
+  "start": 351.46,
+  "duration": 4.64
+ },
+ {
+  "text": "well there are two ways one way is to\nuse single quotes for our string and",
+  "start": 356.1,
+  "duration": 6.91
+ },
+ {
+  "text": "then we can use a double quote in the\nmiddle of this string but what if for",
+  "start": 363.01,
+  "duration": 5.25
+ },
+ {
+  "text": "whatever reason perhaps for being\nconsistent in our code we decided to use",
+  "start": 368.26,
+  "duration": 4.89
+ },
+ {
+  "text": "double quotes how can we add another\ndouble quote in the middle of this",
+  "start": 373.15,
+  "duration": 5.16
+ },
+ {
+  "text": "string well we can prefix this with a\nbackslash backslash in Python strings is",
+  "start": 378.31,
+  "duration": 7.35
+ },
+ {
+  "text": "a special character we have a jargon for\nthat called",
+  "start": 385.66,
+  "duration": 3.72
+ },
+ {
+  "text": "escape character we use it to escape the\ncharacter after let me show you what I",
+  "start": 389.38,
+  "duration": 6.57
+ },
+ {
+  "text": "mean so let's print this course and run\nthis program what's going on here we",
+  "start": 395.95,
+  "duration": 8.25
+ },
+ {
+  "text": "don't have the backslash because we use\nthat to escape this double code and",
+  "start": 404.2,
+  "duration": 4.8
+ },
+ {
+  "text": "basically displayed here so backslash is\nan escape character and backslash double",
+  "start": 409.0,
+  "duration": 7.38
+ },
+ {
+  "text": "quote is an escape sequence in Python\nstrings we have a few other escape",
+  "start": 416.38,
+  "duration": 4.83
+ },
+ {
+  "text": "sequences that you should be aware of\nlet me show you so in Python we use a",
+  "start": 421.21,
+  "duration": 5.639
+ },
+ {
+  "text": "high sign to indicate a comment a\ncomment is like additional note that we",
+  "start": 426.849,
+  "duration": 5.311
+ },
+ {
+  "text": "add to our program it's not executed by\nPython interpreter okay",
+  "start": 432.16,
+  "duration": 4.259
+ },
+ {
+  "text": "so here are the escape sequences you\nhave seen backslash double quote we also",
+  "start": 436.419,
+  "duration": 5.97
+ },
+ {
+  "text": "have backslash single quote so we can\nuse that to add a single code here let's",
+  "start": 442.389,
+  "duration": 7.65
+ },
+ {
+  "text": "run the program here it is beautiful we\nalso have double backslash so if you",
+  "start": 450.039,
+  "duration": 7.411
+ },
+ {
+  "text": "want to include a backslash in your\nstrings",
+  "start": 457.45,
+  "duration": 2.82
+ },
+ {
+  "text": "you should prefix it with another\nbackslash let me show you so when we run",
+  "start": 460.27,
+  "duration": 5.07
+ },
+ {
+  "text": "this\nwe get python one backslash programming",
+  "start": 465.34,
+  "duration": 3.21
+ },
+ {
+  "text": "and finally we have backslash n which is\nshort for newline so now if I add a",
+  "start": 468.55,
+  "duration": 7.8
+ },
+ {
+  "text": "backslash n here see what we get we get\na new line after Python so programming",
+  "start": 476.35,
+  "duration": 8.4
+ },
+ {
+  "text": "will end up on the second line so these\nare the escape sequences in Python",
+  "start": 484.75,
+  "duration": 7.28
+ },
+ {
+  "text": "here we have two variables first and\nlast let's say we want to print my full",
+  "start": 496.99,
+  "duration": 5.5
+ },
+ {
+  "text": "name on the console so we can define\nanother variable full set it to first",
+  "start": 502.49,
+  "duration": 6.71
+ },
+ {
+  "text": "then concatenate it with a space and one\nmore time concatenate it with last now",
+  "start": 509.2,
+  "duration": 8.529
+ },
+ {
+  "text": "when we print full we get my full name\non the console beautiful now this",
+  "start": 517.729,
+  "duration": 6.931
+ },
+ {
+  "text": "approach are using concatenation to\nbuild a string is okay but there is a",
+  "start": 524.66,
+  "duration": 5.31
+ },
+ {
+  "text": "better and newer approach we can use\nformatted strings so here we can set",
+  "start": 529.97,
+  "duration": 5.79
+ },
+ {
+  "text": "full to this string and prefix it with\nan F which can be lowercase or uppercase",
+  "start": 535.76,
+  "duration": 6.86
+ },
+ {
+  "text": "this formatted string doesn't have a\nconstant value like these two strings",
+  "start": 542.62,
+  "duration": 5.65
+ },
+ {
+  "text": "here it's actually an expression that\nwill be evaluated at runtime so here we",
+  "start": 548.27,
+  "duration": 6.45
+ },
+ {
+  "text": "want to add our first name we use curly\nbraces to print the value of the first",
+  "start": 554.72,
+  "duration": 6.36
+ },
+ {
+  "text": "variable after that we had a space and\nthen we add curly braces one more time",
+  "start": 561.08,
+  "duration": 6.3
+ },
+ {
+  "text": "to print the last name so at runtime\nthis expression will be evaluated what",
+  "start": 567.38,
+  "duration": 6.69
+ },
+ {
+  "text": "we have in between curly braces will be\nreplaced at runtime now let's run this",
+  "start": 574.07,
+  "duration": 6.84
+ },
+ {
+  "text": "program one more time we get the exact\nsame result just be aware that you can",
+  "start": 580.91,
+  "duration": 5.85
+ },
+ {
+  "text": "put any valid expressions in between\ncurly braces so earlier you learned",
+  "start": 586.76,
+  "duration": 5.28
+ },
+ {
+  "text": "about the built-in Len function we can\ncall Len here to get the length of this",
+  "start": 592.04,
+  "duration": 7.02
+ },
+ {
+  "text": "string let's run this program one more\ntime so we get four we can also replace",
+  "start": 599.06,
+  "duration": 6.029
+ },
+ {
+  "text": "last with an expression like there's two\nplus two let's run this program we get",
+  "start": 605.089,
+  "duration": 5.731
+ },
+ {
+  "text": "four and four so when using formatted\nstrings you can put any valid",
+  "start": 610.82,
+  "duration": 5.97
+ },
+ {
+  "text": "expressions in between curly braces",
+  "start": 616.79,
+  "duration": 4.4
+ },
+ {
+  "text": "in this lecture we're going to look at a\nfew useful functions available to work",
+  "start": 626.009,
+  "duration": 5.681
+ },
+ {
+  "text": "with strings so earlier you learned\nabout this built-in Len function this",
+  "start": 631.69,
+  "duration": 5.579
+ },
+ {
+  "text": "function is general-purpose so it's not\nlimited to strings later I will show you",
+  "start": 637.269,
+  "duration": 4.44
+ },
+ {
+  "text": "how to use this function with other kind\nof objects but in Python we have quite a",
+  "start": 641.709,
+  "duration": 5.19
+ },
+ {
+  "text": "few functions that are specific to\nstrings",
+  "start": 646.899,
+  "duration": 2.461
+ },
+ {
+  "text": "let me show you so here if we type\ncourse dot C all these are functions",
+  "start": 649.36,
+  "duration": 8.69
+ },
+ {
+  "text": "available on strings now in precise\nterms we refer to these functions as",
+  "start": 658.05,
+  "duration": 5.769
+ },
+ {
+  "text": "methods this is a term in\nobject-oriented programming that you",
+  "start": 663.819,
+  "duration": 4.171
+ },
+ {
+  "text": "will learn about later in the course for\nnow what I want you to take away is that",
+  "start": 667.99,
+  "duration": 5.339
+ },
+ {
+  "text": "everything in Python is an object and\nobjects have functions we call methods",
+  "start": 673.329,
+  "duration": 6.031
+ },
+ {
+  "text": "that we can access using the dot\nnotation so here course is an object we",
+  "start": 679.36,
+  "duration": 6.24
+ },
+ {
+  "text": "use the dot notation to access its\nfunctions or more accurately methods",
+  "start": 685.6,
+  "duration": 4.65
+ },
+ {
+  "text": "let's take a look at a few of these\nmethods we have upper to convert a",
+  "start": 690.25,
+  "duration": 5.009
+ },
+ {
+  "text": "string to uppercase now let's print this\nand run the program here is what we get",
+  "start": 695.259,
+  "duration": 7.051
+ },
+ {
+  "text": "beautiful now note that the metals that\nyou call here return a new string so the",
+  "start": 702.31,
+  "duration": 6.149
+ },
+ {
+  "text": "original string is not affected let me\nshow you",
+  "start": 708.459,
+  "duration": 2.791
+ },
+ {
+  "text": "so print course run the program one more\ntime look this is our original string",
+  "start": 711.25,
+  "duration": 6.72
+ },
+ {
+  "text": "right so course the upper returns a new\nstring a new value we can store it in a",
+  "start": 717.97,
+  "duration": 6.809
+ },
+ {
+  "text": "variable like chorus underline capital\nlike this now to keep this demo simple",
+  "start": 724.779,
+  "duration": 7.531
+ },
+ {
+  "text": "and consistent I'm gonna revert this\nback and use a print statement we also",
+  "start": 732.31,
+  "duration": 6.149
+ },
+ {
+  "text": "have the lower method to convert a\nstring to lowercase we also have title",
+  "start": 738.459,
+  "duration": 6.961
+ },
+ {
+  "text": "which will capitalize the first letter\nof every word",
+  "start": 745.42,
+  "duration": 3.87
+ },
+ {
+  "text": "so if our string was like this when we\ncall the title method we get Python",
+  "start": 749.29,
+  "duration": 8.01
+ },
+ {
+  "text": "programming as you see here okay another\nuseful method is strip and we use it to",
+  "start": 757.3,
+  "duration": 6.84
+ },
+ {
+  "text": "trim any white space at the beginning or\nend of a string this is particularly",
+  "start": 764.14,
+  "duration": 4.949
+ },
+ {
+  "text": "useful when we receive input from the\nuser",
+  "start": 769.089,
+  "duration": 2.94
+ },
+ {
+  "text": "let me show you so let's imagine the\nuser entered a couple of white spaces at",
+  "start": 772.029,
+  "duration": 6.691
+ },
+ {
+  "text": "the beginning of this string when we\ncall course that strip those white",
+  "start": 778.72,
+  "duration": 5.91
+ },
+ {
+  "text": "spaces will be removed\ntake a look so note that in the first",
+  "start": 784.63,
+  "duration": 4.5
+ },
+ {
+  "text": "three examples we have those white\nspaces but in the last one it is removed",
+  "start": 789.13,
+  "duration": 5.13
+ },
+ {
+  "text": "so a strip removed the whitespace from\nboth the beginning and end of a string",
+  "start": 794.26,
+  "duration": 4.98
+ },
+ {
+  "text": "we also have L strip which is short for\nleft strip and our strip which is short",
+  "start": 799.24,
+  "duration": 6.15
+ },
+ {
+  "text": "for right strip so it will remove the\nwhite space from the end of a string if",
+  "start": 805.39,
+  "duration": 4.439
+ },
+ {
+  "text": "you want to get the index of a character\nor a sequence of characters in your",
+  "start": 809.829,
+  "duration": 5.371
+ },
+ {
+  "text": "string you should use the find method &\nmasaya so course that find so as an",
+  "start": 815.2,
+  "duration": 8.22
+ },
+ {
+  "text": "argument here we pass another string we\ncan pass a character or a series of",
+  "start": 823.42,
+  "duration": 6.81
+ },
+ {
+  "text": "characters let's find the index of Pro\nrun the program so the index of Pro is 9",
+  "start": 830.23,
+  "duration": 7.68
+ },
+ {
+  "text": "so if you start from 0 here all the way\nto 9 this is the index of Pro ok now as",
+  "start": 837.91,
+  "duration": 8.489
+ },
+ {
+  "text": "I told you before python is a case\nsensitive language so if I pass a",
+  "start": 846.399,
+  "duration": 4.591
+ },
+ {
+  "text": "capital P here obviously we don't have\nthese exact characters in our string so",
+  "start": 850.99,
+  "duration": 6.48
+ },
+ {
+  "text": "let's see what we get we get negative 1\nthat means this string was not found in",
+  "start": 857.47,
+  "duration": 6.03
+ },
+ {
+  "text": "the original string another useful\nmethod is replace so we call replace",
+  "start": 863.5,
+  "duration": 7.49
+ },
+ {
+  "text": "with this we can replace a character or\na sequence of characters with something",
+  "start": 870.99,
+  "duration": 5.05
+ },
+ {
+  "text": "else so let's say we want to replace all\nlowercase peas with J with this we get",
+  "start": 876.04,
+  "duration": 8.0
+ },
+ {
+  "text": "Jai Thunderer cramming whatever that\nmeans and finally if you want to check",
+  "start": 884.04,
+  "duration": 6.31
+ },
+ {
+  "text": "for the\nexistence of a character or a sequence",
+  "start": 890.35,
+  "duration": 3.45
+ },
+ {
+  "text": "of characters in your string you can use\nthe in operator let me show you so print",
+  "start": 893.8,
+  "duration": 6.59
+ },
+ {
+  "text": "rewrite an expression like this throw in\ncourse so this is an expression as I",
+  "start": 900.39,
+  "duration": 8.35
+ },
+ {
+  "text": "told you before an expression is a piece\nof code that produces a value so this",
+  "start": 908.74,
+  "duration": 4.8
+ },
+ {
+  "text": "expression checks to see if we have Pro\nin course the difference between this",
+  "start": 913.54,
+  "duration": 5.46
+ },
+ {
+  "text": "expression and calling the find method\nis that the find method returns the",
+  "start": 919.0,
+  "duration": 4.89
+ },
+ {
+  "text": "index of these characters in our string\nbut as this expression returns a boolean",
+  "start": 923.89,
+  "duration": 6.24
+ },
+ {
+  "text": "so it's a true or false let me show you\nso run the program we get the boolean",
+  "start": 930.13,
+  "duration": 6.96
+ },
+ {
+  "text": "true and finally we have the not\noperator and we use that to see if our",
+  "start": 937.09,
+  "duration": 6.24
+ },
+ {
+  "text": "string does not contain a character or\nsequence of characters so let's change",
+  "start": 943.33,
+  "duration": 8.01
+ },
+ {
+  "text": "this to swift not in course when this\nexpression is evaluated what do you",
+  "start": 951.34,
+  "duration": 8.58
+ },
+ {
+  "text": "think we're gonna get well we don't have\nSwift in this string so not in will",
+  "start": 959.92,
+  "duration": 6.48
+ },
+ {
+  "text": "return true let's take a look there you\ngo",
+  "start": 966.4,
+  "duration": 5.65
+ },
+ {
+  "text": "so these are the useful string methods\nnext we'll look at numbers",
+  "start": 972.05,
+  "duration": 6.17
+ },
+ {
+  "text": "hi guys thank you for watching this\ntutorial my name is muhammad ani and i",
+  "start": 980.03,
+  "duration": 4.65
+ },
+ {
+  "text": "have tons of tutorials like this for you\non my channel so be sure to subscribe",
+  "start": 984.68,
+  "duration": 3.81
+ },
+ {
+  "text": "and also please like and share this\nvideo if you want to learn Python",
+  "start": 988.49,
+  "duration": 4.23
+ },
+ {
+  "text": "properly from scratch with depth I have\na comprehensive python tutorial for you",
+  "start": 992.72,
+  "duration": 4.68
+ },
+ {
+  "text": "the link is below this video so click\nthe link to get started thank you and",
+  "start": 997.4,
+  "duration": 4.44
+ },
+ {
+  "text": "have a fantastic day",
+  "start": 1001.84,
+  "duration": 2.93
+ }
+]

@@ -1,0 +1,2777 @@
+[
+ {
+  "text": "in this video you're going to learn",
+  "start": 1.04,
+  "duration": 2.8
+ },
+ {
+  "text": "everything you need to know about",
+  "start": 2.72,
+  "duration": 3.679
+ },
+ {
+  "text": "exception handling in Java so by the end",
+  "start": 3.84,
+  "duration": 4.28
+ },
+ {
+  "text": "of this video you'll be able to write",
+  "start": 6.399,
+  "duration": 4.441
+ },
+ {
+  "text": "Java code with confidence hi I'm MH",
+  "start": 8.12,
+  "duration": 4.639
+ },
+ {
+  "text": "hamadani and I've taught millions of",
+  "start": 10.84,
+  "duration": 3.919
+ },
+ {
+  "text": "people how to code through this Channel",
+  "start": 12.759,
+  "duration": 5.041
+ },
+ {
+  "text": "at my online school code with.com this",
+  "start": 14.759,
+  "duration": 5.081
+ },
+ {
+  "text": "video is part of my ultimate Java",
+  "start": 17.8,
+  "duration": 3.96
+ },
+ {
+  "text": "Mastery course so once you finish this",
+  "start": 19.84,
+  "duration": 3.8
+ },
+ {
+  "text": "video if you want to learn more you may",
+  "start": 21.76,
+  "duration": 3.88
+ },
+ {
+  "text": "want to look at the complete course now",
+  "start": 23.64,
+  "duration": 6.12
+ },
+ {
+  "text": "let's jump in and get started",
+  "start": 25.64,
+  "duration": 4.12
+ },
+ {
+  "text": "let's start this section by a quick",
+  "start": 32.84,
+  "duration": 3.76
+ },
+ {
+  "text": "overview of exceptions first of all I'm",
+  "start": 34.239,
+  "duration": 4.84
+ },
+ {
+  "text": "going to add a package in this project",
+  "start": 36.6,
+  "duration": 4.2
+ },
+ {
+  "text": "I'm going to write all the code for this",
+  "start": 39.079,
+  "duration": 4.32
+ },
+ {
+  "text": "section in this package so let's add a",
+  "start": 40.8,
+  "duration": 6.72
+ },
+ {
+  "text": "new package called exceptions as you can",
+  "start": 43.399,
+  "duration": 6.081
+ },
+ {
+  "text": "see I've created packages for the other",
+  "start": 47.52,
+  "duration": 4.039
+ },
+ {
+  "text": "sections of this course you can find all",
+  "start": 49.48,
+  "duration": 3.96
+ },
+ {
+  "text": "these packages and all these files in",
+  "start": 51.559,
+  "duration": 3.52
+ },
+ {
+  "text": "the zip file that I give you at the",
+  "start": 53.44,
+  "duration": 4.08
+ },
+ {
+  "text": "beginning of the course now in the",
+  "start": 55.079,
+  "duration": 4.32
+ },
+ {
+  "text": "exceptions package I'm going to add a",
+  "start": 57.52,
+  "duration": 5.64
+ },
+ {
+  "text": "new class called exceptions demo this is",
+  "start": 59.399,
+  "duration": 6.361
+ },
+ {
+  "text": "where I'm going to demonstrate Concepts",
+  "start": 63.16,
+  "duration": 5.16
+ },
+ {
+  "text": "here I'm going to add a public static",
+  "start": 65.76,
+  "duration": 5.52
+ },
+ {
+  "text": "void method called show I made it static",
+  "start": 68.32,
+  "duration": 4.76
+ },
+ {
+  "text": "so we can call it easily from the main",
+  "start": 71.28,
+  "duration": 3.92
+ },
+ {
+  "text": "method without having to create an",
+  "start": 73.08,
+  "duration": 5.399
+ },
+ {
+  "text": "object okay now let's go to the main",
+  "start": 75.2,
+  "duration": 8.919
+ },
+ {
+  "text": "method and call exceptions demo.",
+  "start": 78.479,
+  "duration": 8.801
+ },
+ {
+  "text": "show now back to the demo class I'm",
+  "start": 84.119,
+  "duration": 5.441
+ },
+ {
+  "text": "going to create another static method",
+  "start": 87.28,
+  "duration": 5.879
+ },
+ {
+  "text": "public static void say hello we give it",
+  "start": 89.56,
+  "duration": 6.76
+ },
+ {
+  "text": "a parameter of type string called name",
+  "start": 93.159,
+  "duration": 6.081
+ },
+ {
+  "text": "and here we want to print name in aric",
+  "start": 96.32,
+  "duration": 4.6
+ },
+ {
+  "text": "case pretty",
+  "start": 99.24,
+  "duration": 4.04
+ },
+ {
+  "text": "straightforward now in the show method",
+  "start": 100.92,
+  "duration": 4.479
+ },
+ {
+  "text": "I'm going to call the say hello method",
+  "start": 103.28,
+  "duration": 4.32
+ },
+ {
+  "text": "and pass null which represents the",
+  "start": 105.399,
+  "duration": 5.04
+ },
+ {
+  "text": "absence of a value now when I run this",
+  "start": 107.6,
+  "duration": 4.799
+ },
+ {
+  "text": "program our program is going to crash",
+  "start": 110.439,
+  "duration": 3.96
+ },
+ {
+  "text": "let me show",
+  "start": 112.399,
+  "duration": 5.281
+ },
+ {
+  "text": "you so our program crashed we got an",
+  "start": 114.399,
+  "duration": 5.881
+ },
+ {
+  "text": "exception or an exceptional event and",
+  "start": 117.68,
+  "duration": 4.64
+ },
+ {
+  "text": "the type of this exception is null",
+  "start": 120.28,
+  "duration": 3.839
+ },
+ {
+  "text": "pointer exception this is the root cause",
+  "start": 122.32,
+  "duration": 5.04
+ },
+ {
+  "text": "of many problems in Java programs now",
+  "start": 124.119,
+  "duration": 5.521
+ },
+ {
+  "text": "this nullpointer exception is a class",
+  "start": 127.36,
+  "duration": 5.68
+ },
+ {
+  "text": "that is declared in this package java. l",
+  "start": 129.64,
+  "duration": 5.56
+ },
+ {
+  "text": "so an exception is an object that",
+  "start": 133.04,
+  "duration": 4.4
+ },
+ {
+  "text": "contains information about an error in",
+  "start": 135.2,
+  "duration": 4.88
+ },
+ {
+  "text": "this case this object is an instance of",
+  "start": 137.44,
+  "duration": 4.92
+ },
+ {
+  "text": "the null pointer exception class now we",
+  "start": 140.08,
+  "duration": 4.64
+ },
+ {
+  "text": "have several exception classes in Java",
+  "start": 142.36,
+  "duration": 3.8
+ },
+ {
+  "text": "and you'll learn about them as we go",
+  "start": 144.72,
+  "duration": 3.92
+ },
+ {
+  "text": "through the Section now let's see where",
+  "start": 146.16,
+  "duration": 4.96
+ },
+ {
+  "text": "this exception occurred in our program",
+  "start": 148.64,
+  "duration": 5.08
+ },
+ {
+  "text": "we got this exception in the say hello",
+  "start": 151.12,
+  "duration": 5.68
+ },
+ {
+  "text": "method on line n of this file if we",
+  "start": 153.72,
+  "duration": 5.92
+ },
+ {
+  "text": "click we can go to the offending line so",
+  "start": 156.8,
+  "duration": 4.84
+ },
+ {
+  "text": "this happened when we tried to call the",
+  "start": 159.64,
+  "duration": 4.8
+ },
+ {
+  "text": "two uppercase method a null that is why",
+  "start": 161.64,
+  "duration": 5.8
+ },
+ {
+  "text": "we got a null pointer exception now how",
+  "start": 164.44,
+  "duration": 4.96
+ },
+ {
+  "text": "did we get here we got here from the",
+  "start": 167.44,
+  "duration": 5.799
+ },
+ {
+  "text": "show method on this line okay but how",
+  "start": 169.4,
+  "duration": 5.839
+ },
+ {
+  "text": "did we get to the show method we got",
+  "start": 173.239,
+  "duration": 4.28
+ },
+ {
+  "text": "here from the main method so this",
+  "start": 175.239,
+  "duration": 4.601
+ },
+ {
+  "text": "information that we have here is called",
+  "start": 177.519,
+  "duration": 4.561
+ },
+ {
+  "text": "the stack trace it shows the methods",
+  "start": 179.84,
+  "duration": 3.72
+ },
+ {
+  "text": "that have been called in the reverse",
+  "start": 182.08,
+  "duration": 3.36
+ },
+ {
+  "text": "order and this is very useful when",
+  "start": 183.56,
+  "duration": 3.679
+ },
+ {
+  "text": "troubleshooting problems we can see",
+  "start": 185.44,
+  "duration": 4.6
+ },
+ {
+  "text": "exactly how we got to the offending code",
+  "start": 187.239,
+  "duration": 6.08
+ },
+ {
+  "text": "now back to our say hello method when an",
+  "start": 190.04,
+  "duration": 5.479
+ },
+ {
+  "text": "exception occurs in a method we say that",
+  "start": 193.319,
+  "duration": 4.48
+ },
+ {
+  "text": "method through an exception just like",
+  "start": 195.519,
+  "duration": 4.681
+ },
+ {
+  "text": "how a person can throw a ball a method",
+  "start": 197.799,
+  "duration": 5.041
+ },
+ {
+  "text": "can throw an exception now when this",
+  "start": 200.2,
+  "duration": 4.52
+ },
+ {
+  "text": "happens the Java run time looks for a",
+  "start": 202.84,
+  "duration": 3.679
+ },
+ {
+  "text": "block of code in that method for",
+  "start": 204.72,
+  "duration": 4.04
+ },
+ {
+  "text": "handling that exception we refer to that",
+  "start": 206.519,
+  "duration": 3.961
+ },
+ {
+  "text": "as an exception Handler",
+  "start": 208.76,
+  "duration": 3.679
+ },
+ {
+  "text": "in this implementation we don't have any",
+  "start": 210.48,
+  "duration": 3.759
+ },
+ {
+  "text": "exception handling code I'll show you",
+  "start": 212.439,
+  "duration": 3.761
+ },
+ {
+  "text": "how to add that later so the Java",
+  "start": 214.239,
+  "duration": 3.881
+ },
+ {
+  "text": "runtime looks for an exception Handler",
+  "start": 216.2,
+  "duration": 4.52
+ },
+ {
+  "text": "in this method if it doesn't find it it",
+  "start": 218.12,
+  "duration": 5.199
+ },
+ {
+  "text": "goes to the previous method that is the",
+  "start": 220.72,
+  "duration": 5.159
+ },
+ {
+  "text": "show method here again we don't have any",
+  "start": 223.319,
+  "duration": 4.761
+ },
+ {
+  "text": "exception handling code here so the Java",
+  "start": 225.879,
+  "duration": 5.321
+ },
+ {
+  "text": "runtime goes back to the main method",
+  "start": 228.08,
+  "duration": 5.32
+ },
+ {
+  "text": "hoping to find an exception Handler we",
+  "start": 231.2,
+  "duration": 4.399
+ },
+ {
+  "text": "don't have one here so that is why the",
+  "start": 233.4,
+  "duration": 4.52
+ },
+ {
+  "text": "Java runtime terminates our program and",
+  "start": 235.599,
+  "duration": 4.801
+ },
+ {
+  "text": "displays the exception now now as a good",
+  "start": 237.92,
+  "duration": 4.56
+ },
+ {
+  "text": "Java developer you should prevent such",
+  "start": 240.4,
+  "duration": 4.52
+ },
+ {
+  "text": "exceptions from happening or anticipate",
+  "start": 242.48,
+  "duration": 5.039
+ },
+ {
+  "text": "and handle them properly and that's what",
+  "start": 244.92,
+  "duration": 4.319
+ },
+ {
+  "text": "you're going to learn in this section in",
+  "start": 247.519,
+  "duration": 3.321
+ },
+ {
+  "text": "the next video we're going to talk about",
+  "start": 249.239,
+  "duration": 4.521
+ },
+ {
+  "text": "the different types of",
+  "start": 250.84,
+  "duration": 2.92
+ },
+ {
+  "text": "[Music]",
+  "start": 255.27,
+  "duration": 5.41
+ },
+ {
+  "text": "exceptions in Java we have three types",
+  "start": 258.4,
+  "duration": 4.88
+ },
+ {
+  "text": "of exceptions checked exceptions",
+  "start": 260.68,
+  "duration": 4.88
+ },
+ {
+  "text": "unchecked exceptions also called runtime",
+  "start": 263.28,
+  "duration": 4.56
+ },
+ {
+  "text": "exceptions and errors a lot of people",
+  "start": 265.56,
+  "duration": 4.84
+ },
+ {
+  "text": "new to Java find this confusing so let",
+  "start": 267.84,
+  "duration": 4.88
+ },
+ {
+  "text": "me make it super simple for you checked",
+  "start": 270.4,
+  "duration": 3.76
+ },
+ {
+  "text": "exceptions are exceptions that we",
+  "start": 272.72,
+  "duration": 4.08
+ },
+ {
+  "text": "developer should anticipate and handle",
+  "start": 274.16,
+  "duration": 4.64
+ },
+ {
+  "text": "properly for example let's say we want",
+  "start": 276.8,
+  "duration": 4.08
+ },
+ {
+  "text": "to read data from a file what if the",
+  "start": 278.8,
+  "duration": 4.399
+ },
+ {
+  "text": "file doesn't exist maybe it got deleted",
+  "start": 280.88,
+  "duration": 3.96
+ },
+ {
+  "text": "just before we tried to open it for",
+  "start": 283.199,
+  "duration": 3.72
+ },
+ {
+  "text": "reading good developers always",
+  "start": 284.84,
+  "duration": 4.48
+ },
+ {
+  "text": "anticipate and handle these edge cases",
+  "start": 286.919,
+  "duration": 3.84
+ },
+ {
+  "text": "so instead of letting the runtime",
+  "start": 289.32,
+  "duration": 3.2
+ },
+ {
+  "text": "terminate our program we would better",
+  "start": 290.759,
+  "duration": 3.481
+ },
+ {
+  "text": "display a friendly message to the user",
+  "start": 292.52,
+  "duration": 5.16
+ },
+ {
+  "text": "saying hey that file doesn't exist now",
+  "start": 294.24,
+  "duration": 5.679
+ },
+ {
+  "text": "the good news is that the Java compiler",
+  "start": 297.68,
+  "duration": 4.519
+ },
+ {
+  "text": "and forces us to handle these errors",
+  "start": 299.919,
+  "duration": 3.84
+ },
+ {
+  "text": "that is why they're called checked",
+  "start": 302.199,
+  "duration": 3.481
+ },
+ {
+  "text": "exceptions because they get checked at",
+  "start": 303.759,
+  "duration": 4.72
+ },
+ {
+  "text": "compile time let me show you let's",
+  "start": 305.68,
+  "duration": 4.519
+ },
+ {
+  "text": "create a new file reader for reading",
+  "start": 308.479,
+  "duration": 5.761
+ },
+ {
+  "text": "data from a file so reader equals new",
+  "start": 310.199,
+  "duration": 5.241
+ },
+ {
+  "text": "file",
+  "start": 314.24,
+  "duration": 4.88
+ },
+ {
+  "text": "reader let's say file.txt now look at",
+  "start": 315.44,
+  "duration": 6.28
+ },
+ {
+  "text": "this red underline the Java compiler",
+  "start": 319.12,
+  "duration": 4.28
+ },
+ {
+  "text": "knows that the Constructor of the file",
+  "start": 321.72,
+  "duration": 4.16
+ },
+ {
+  "text": "reader will throw an exception if the",
+  "start": 323.4,
+  "duration": 4.68
+ },
+ {
+  "text": "file doesn't exist so it's telling us",
+  "start": 325.88,
+  "duration": 4.48
+ },
+ {
+  "text": "hey you haven't handled this EX exeption",
+  "start": 328.08,
+  "duration": 4.6
+ },
+ {
+  "text": "file not found exception this is an",
+  "start": 330.36,
+  "duration": 4.399
+ },
+ {
+  "text": "example of a checked exception so",
+  "start": 332.68,
+  "duration": 3.959
+ },
+ {
+  "text": "checked exceptions are exceptions that",
+  "start": 334.759,
+  "duration": 4.201
+ },
+ {
+  "text": "we should anticipate and recover from",
+  "start": 336.639,
+  "duration": 3.801
+ },
+ {
+  "text": "and that is why they're called checked",
+  "start": 338.96,
+  "duration": 3.799
+ },
+ {
+  "text": "exceptions because the Java compiler",
+  "start": 340.44,
+  "duration": 4.52
+ },
+ {
+  "text": "checks them at compile time now the",
+  "start": 342.759,
+  "duration": 3.801
+ },
+ {
+  "text": "second type of exception is called",
+  "start": 344.96,
+  "duration": 4.519
+ },
+ {
+  "text": "unchecked exception or runtime exception",
+  "start": 346.56,
+  "duration": 5.04
+ },
+ {
+  "text": "as the name implies these exceptions are",
+  "start": 349.479,
+  "duration": 4.0
+ },
+ {
+  "text": "not checked by the compiler at compile",
+  "start": 351.6,
+  "duration": 4.039
+ },
+ {
+  "text": "time they occur because of programming",
+  "start": 353.479,
+  "duration": 4.681
+ },
+ {
+  "text": "errors n pointer exception is an example",
+  "start": 355.639,
+  "duration": 4.521
+ },
+ {
+  "text": "of a runtime exception",
+  "start": 358.16,
+  "duration": 3.68
+ },
+ {
+  "text": "in the last video we shouldn't have",
+  "start": 360.16,
+  "duration": 3.8
+ },
+ {
+  "text": "passed null to the say hello method this",
+  "start": 361.84,
+  "duration": 4.56
+ },
+ {
+  "text": "is a programming error so unlike checked",
+  "start": 363.96,
+  "duration": 4.48
+ },
+ {
+  "text": "exceptions we don't want to anticipate",
+  "start": 366.4,
+  "duration": 4.239
+ },
+ {
+  "text": "and recover by displaying a friendly",
+  "start": 368.44,
+  "duration": 4.44
+ },
+ {
+  "text": "message like hey we made a mistake and",
+  "start": 370.639,
+  "duration": 4.0
+ },
+ {
+  "text": "tried to use an object reference with",
+  "start": 372.88,
+  "duration": 4.319
+ },
+ {
+  "text": "the null value doesn't make sense",
+  "start": 374.639,
+  "duration": 4.0
+ },
+ {
+  "text": "instead we should prevent exemptions",
+  "start": 377.199,
+  "duration": 3.041
+ },
+ {
+  "text": "like this from happening in the first",
+  "start": 378.639,
+  "duration": 4.081
+ },
+ {
+  "text": "place how can we do that by good coding",
+  "start": 380.24,
+  "duration": 5.0
+ },
+ {
+  "text": "practices and testing a lot of testing",
+  "start": 382.72,
+  "duration": 4.84
+ },
+ {
+  "text": "preferably automated testing that's a",
+  "start": 385.24,
+  "duration": 4.88
+ },
+ {
+  "text": "topic for an entirely different course",
+  "start": 387.56,
+  "duration": 4.479
+ },
+ {
+  "text": "now other examples of runtime exceptions",
+  "start": 390.12,
+  "duration": 4.28
+ },
+ {
+  "text": "are arithmetic exception this gets",
+  "start": 392.039,
+  "duration": 4.761
+ },
+ {
+  "text": "thrown if we try to divide a value by",
+  "start": 394.4,
+  "duration": 4.88
+ },
+ {
+  "text": "zero we also have illegal argument",
+  "start": 396.8,
+  "duration": 4.44
+ },
+ {
+  "text": "exception for indicating that the",
+  "start": 399.28,
+  "duration": 4.0
+ },
+ {
+  "text": "argument we passed to a method was not",
+  "start": 401.24,
+  "duration": 4.04
+ },
+ {
+  "text": "accepted again this is a programming",
+  "start": 403.28,
+  "duration": 4.039
+ },
+ {
+  "text": "mistake not a kind of error that we",
+  "start": 405.28,
+  "duration": 4.56
+ },
+ {
+  "text": "should anticipate and validate another",
+  "start": 407.319,
+  "duration": 4.481
+ },
+ {
+  "text": "runtime exception you may see is the",
+  "start": 409.84,
+  "duration": 4.359
+ },
+ {
+  "text": "index out of bounds exception which",
+  "start": 411.8,
+  "duration": 4.92
+ },
+ {
+  "text": "occurs if we try to access an element in",
+  "start": 414.199,
+  "duration": 4.84
+ },
+ {
+  "text": "an array or a string or a list using an",
+  "start": 416.72,
+  "duration": 5.039
+ },
+ {
+  "text": "invalid index for example we have five",
+  "start": 419.039,
+  "duration": 4.44
+ },
+ {
+  "text": "elements in an array but we try to",
+  "start": 421.759,
+  "duration": 4.361
+ },
+ {
+  "text": "access the 10th element another popular",
+  "start": 423.479,
+  "duration": 4.641
+ },
+ {
+  "text": "runtime exception is ilal State",
+  "start": 426.12,
+  "duration": 4.24
+ },
+ {
+  "text": "exception which gets thrown if we try to",
+  "start": 428.12,
+  "duration": 4.639
+ },
+ {
+  "text": "call a method but the underlying object",
+  "start": 430.36,
+  "duration": 4.76
+ },
+ {
+  "text": "is not in the right state so these are",
+  "start": 432.759,
+  "duration": 4.601
+ },
+ {
+  "text": "runtime exceptions the third type of",
+  "start": 435.12,
+  "duration": 4.359
+ },
+ {
+  "text": "exception we have in Java is an error",
+  "start": 437.36,
+  "duration": 4.559
+ },
+ {
+  "text": "which indicates an error external to our",
+  "start": 439.479,
+  "duration": 5.28
+ },
+ {
+  "text": "application examples are stack Overflow",
+  "start": 441.919,
+  "duration": 5.481
+ },
+ {
+  "text": "error or out of memory error so if the",
+  "start": 444.759,
+  "duration": 5.0
+ },
+ {
+  "text": "Java virtual machine runs out of memory",
+  "start": 447.4,
+  "duration": 4.359
+ },
+ {
+  "text": "there's nothing we can do about it so",
+  "start": 449.759,
+  "duration": 3.921
+ },
+ {
+  "text": "just like runtime exceptions we should",
+  "start": 451.759,
+  "duration": 3.961
+ },
+ {
+  "text": "let the application crash rather than",
+  "start": 453.68,
+  "duration": 3.959
+ },
+ {
+  "text": "display a friendly message to the user",
+  "start": 455.72,
+  "duration": 3.72
+ },
+ {
+  "text": "we should try to identify the source of",
+  "start": 457.639,
+  "duration": 3.761
+ },
+ {
+  "text": "these errors these errors can happen",
+  "start": 459.44,
+  "duration": 3.759
+ },
+ {
+  "text": "because of programming errors like an",
+  "start": 461.4,
+  "duration": 3.919
+ },
+ {
+  "text": "infinite recursion or for reasons",
+  "start": 463.199,
+  "duration": 4.0
+ },
+ {
+  "text": "outside of our application like a",
+  "start": 465.319,
+  "duration": 3.521
+ },
+ {
+  "text": "problem in the Java virtual Mission",
+  "start": 467.199,
+  "duration": 3.56
+ },
+ {
+  "text": "itself next we're going to look at the",
+  "start": 468.84,
+  "duration": 6.96
+ },
+ {
+  "text": "hierarchy of exception classes in Java",
+  "start": 470.759,
+  "duration": 5.041
+ },
+ {
+  "text": "[Music]",
+  "start": 476.55,
+  "duration": 5.329
+ },
+ {
+  "text": "now let's look at the classes that",
+  "start": 480.639,
+  "duration": 3.481
+ },
+ {
+  "text": "represent different types of exceptions",
+  "start": 481.879,
+  "duration": 4.16
+ },
+ {
+  "text": "at the top of the exceptions hierarchy",
+  "start": 484.12,
+  "duration": 3.72
+ },
+ {
+  "text": "we have the throwable class which",
+  "start": 486.039,
+  "duration": 4.241
+ },
+ {
+  "text": "defines the common characteristics for",
+  "start": 487.84,
+  "duration": 4.6
+ },
+ {
+  "text": "all exceptions and errors like an error",
+  "start": 490.28,
+  "duration": 4.319
+ },
+ {
+  "text": "message and the stack Trace so every",
+  "start": 492.44,
+  "duration": 4.159
+ },
+ {
+  "text": "kind of exception or error has an error",
+  "start": 494.599,
+  "duration": 4.401
+ },
+ {
+  "text": "message and a stack Trace below this",
+  "start": 496.599,
+  "duration": 4.921
+ },
+ {
+  "text": "class we have two classes exception and",
+  "start": 499.0,
+  "duration": 4.8
+ },
+ {
+  "text": "error the error class and all its",
+  "start": 501.52,
+  "duration": 4.359
+ },
+ {
+  "text": "subtypes represent errors that are",
+  "start": 503.8,
+  "duration": 4.239
+ },
+ {
+  "text": "external to our application like out of",
+  "start": 505.879,
+  "duration": 4.6
+ },
+ {
+  "text": "memory error they exception class is the",
+  "start": 508.039,
+  "duration": 4.8
+ },
+ {
+  "text": "parent for all checked and unchecked",
+  "start": 510.479,
+  "duration": 4.761
+ },
+ {
+  "text": "exceptions below this class we have the",
+  "start": 512.839,
+  "duration": 4.76
+ },
+ {
+  "text": "runtime exception class which represents",
+  "start": 515.24,
+  "duration": 5.279
+ },
+ {
+  "text": "runtime or unchecked exceptions so if an",
+  "start": 517.599,
+  "duration": 5.081
+ },
+ {
+  "text": "exception class derives from the runtime",
+  "start": 520.519,
+  "duration": 4.561
+ },
+ {
+  "text": "exception it's considered an unchecked",
+  "start": 522.68,
+  "duration": 4.4
+ },
+ {
+  "text": "exception otherwise it's a checked",
+  "start": 525.08,
+  "duration": 4.199
+ },
+ {
+  "text": "exception I know this is a bit weird",
+  "start": 527.08,
+  "duration": 3.879
+ },
+ {
+  "text": "because we may think that any classes",
+  "start": 529.279,
+  "duration": 3.321
+ },
+ {
+  "text": "that derive from the exception class is",
+  "start": 530.959,
+  "duration": 4.201
+ },
+ {
+  "text": "a checked exception so runtime exception",
+  "start": 532.6,
+  "duration": 4.48
+ },
+ {
+  "text": "should also be a checked exception but",
+  "start": 535.16,
+  "duration": 4.679
+ },
+ {
+  "text": "that's not how it works why honestly I",
+  "start": 537.08,
+  "duration": 4.24
+ },
+ {
+  "text": "have no clue you have to ask the",
+  "start": 539.839,
+  "duration": 3.761
+ },
+ {
+  "text": "developers of java so let's quickly",
+  "start": 541.32,
+  "duration": 4.36
+ },
+ {
+  "text": "explore this hierarchy in Java",
+  "start": 543.6,
+  "duration": 5.72
+ },
+ {
+  "text": "documentation so we search for Java null",
+  "start": 545.68,
+  "duration": 6.36
+ },
+ {
+  "text": "pointer",
+  "start": 549.32,
+  "duration": 2.72
+ },
+ {
+  "text": "exception here's a documentation on",
+  "start": 552.399,
+  "duration": 4.761
+ },
+ {
+  "text": "oracle.com",
+  "start": 555.399,
+  "duration": 3.761
+ },
+ {
+  "text": "all right look at the exception",
+  "start": 557.16,
+  "duration": 4.0
+ },
+ {
+  "text": "hierarchy so here we have the not",
+  "start": 559.16,
+  "duration": 4.52
+ },
+ {
+  "text": "pointer exception this class derives",
+  "start": 561.16,
+  "duration": 4.96
+ },
+ {
+  "text": "from the runtime exception which deres",
+  "start": 563.68,
+  "duration": 4.52
+ },
+ {
+  "text": "from the exception class which in turn",
+  "start": 566.12,
+  "duration": 4.279
+ },
+ {
+  "text": "derives from the throw able and as you",
+  "start": 568.2,
+  "duration": 4.6
+ },
+ {
+  "text": "can see the object class is the parent",
+  "start": 570.399,
+  "duration": 5.241
+ },
+ {
+  "text": "of all classes in Java now if you're",
+  "start": 572.8,
+  "duration": 4.76
+ },
+ {
+  "text": "curious what other runtime exceptions we",
+  "start": 575.64,
+  "duration": 6.439
+ },
+ {
+  "text": "have you can go here and under direct",
+  "start": 577.56,
+  "duration": 6.959
+ },
+ {
+  "text": "known sub classes you can see all types",
+  "start": 582.079,
+  "duration": 4.481
+ },
+ {
+  "text": "of runtime exceptions now you don't",
+  "start": 584.519,
+  "duration": 3.641
+ },
+ {
+  "text": "really need to learn about each of these",
+  "start": 586.56,
+  "duration": 3.76
+ },
+ {
+  "text": "individually you will get to know them",
+  "start": 588.16,
+  "duration": 4.119
+ },
+ {
+  "text": "as you build Java applications some of",
+  "start": 590.32,
+  "duration": 3.959
+ },
+ {
+  "text": "them may never occur to you so don't",
+  "start": 592.279,
+  "duration": 3.761
+ },
+ {
+  "text": "worry about learning all types of",
+  "start": 594.279,
+  "duration": 3.921
+ },
+ {
+  "text": "exceptions in Java next I'm going to",
+  "start": 596.04,
+  "duration": 5.28
+ },
+ {
+  "text": "show you how to handle",
+  "start": 598.2,
+  "duration": 3.12
+ },
+ {
+  "text": "[Music]",
+  "start": 603.09,
+  "duration": 4.989
+ },
+ {
+  "text": "exceptions now let's see how we can",
+  "start": 606.2,
+  "duration": 4.28
+ },
+ {
+  "text": "catch exceptions so let's create a file",
+  "start": 608.079,
+  "duration": 5.721
+ },
+ {
+  "text": "reader object reader we set it to a new",
+  "start": 610.48,
+  "duration": 7.08
+ },
+ {
+  "text": "file reader and here we type file.txt",
+  "start": 613.8,
+  "duration": 6.479
+ },
+ {
+  "text": "the name doesn't matter now right after",
+  "start": 617.56,
+  "duration": 6.0
+ },
+ {
+  "text": "this line we print a message like file",
+  "start": 620.279,
+  "duration": 5.8
+ },
+ {
+  "text": "open now we have a compilation error",
+  "start": 623.56,
+  "duration": 4.56
+ },
+ {
+  "text": "because we haven't handled the file not",
+  "start": 626.079,
+  "duration": 4.2
+ },
+ {
+  "text": "found exception to do this we should",
+  "start": 628.12,
+  "duration": 5.32
+ },
+ {
+  "text": "wrap this code inside a tri block so we",
+  "start": 630.279,
+  "duration": 6.081
+ },
+ {
+  "text": "type try followed by curly braces to",
+  "start": 633.44,
+  "duration": 6.0
+ },
+ {
+  "text": "indicate a block of code then we move",
+  "start": 636.36,
+  "duration": 6.76
+ },
+ {
+  "text": "these lines inside this Tri block now",
+  "start": 639.44,
+  "duration": 6.12
+ },
+ {
+  "text": "right after the tri block we type the",
+  "start": 643.12,
+  "duration": 5.159
+ },
+ {
+  "text": "catch clause and here in parenthesis we",
+  "start": 645.56,
+  "duration": 4.719
+ },
+ {
+  "text": "specify the type of exception we want to",
+  "start": 648.279,
+  "duration": 5.201
+ },
+ {
+  "text": "catch in this case File not found",
+  "start": 650.279,
+  "duration": 6.401
+ },
+ {
+  "text": "exception then we give it a name by",
+  "start": 653.48,
+  "duration": 6.0
+ },
+ {
+  "text": "convention we call this object X as in",
+  "start": 656.68,
+  "duration": 5.56
+ },
+ {
+  "text": "short for exception so this x object is",
+  "start": 659.48,
+  "duration": 4.919
+ },
+ {
+  "text": "an instance of the file not found",
+  "start": 662.24,
+  "duration": 4.2
+ },
+ {
+  "text": "exception it's an object that contains",
+  "start": 664.399,
+  "duration": 5.841
+ },
+ {
+  "text": "information about this exception so here",
+  "start": 666.44,
+  "duration": 6.36
+ },
+ {
+  "text": "we add another block and in this block",
+  "start": 670.24,
+  "duration": 5.32
+ },
+ {
+  "text": "we print a friendly message to the user",
+  "start": 672.8,
+  "duration": 6.8
+ },
+ {
+  "text": "something like file does not exist now",
+  "start": 675.56,
+  "duration": 6.68
+ },
+ {
+  "text": "let's run the",
+  "start": 679.6,
+  "duration": 2.64
+ },
+ {
+  "text": "program our program didn't crash this is",
+  "start": 682.56,
+  "duration": 5.36
+ },
+ {
+  "text": "the proper way to handle checked",
+  "start": 685.279,
+  "duration": 5.281
+ },
+ {
+  "text": "exceptions now we can also get the",
+  "start": 687.92,
+  "duration": 5.919
+ },
+ {
+  "text": "message from this exception object so we",
+  "start": 690.56,
+  "duration": 6.8
+ },
+ {
+  "text": "type x. getet message this returns a",
+  "start": 693.839,
+  "duration": 6.0
+ },
+ {
+  "text": "string so we can print it another the",
+  "start": 697.36,
+  "duration": 5.96
+ },
+ {
+  "text": "terminal file.txt no such file or",
+  "start": 699.839,
+  "duration": 5.881
+ },
+ {
+  "text": "directory this error message is defined",
+  "start": 703.32,
+  "duration": 4.92
+ },
+ {
+  "text": "in the file not found exception class",
+  "start": 705.72,
+  "duration": 5.559
+ },
+ {
+  "text": "okay now what",
+  "start": 708.24,
+  "duration": 5.719
+ },
+ {
+  "text": "happened to this statement over here we",
+  "start": 711.279,
+  "duration": 5.0
+ },
+ {
+  "text": "tried to print file open but we are not",
+  "start": 713.959,
+  "duration": 5.361
+ },
+ {
+  "text": "seeing that message here's the reason",
+  "start": 716.279,
+  "duration": 5.56
+ },
+ {
+  "text": "when the line throws an exception the",
+  "start": 719.32,
+  "duration": 4.84
+ },
+ {
+  "text": "control moves to the catch block for",
+  "start": 721.839,
+  "duration": 5.24
+ },
+ {
+  "text": "that exception so the code that we have",
+  "start": 724.16,
+  "duration": 5.4
+ },
+ {
+  "text": "after the offending line will not be",
+  "start": 727.079,
+  "duration": 5.281
+ },
+ {
+  "text": "executed however if I take this line and",
+  "start": 729.56,
+  "duration": 5.36
+ },
+ {
+  "text": "put it after our Tri catch",
+  "start": 732.36,
+  "duration": 6.88
+ },
+ {
+  "text": "block it will get executed take a",
+  "start": 734.92,
+  "duration": 7.159
+ },
+ {
+  "text": "look so now we have file",
+  "start": 739.24,
+  "duration": 5.08
+ },
+ {
+  "text": "open so this is how we can catch",
+  "start": 742.079,
+  "duration": 4.44
+ },
+ {
+  "text": "exceptions in Java now let me show you a",
+  "start": 744.32,
+  "duration": 4.56
+ },
+ {
+  "text": "trick I'm going to take this line out of",
+  "start": 746.519,
+  "duration": 5.961
+ },
+ {
+  "text": "our Tri block put it over here and then",
+  "start": 748.88,
+  "duration": 6.36
+ },
+ {
+  "text": "delete the rest of this code so let's",
+  "start": 752.48,
+  "duration": 5.52
+ },
+ {
+  "text": "say you're creating a file reader object",
+  "start": 755.24,
+  "duration": 4.48
+ },
+ {
+  "text": "and the compiler is complaining that we",
+  "start": 758.0,
+  "duration": 4.44
+ },
+ {
+  "text": "haven't handled this checked exception",
+  "start": 759.72,
+  "duration": 5.28
+ },
+ {
+  "text": "now we don't have to manually type A TR",
+  "start": 762.44,
+  "duration": 4.56
+ },
+ {
+  "text": "catch block we can put the carrot over",
+  "start": 765.0,
+  "duration": 5.399
+ },
+ {
+  "text": "here press alt and enter and select",
+  "start": 767.0,
+  "duration": 5.839
+ },
+ {
+  "text": "surround with TR",
+  "start": 770.399,
+  "duration": 5.521
+ },
+ {
+  "text": "catch isn't that beautiful so intellig",
+  "start": 772.839,
+  "duration": 5.041
+ },
+ {
+  "text": "automatically created this Tri catch",
+  "start": 775.92,
+  "duration": 4.359
+ },
+ {
+  "text": "block for us now here we're calling the",
+  "start": 777.88,
+  "duration": 4.399
+ },
+ {
+  "text": "print stack Trace method of this",
+  "start": 780.279,
+  "duration": 4.281
+ },
+ {
+  "text": "exception object this will show us",
+  "start": 782.279,
+  "duration": 4.36
+ },
+ {
+  "text": "something like what you saw",
+  "start": 784.56,
+  "duration": 5.079
+ },
+ {
+  "text": "before so we got an exception of type",
+  "start": 786.639,
+  "duration": 4.921
+ },
+ {
+  "text": "file not found exception here's the",
+  "start": 789.639,
+  "duration": 4.241
+ },
+ {
+  "text": "error associated with this exception now",
+  "start": 791.56,
+  "duration": 4.959
+ },
+ {
+  "text": "look at the stack trace this exception",
+  "start": 793.88,
+  "duration": 5.079
+ },
+ {
+  "text": "was thrown from the file input stream",
+  "start": 796.519,
+  "duration": 4.481
+ },
+ {
+  "text": "class this is not part of our project",
+  "start": 798.959,
+  "duration": 4.32
+ },
+ {
+  "text": "this is part of the standard Java",
+  "start": 801.0,
+  "duration": 5.04
+ },
+ {
+  "text": "Library so in our show method when we",
+  "start": 803.279,
+  "duration": 5.481
+ },
+ {
+  "text": "try to create a new file reader the",
+  "start": 806.04,
+  "duration": 4.359
+ },
+ {
+  "text": "constru structor of the file reader was",
+  "start": 808.76,
+  "duration": 3.879
+ },
+ {
+  "text": "called and then internally this class",
+  "start": 810.399,
+  "duration": 4.521
+ },
+ {
+  "text": "works with another class called file",
+  "start": 812.639,
+  "duration": 4.44
+ },
+ {
+  "text": "input stream here we have a few method",
+  "start": 814.92,
+  "duration": 5.24
+ },
+ {
+  "text": "calls and this is where the exception",
+  "start": 817.079,
+  "duration": 5.601
+ },
+ {
+  "text": "was thrown so sometimes you see a long",
+  "start": 820.16,
+  "duration": 4.84
+ },
+ {
+  "text": "stack Trace because of the method calls",
+  "start": 822.68,
+  "duration": 4.68
+ },
+ {
+  "text": "in the Java standard library or other",
+  "start": 825.0,
+  "duration": 4.44
+ },
+ {
+  "text": "libraries that you use next we're going",
+  "start": 827.36,
+  "duration": 4.479
+ },
+ {
+  "text": "to talk about catching multiple types of",
+  "start": 829.44,
+  "duration": 5.399
+ },
+ {
+  "text": "exceptions",
+  "start": 831.839,
+  "duration": 3.0
+ },
+ {
+  "text": "[Music]",
+  "start": 835.4,
+  "duration": 5.72
+ },
+ {
+  "text": "sometimes we need to catch multiple",
+  "start": 839.72,
+  "duration": 3.919
+ },
+ {
+  "text": "types of exceptions for example after",
+  "start": 841.12,
+  "duration": 6.839
+ },
+ {
+  "text": "reading a file let's call reader. read",
+  "start": 843.639,
+  "duration": 6.401
+ },
+ {
+  "text": "this reads one character and returns its",
+  "start": 847.959,
+  "duration": 4.401
+ },
+ {
+  "text": "numeric value so let's store it in a",
+  "start": 850.04,
+  "duration": 5.68
+ },
+ {
+  "text": "variable called value now here we have",
+  "start": 852.36,
+  "duration": 5.279
+ },
+ {
+  "text": "another compilation error because we",
+  "start": 855.72,
+  "duration": 4.559
+ },
+ {
+  "text": "haven't handled the io exception so this",
+  "start": 857.639,
+  "duration": 5.44
+ },
+ {
+  "text": "read method May throw an IO exception if",
+  "start": 860.279,
+  "duration": 5.0
+ },
+ {
+  "text": "it cannot read data from this file to",
+  "start": 863.079,
+  "duration": 4.401
+ },
+ {
+  "text": "solve this problem we need to type",
+  "start": 865.279,
+  "duration": 5.24
+ },
+ {
+  "text": "another catch Clause here so catch right",
+  "start": 867.48,
+  "duration": 5.52
+ },
+ {
+  "text": "here we want to catch an iio exception",
+  "start": 870.519,
+  "duration": 3.641
+ },
+ {
+  "text": "we give it a",
+  "start": 873.0,
+  "duration": 4.16
+ },
+ {
+  "text": "name and in this block we can print a",
+  "start": 874.16,
+  "duration": 6.64
+ },
+ {
+  "text": "message like could not read",
+  "start": 877.16,
+  "duration": 6.919
+ },
+ {
+  "text": "data the exception is gone now we have",
+  "start": 880.8,
+  "duration": 6.08
+ },
+ {
+  "text": "multiple catch blocks and each cat",
+  "start": 884.079,
+  "duration": 5.641
+ },
+ {
+  "text": "block targets a specific type of",
+  "start": 886.88,
+  "duration": 5.72
+ },
+ {
+  "text": "exception so only one of these will be",
+  "start": 889.72,
+  "duration": 5.799
+ },
+ {
+  "text": "executed in this case we try to open a",
+  "start": 892.6,
+  "duration": 5.44
+ },
+ {
+  "text": "file that doesn't exist so this line",
+  "start": 895.519,
+  "duration": 5.601
+ },
+ {
+  "text": "will throw a file not found exception",
+  "start": 898.04,
+  "duration": 5.44
+ },
+ {
+  "text": "and this catch block will catch that",
+  "start": 901.12,
+  "duration": 4.92
+ },
+ {
+  "text": "exception now the code inside this catch",
+  "start": 903.48,
+  "duration": 5.159
+ },
+ {
+  "text": "block will get executed and after that",
+  "start": 906.04,
+  "duration": 5.84
+ },
+ {
+  "text": "the control will move over here so this",
+  "start": 908.639,
+  "duration": 5.76
+ },
+ {
+  "text": "second catch block will get ignored okay",
+  "start": 911.88,
+  "duration": 4.44
+ },
+ {
+  "text": "so we have multiple catch blocks and",
+  "start": 914.399,
+  "duration": 4.481
+ },
+ {
+  "text": "each catch block targets a specific type",
+  "start": 916.32,
+  "duration": 5.12
+ },
+ {
+  "text": "of exception now does the order of these",
+  "start": 918.88,
+  "duration": 6.199
+ },
+ {
+  "text": "catch blocks matter sometimes it does so",
+  "start": 921.44,
+  "duration": 7.079
+ },
+ {
+  "text": "if I move this cat block over here you",
+  "start": 925.079,
+  "duration": 5.401
+ },
+ {
+  "text": "see a comp compation error the Java",
+  "start": 928.519,
+  "duration": 4.361
+ },
+ {
+  "text": "compiler is saying that we have already",
+  "start": 930.48,
+  "duration": 4.56
+ },
+ {
+  "text": "caught the F not found exception what",
+  "start": 932.88,
+  "duration": 4.48
+ },
+ {
+  "text": "does this mean well let's look at the",
+  "start": 935.04,
+  "duration": 4.239
+ },
+ {
+  "text": "documentation for the file not found",
+  "start": 937.36,
+  "duration": 5.719
+ },
+ {
+  "text": "exception class so we type Java file not",
+  "start": 939.279,
+  "duration": 6.081
+ },
+ {
+  "text": "found",
+  "start": 943.079,
+  "duration": 2.281
+ },
+ {
+  "text": "exception here it",
+  "start": 945.959,
+  "duration": 6.641
+ },
+ {
+  "text": "is okay so this class extends the io",
+  "start": 948.72,
+  "duration": 6.44
+ },
+ {
+  "text": "exception class and that means if we",
+  "start": 952.6,
+  "duration": 5.719
+ },
+ {
+  "text": "have a cach class for an IO exception we",
+  "start": 955.16,
+  "duration": 4.28
+ },
+ {
+  "text": "don't need",
+  "start": 958.319,
+  "duration": 2.921
+ },
+ {
+  "text": "this find not found",
+  "start": 959.44,
+  "duration": 4.079
+ },
+ {
+  "text": "exception this is the polymorphism",
+  "start": 961.24,
+  "duration": 4.2
+ },
+ {
+  "text": "principle of objectoriented programming",
+  "start": 963.519,
+  "duration": 3.68
+ },
+ {
+  "text": "we talked about this in the second part",
+  "start": 965.44,
+  "duration": 4.28
+ },
+ {
+  "text": "of this course let me show you if I have",
+  "start": 967.199,
+  "duration": 4.88
+ },
+ {
+  "text": "a variable of type IO exception let's",
+  "start": 969.72,
+  "duration": 5.28
+ },
+ {
+  "text": "call it X I can set this variable to a",
+  "start": 972.079,
+  "duration": 5.88
+ },
+ {
+  "text": "new instance of IO exception or any",
+  "start": 975.0,
+  "duration": 5.12
+ },
+ {
+  "text": "classes that extend the io exception",
+  "start": 977.959,
+  "duration": 5.481
+ },
+ {
+  "text": "class so we can set this to a new file",
+  "start": 980.12,
+  "duration": 5.079
+ },
+ {
+  "text": "not found",
+  "start": 983.44,
+  "duration": 5.079
+ },
+ {
+  "text": "exception this is polymorphism an object",
+  "start": 985.199,
+  "duration": 7.2
+ },
+ {
+  "text": "may take take different forms so if you",
+  "start": 988.519,
+  "duration": 6.8
+ },
+ {
+  "text": "have a catch Clause to catch an IO",
+  "start": 992.399,
+  "duration": 5.281
+ },
+ {
+  "text": "exception this catch Clause can catch an",
+  "start": 995.319,
+  "duration": 4.921
+ },
+ {
+  "text": "IO exception or any of its derivatives",
+  "start": 997.68,
+  "duration": 5.24
+ },
+ {
+  "text": "any classes that extend the io exception",
+  "start": 1000.24,
+  "duration": 5.12
+ },
+ {
+  "text": "class okay now sometimes we want to",
+  "start": 1002.92,
+  "duration": 4.32
+ },
+ {
+  "text": "treat these exceptions the same way for",
+  "start": 1005.36,
+  "duration": 4.32
+ },
+ {
+  "text": "example here we can display a generic",
+  "start": 1007.24,
+  "duration": 4.719
+ },
+ {
+  "text": "error message but other times we want to",
+  "start": 1009.68,
+  "duration": 4.56
+ },
+ {
+  "text": "handle them differently if that is the",
+  "start": 1011.959,
+  "duration": 5.24
+ },
+ {
+  "text": "case then we need to bring back this",
+  "start": 1014.24,
+  "duration": 5.32
+ },
+ {
+  "text": "catch clause and put it before for the",
+  "start": 1017.199,
+  "duration": 5.041
+ },
+ {
+  "text": "first catch Clause so now if we get a",
+  "start": 1019.56,
+  "duration": 5.479
+ },
+ {
+  "text": "file not found exception we can print a",
+  "start": 1022.24,
+  "duration": 5.679
+ },
+ {
+  "text": "message like file does not",
+  "start": 1025.039,
+  "duration": 5.441
+ },
+ {
+  "text": "exist so we giving the user a more",
+  "start": 1027.919,
+  "duration": 6.481
+ },
+ {
+  "text": "specific error message okay now as",
+  "start": 1030.48,
+  "duration": 7.079
+ },
+ {
+  "text": "another example let's create a new",
+  "start": 1034.4,
+  "duration": 6.76
+ },
+ {
+  "text": "simple date format object and call the",
+  "start": 1037.559,
+  "duration": 5.12
+ },
+ {
+  "text": "parse",
+  "start": 1041.16,
+  "duration": 3.48
+ },
+ {
+  "text": "method now here we have another",
+  "start": 1042.679,
+  "duration": 3.76
+ },
+ {
+  "text": "compilation error because this parse",
+  "start": 1044.64,
+  "duration": 4.68
+ },
+ {
+  "text": "method May throw an exception of type Ty",
+  "start": 1046.439,
+  "duration": 5.36
+ },
+ {
+  "text": "parse exception now we can put the car",
+  "start": 1049.32,
+  "duration": 5.359
+ },
+ {
+  "text": "over here press alt and enter and have",
+  "start": 1051.799,
+  "duration": 6.0
+ },
+ {
+  "text": "intellig add a catch clause for us there",
+  "start": 1054.679,
+  "duration": 5.401
+ },
+ {
+  "text": "you go so it's right",
+  "start": 1057.799,
+  "duration": 5.521
+ },
+ {
+  "text": "here now we have three catch Clauses",
+  "start": 1060.08,
+  "duration": 4.959
+ },
+ {
+  "text": "let's say we want to treat all of these",
+  "start": 1063.32,
+  "duration": 4.12
+ },
+ {
+  "text": "the same way so first we can get rid of",
+  "start": 1065.039,
+  "duration": 5.481
+ },
+ {
+  "text": "the file not found exception now we have",
+  "start": 1067.44,
+  "duration": 5.44
+ },
+ {
+  "text": "two catch Clauses we can combine these",
+  "start": 1070.52,
+  "duration": 4.88
+ },
+ {
+  "text": "using a vertical bar so right after IO",
+  "start": 1072.88,
+  "duration": 5.64
+ },
+ {
+  "text": "exception we type a vertical bar then we",
+  "start": 1075.4,
+  "duration": 6.279
+ },
+ {
+  "text": "type parse exception and with this we",
+  "start": 1078.52,
+  "duration": 6.36
+ },
+ {
+  "text": "don't need the second catch",
+  "start": 1081.679,
+  "duration": 5.761
+ },
+ {
+  "text": "Clause so this block can catch",
+  "start": 1084.88,
+  "duration": 5.919
+ },
+ {
+  "text": "exceptions of type IO exception or parse",
+  "start": 1087.44,
+  "duration": 5.479
+ },
+ {
+  "text": "exception so these are different ways to",
+  "start": 1090.799,
+  "duration": 4.321
+ },
+ {
+  "text": "catch multiple exceptions the approach",
+  "start": 1092.919,
+  "duration": 3.481
+ },
+ {
+  "text": "you take really depends on your",
+  "start": 1095.12,
+  "duration": 3.679
+ },
+ {
+  "text": "application and its requirements next",
+  "start": 1096.4,
+  "duration": 6.08
+ },
+ {
+  "text": "we're going to talk about the finally",
+  "start": 1098.799,
+  "duration": 3.681
+ },
+ {
+  "text": "[Music]",
+  "start": 1104.44,
+  "duration": 5.719
+ },
+ {
+  "text": "block let's say imagine this file exists",
+  "start": 1107.48,
+  "duration": 4.96
+ },
+ {
+  "text": "so we successfully open it for reading",
+  "start": 1110.159,
+  "duration": 4.441
+ },
+ {
+  "text": "but something goes wrong when we try to",
+  "start": 1112.44,
+  "duration": 4.119
+ },
+ {
+  "text": "read data from this file this could",
+  "start": 1114.6,
+  "duration": 4.199
+ },
+ {
+  "text": "happen because of a hardware problem now",
+  "start": 1116.559,
+  "duration": 4.24
+ },
+ {
+  "text": "we have a problem in this code the",
+  "start": 1118.799,
+  "duration": 4.561
+ },
+ {
+  "text": "problem is that we have opened this file",
+  "start": 1120.799,
+  "duration": 4.841
+ },
+ {
+  "text": "for reading but nowhere we have closed",
+  "start": 1123.36,
+  "duration": 4.52
+ },
+ {
+  "text": "it file handles are operating system",
+  "start": 1125.64,
+  "duration": 4.279
+ },
+ {
+  "text": "resources so whenever we get them we",
+  "start": 1127.88,
+  "duration": 4.2
+ },
+ {
+  "text": "should always release them otherwise",
+  "start": 1129.919,
+  "duration": 4.481
+ },
+ {
+  "text": "other processes may not be able to",
+  "start": 1132.08,
+  "duration": 4.8
+ },
+ {
+  "text": "access these resources so somewhere in",
+  "start": 1134.4,
+  "duration": 5.04
+ },
+ {
+  "text": "this code we should write",
+  "start": 1136.88,
+  "duration": 5.6
+ },
+ {
+  "text": "reader. close now there is a problem",
+  "start": 1139.44,
+  "duration": 5.88
+ },
+ {
+  "text": "with this implementation can you tell",
+  "start": 1142.48,
+  "duration": 4.88
+ },
+ {
+  "text": "the problem is that if this line throws",
+  "start": 1145.32,
+  "duration": 4.76
+ },
+ {
+  "text": "an exception the runtime will pass the",
+  "start": 1147.36,
+  "duration": 5.76
+ },
+ {
+  "text": "control to this catch block so this line",
+  "start": 1150.08,
+  "duration": 5.32
+ },
+ {
+  "text": "will never get executed now what if we",
+  "start": 1153.12,
+  "duration": 5.559
+ },
+ {
+  "text": "put this line after our TR catch",
+  "start": 1155.4,
+  "duration": 5.68
+ },
+ {
+  "text": "block now the reader variable is not",
+  "start": 1158.679,
+  "duration": 4.721
+ },
+ {
+  "text": "recognized because we have declared it",
+  "start": 1161.08,
+  "duration": 4.28
+ },
+ {
+  "text": "inside this Tri block so it's only",
+  "start": 1163.4,
+  "duration": 4.32
+ },
+ {
+  "text": "accessible in this block but let's not",
+  "start": 1165.36,
+  "duration": 3.96
+ },
+ {
+  "text": "worry about it for a second",
+  "start": 1167.72,
+  "duration": 3.28
+ },
+ {
+  "text": "the problem with this implementation is",
+  "start": 1169.32,
+  "duration": 4.239
+ },
+ {
+  "text": "that sometime in the future another",
+  "start": 1171.0,
+  "duration": 4.919
+ },
+ {
+  "text": "developer might come here and write some",
+  "start": 1173.559,
+  "duration": 5.36
+ },
+ {
+  "text": "extra code and this code May throw an",
+  "start": 1175.919,
+  "duration": 6.041
+ },
+ {
+  "text": "exception again our reader is not going",
+  "start": 1178.919,
+  "duration": 5.961
+ },
+ {
+  "text": "to get closed the proper way to handle",
+  "start": 1181.96,
+  "duration": 4.599
+ },
+ {
+  "text": "these kind of scenarios is to use the",
+  "start": 1184.88,
+  "duration": 4.159
+ },
+ {
+  "text": "finally block so right after the catch",
+  "start": 1186.559,
+  "duration": 4.36
+ },
+ {
+  "text": "block we type",
+  "start": 1189.039,
+  "duration": 4.561
+ },
+ {
+  "text": "finally now in this block we can release",
+  "start": 1190.919,
+  "duration": 5.441
+ },
+ {
+  "text": "external resources like file handles",
+  "start": 1193.6,
+  "duration": 4.8
+ },
+ {
+  "text": "database connections network connections",
+  "start": 1196.36,
+  "duration": 5.559
+ },
+ {
+  "text": "and so on so here we should typee",
+  "start": 1198.4,
+  "duration": 7.04
+ },
+ {
+  "text": "reader. close but once again reader is",
+  "start": 1201.919,
+  "duration": 5.841
+ },
+ {
+  "text": "not recognized because it's only",
+  "start": 1205.44,
+  "duration": 4.8
+ },
+ {
+  "text": "accessible in the tri block to solve",
+  "start": 1207.76,
+  "duration": 4.56
+ },
+ {
+  "text": "this problem we need to declare this",
+  "start": 1210.24,
+  "duration": 6.0
+ },
+ {
+  "text": "before our Tri block so we type file",
+  "start": 1212.32,
+  "duration": 5.839
+ },
+ {
+  "text": "reader",
+  "start": 1216.24,
+  "duration": 5.559
+ },
+ {
+  "text": "reader and then set it over here and by",
+  "start": 1218.159,
+  "duration": 6.121
+ },
+ {
+  "text": "the way we cannot use VAR over here",
+  "start": 1221.799,
+  "duration": 4.441
+ },
+ {
+  "text": "because we can use VAR only when we set",
+  "start": 1224.28,
+  "duration": 4.759
+ },
+ {
+  "text": "this to a new instance of a class so the",
+  "start": 1226.24,
+  "duration": 5.2
+ },
+ {
+  "text": "compiler knows that this object is an",
+  "start": 1229.039,
+  "duration": 4.801
+ },
+ {
+  "text": "instance of the file reader class in",
+  "start": 1231.44,
+  "duration": 4.8
+ },
+ {
+  "text": "this case we're not initializing this",
+  "start": 1233.84,
+  "duration": 4.88
+ },
+ {
+  "text": "variable so the compiler doesn't know",
+  "start": 1236.24,
+  "duration": 5.4
+ },
+ {
+  "text": "what is the type of this variable okay",
+  "start": 1238.72,
+  "duration": 7.16
+ },
+ {
+  "text": "so let's type file reader now we have a",
+  "start": 1241.64,
+  "duration": 7.0
+ },
+ {
+  "text": "compilation error variable reader might",
+  "start": 1245.88,
+  "duration": 4.919
+ },
+ {
+  "text": "not have been initialized because in",
+  "start": 1248.64,
+  "duration": 4.24
+ },
+ {
+  "text": "Java before we can access an object we",
+  "start": 1250.799,
+  "duration": 4.76
+ },
+ {
+  "text": "should always initialize it so if this",
+  "start": 1252.88,
+  "duration": 5.52
+ },
+ {
+  "text": "line doesn't get executed if it throws",
+  "start": 1255.559,
+  "duration": 5.161
+ },
+ {
+  "text": "an exception we'll try to use an",
+  "start": 1258.4,
+  "duration": 4.72
+ },
+ {
+  "text": "uninitialized object to solve this",
+  "start": 1260.72,
+  "duration": 4.319
+ },
+ {
+  "text": "problem we need to",
+  "start": 1263.12,
+  "duration": 4.72
+ },
+ {
+  "text": "explicitly set this to null the",
+  "start": 1265.039,
+  "duration": 4.841
+ },
+ {
+  "text": "compilation error is gone now we have a",
+  "start": 1267.84,
+  "duration": 3.48
+ },
+ {
+  "text": "different kind of error we'll talk about",
+  "start": 1269.88,
+  "duration": 4.039
+ },
+ {
+  "text": "that in a second but first let's add an",
+  "start": 1271.32,
+  "duration": 4.959
+ },
+ {
+  "text": "if statement we want to call the close",
+  "start": 1273.919,
+  "duration": 5.321
+ },
+ {
+  "text": "method only if the reader is not null so",
+  "start": 1276.279,
+  "duration": 7.841
+ },
+ {
+  "text": "if reader is not null then close it but",
+  "start": 1279.24,
+  "duration": 7.52
+ },
+ {
+  "text": "what is this compilation error onh",
+  "start": 1284.12,
+  "duration": 5.12
+ },
+ {
+  "text": "handle exception IO exception",
+  "start": 1286.76,
+  "duration": 5.68
+ },
+ {
+  "text": "so the close method may also throw an IO",
+  "start": 1289.24,
+  "duration": 5.559
+ },
+ {
+  "text": "exception to solve this problem we need",
+  "start": 1292.44,
+  "duration": 5.04
+ },
+ {
+  "text": "to wrap this inside the tri catch block",
+  "start": 1294.799,
+  "duration": 5.321
+ },
+ {
+  "text": "so we put the car over here press alt",
+  "start": 1297.48,
+  "duration": 6.079
+ },
+ {
+  "text": "and enter and then surround with TR",
+  "start": 1300.12,
+  "duration": 8.159
+ },
+ {
+  "text": "catch so here's the final result now",
+  "start": 1303.559,
+  "duration": 7.081
+ },
+ {
+  "text": "this code looks really ugly I have to",
+  "start": 1308.279,
+  "duration": 3.681
+ },
+ {
+  "text": "admit that we have a much better",
+  "start": 1310.64,
+  "duration": 4.0
+ },
+ {
+  "text": "exception handling structure in C now",
+  "start": 1311.96,
+  "duration": 5.0
+ },
+ {
+  "text": "that aside what I want you to take away",
+  "start": 1314.64,
+  "duration": 4.919
+ },
+ {
+  "text": "here is that this final block will",
+  "start": 1316.96,
+  "duration": 4.8
+ },
+ {
+  "text": "always get executed whether we have an",
+  "start": 1319.559,
+  "duration": 4.441
+ },
+ {
+  "text": "exception or not if we don't have an",
+  "start": 1321.76,
+  "duration": 4.919
+ },
+ {
+  "text": "exception all the code inside the tri",
+  "start": 1324.0,
+  "duration": 4.76
+ },
+ {
+  "text": "block will get executed and then the",
+  "start": 1326.679,
+  "duration": 4.6
+ },
+ {
+  "text": "runter will pass control to the final",
+  "start": 1328.76,
+  "duration": 5.56
+ },
+ {
+  "text": "block if one of these lines throws an",
+  "start": 1331.279,
+  "duration": 5.241
+ },
+ {
+  "text": "exception one of our catch blocks will",
+  "start": 1334.32,
+  "duration": 5.32
+ },
+ {
+  "text": "get executed and then the finally block",
+  "start": 1336.52,
+  "duration": 5.48
+ },
+ {
+  "text": "will get executed so the finally block",
+  "start": 1339.64,
+  "duration": 5.72
+ },
+ {
+  "text": "will always get executed no matter what",
+  "start": 1342.0,
+  "duration": 5.72
+ },
+ {
+  "text": "now this implementation is really ugly",
+  "start": 1345.36,
+  "duration": 3.76
+ },
+ {
+  "text": "in the next video I'm going to show you",
+  "start": 1347.72,
+  "duration": 5.439
+ },
+ {
+  "text": "a better way to release external",
+  "start": 1349.12,
+  "duration": 4.039
+ },
+ {
+  "text": "resources thank you so much for watching",
+  "start": 1353.799,
+  "duration": 4.641
+ },
+ {
+  "text": "this video as I said this video is part",
+  "start": 1356.039,
+  "duration": 4.681
+ },
+ {
+  "text": "of my ultimate Java Mastery course that",
+  "start": 1358.44,
+  "duration": 3.88
+ },
+ {
+  "text": "teaches you everything you need to know",
+  "start": 1360.72,
+  "duration": 3.48
+ },
+ {
+  "text": "about Java from the basics to more",
+  "start": 1362.32,
+  "duration": 3.68
+ },
+ {
+  "text": "advanced concepts so if you want to",
+  "start": 1364.2,
+  "duration": 3.599
+ },
+ {
+  "text": "learn more I highly encourage you to",
+  "start": 1366.0,
+  "duration": 3.76
+ },
+ {
+  "text": "take the full course it's much faster",
+  "start": 1367.799,
+  "duration": 3.76
+ },
+ {
+  "text": "than jumping from one tutorial to",
+  "start": 1369.76,
+  "duration": 3.88
+ },
+ {
+  "text": "another if you're interested the link is",
+  "start": 1371.559,
+  "duration": 4.081
+ },
+ {
+  "text": "below this video thank you and have a",
+  "start": 1373.64,
+  "duration": 5.279
+ },
+ {
+  "text": "great day",
+  "start": 1375.64,
+  "duration": 3.279
+ },
+ {
+  "text": "[Music]",
+  "start": 1380.3,
+  "duration": 4.049
+ }
+]

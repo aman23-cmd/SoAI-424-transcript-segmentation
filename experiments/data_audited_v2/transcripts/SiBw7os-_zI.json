@@ -1,0 +1,4222 @@
+[
+ {
+  "text": "Hello everyone.",
+  "start": 0.64,
+  "duration": 3.64
+ },
+ {
+  "text": "Welcome to an introduction to",
+  "start": 2.48,
+  "duration": 4.48
+ },
+ {
+  "text": "object-oriented programming.",
+  "start": 4.28,
+  "duration": 4.16
+ },
+ {
+  "text": "In this course,",
+  "start": 6.96,
+  "duration": 2.76
+ },
+ {
+  "text": "we will be getting into what",
+  "start": 8.44,
+  "duration": 3.92
+ },
+ {
+  "text": "object-oriented programming means,",
+  "start": 9.72,
+  "duration": 4.76
+ },
+ {
+  "text": "as well as going over its four main",
+  "start": 12.36,
+  "duration": 3.92
+ },
+ {
+  "text": "principles.",
+  "start": 14.48,
+  "duration": 3.6
+ },
+ {
+  "text": "This course will assume that you have",
+  "start": 16.28,
+  "duration": 3.52
+ },
+ {
+  "text": "some knowledge of programming before",
+  "start": 18.08,
+  "duration": 3.48
+ },
+ {
+  "text": "hopping in.",
+  "start": 19.8,
+  "duration": 3.6
+ },
+ {
+  "text": "If that's not the case,",
+  "start": 21.56,
+  "duration": 3.48
+ },
+ {
+  "text": "I would suggest checking out our",
+  "start": 23.4,
+  "duration": 3.92
+ },
+ {
+  "text": "introduction to programming video, which",
+  "start": 25.04,
+  "duration": 4.64
+ },
+ {
+  "text": "will be linked in the description.",
+  "start": 27.32,
+  "duration": 4.6
+ },
+ {
+  "text": "That video will give you information on",
+  "start": 29.68,
+  "duration": 4.0
+ },
+ {
+  "text": "the basics of programming that are",
+  "start": 31.92,
+  "duration": 4.12
+ },
+ {
+  "text": "necessary to be able to understand more",
+  "start": 33.68,
+  "duration": 4.68
+ },
+ {
+  "text": "advanced topics, such as those covered",
+  "start": 36.04,
+  "duration": 3.84
+ },
+ {
+  "text": "in this video.",
+  "start": 38.36,
+  "duration": 3.16
+ },
+ {
+  "text": "For this lecture,",
+  "start": 39.88,
+  "duration": 3.72
+ },
+ {
+  "text": "we will be exploring object-oriented",
+  "start": 41.52,
+  "duration": 3.76
+ },
+ {
+  "text": "programming in a manner that will be",
+  "start": 43.6,
+  "duration": 3.64
+ },
+ {
+  "text": "applicable for its use in any",
+  "start": 45.28,
+  "duration": 3.72
+ },
+ {
+  "text": "programming language in which it is",
+  "start": 47.24,
+  "duration": 3.8
+ },
+ {
+  "text": "supported.",
+  "start": 49.0,
+  "duration": 3.88
+ },
+ {
+  "text": "Examples will be used to explain the",
+  "start": 51.04,
+  "duration": 3.96
+ },
+ {
+  "text": "concept being discussed.",
+  "start": 52.88,
+  "duration": 3.52
+ },
+ {
+  "text": "However, they will be explained well",
+  "start": 55.0,
+  "duration": 3.0
+ },
+ {
+  "text": "enough that specific knowledge of the",
+  "start": 56.4,
+  "duration": 3.64
+ },
+ {
+  "text": "language being used in the example will",
+  "start": 58.0,
+  "duration": 4.44
+ },
+ {
+  "text": "not be necessary.",
+  "start": 60.04,
+  "duration": 5.92
+ },
+ {
+  "text": "With that being said, let's get into it.",
+  "start": 62.44,
+  "duration": 5.36
+ },
+ {
+  "text": "In this first section,",
+  "start": 65.96,
+  "duration": 3.36
+ },
+ {
+  "text": "we will be going over what",
+  "start": 67.8,
+  "duration": 5.08
+ },
+ {
+  "text": "object-oriented programming actually is.",
+  "start": 69.32,
+  "duration": 5.08
+ },
+ {
+  "text": "In order to understand what",
+  "start": 72.88,
+  "duration": 4.0
+ },
+ {
+  "text": "object-oriented programming is, it's",
+  "start": 74.4,
+  "duration": 4.36
+ },
+ {
+  "text": "best to first understand what objects",
+  "start": 76.88,
+  "duration": 2.96
+ },
+ {
+  "text": "are.",
+  "start": 78.76,
+  "duration": 3.4
+ },
+ {
+  "text": "And in order to do that, it's best to",
+  "start": 79.84,
+  "duration": 3.96
+ },
+ {
+  "text": "first understand what primitive data",
+  "start": 82.16,
+  "duration": 2.88
+ },
+ {
+  "text": "types are.",
+  "start": 83.8,
+  "duration": 3.24
+ },
+ {
+  "text": "So, let's start there.",
+  "start": 85.04,
+  "duration": 3.88
+ },
+ {
+  "text": "Primitive data types are exactly what",
+  "start": 87.04,
+  "duration": 3.44
+ },
+ {
+  "text": "they sound like.",
+  "start": 88.92,
+  "duration": 3.84
+ },
+ {
+  "text": "Variables that store single, simple",
+  "start": 90.48,
+  "duration": 3.72
+ },
+ {
+  "text": "values.",
+  "start": 92.76,
+  "duration": 3.64
+ },
+ {
+  "text": "Examples of such primitive types are the",
+  "start": 94.2,
+  "duration": 6.12
+ },
+ {
+  "text": "byte, int, float, double,",
+  "start": 96.4,
+  "duration": 6.48
+ },
+ {
+  "text": "boolean, and char.",
+  "start": 100.32,
+  "duration": 4.96
+ },
+ {
+  "text": "These primitive types only act to store",
+  "start": 102.88,
+  "duration": 4.24
+ },
+ {
+  "text": "a single piece of data of a certain",
+  "start": 105.28,
+  "duration": 3.6
+ },
+ {
+  "text": "kind.",
+  "start": 107.12,
+  "duration": 3.84
+ },
+ {
+  "text": "And for a while, when programming was",
+  "start": 108.88,
+  "duration": 5.52
+ },
+ {
+  "text": "still developing, this was just fine.",
+  "start": 110.96,
+  "duration": 5.48
+ },
+ {
+  "text": "Many programs being written at the time",
+  "start": 114.4,
+  "duration": 4.6
+ },
+ {
+  "text": "weren't complex by today's standards.",
+  "start": 116.44,
+  "duration": 4.44
+ },
+ {
+  "text": "Thus, programmers could get away with",
+  "start": 119.0,
+  "duration": 4.8
+ },
+ {
+  "text": "only using these primitive types.",
+  "start": 120.88,
+  "duration": 5.68
+ },
+ {
+  "text": "However, as programs became larger and",
+  "start": 123.8,
+  "duration": 4.2
+ },
+ {
+  "text": "more complex,",
+  "start": 126.56,
+  "duration": 2.8
+ },
+ {
+  "text": "primitive data types weren't really",
+  "start": 128.0,
+  "duration": 3.52
+ },
+ {
+  "text": "cutting it anymore.",
+  "start": 129.36,
+  "duration": 3.68
+ },
+ {
+  "text": "Programmers began to want to group",
+  "start": 131.52,
+  "duration": 4.2
+ },
+ {
+  "text": "variables of similar type together.",
+  "start": 133.04,
+  "duration": 4.32
+ },
+ {
+  "text": "Why would this be useful?",
+  "start": 135.72,
+  "duration": 3.36
+ },
+ {
+  "text": "Well, to serve as an example, let's",
+  "start": 137.36,
+  "duration": 3.4
+ },
+ {
+  "text": "imagine you are trying to program a",
+  "start": 139.08,
+  "duration": 3.08
+ },
+ {
+  "text": "chess game.",
+  "start": 140.76,
+  "duration": 3.8
+ },
+ {
+  "text": "When programming a knight into the game,",
+  "start": 142.16,
+  "duration": 4.04
+ },
+ {
+  "text": "there are plenty of variables that you",
+  "start": 144.56,
+  "duration": 3.56
+ },
+ {
+  "text": "will need in order for the piece to work",
+  "start": 146.2,
+  "duration": 3.48
+ },
+ {
+  "text": "how it should.",
+  "start": 148.12,
+  "duration": 3.0
+ },
+ {
+  "text": "For example,",
+  "start": 149.68,
+  "duration": 3.279
+ },
+ {
+  "text": "you would need a position variable to",
+  "start": 151.12,
+  "duration": 4.56
+ },
+ {
+  "text": "keep track of where the knight is.",
+  "start": 152.959,
+  "duration": 4.041
+ },
+ {
+  "text": "Additionally,",
+  "start": 155.68,
+  "duration": 2.92
+ },
+ {
+  "text": "you would need a boolean to represent",
+  "start": 157.0,
+  "duration": 3.36
+ },
+ {
+  "text": "whether the piece has been captured or",
+  "start": 158.6,
+  "duration": 2.76
+ },
+ {
+  "text": "not.",
+  "start": 160.36,
+  "duration": 3.2
+ },
+ {
+  "text": "Because if it has, you would not want it",
+  "start": 161.36,
+  "duration": 4.28
+ },
+ {
+  "text": "to show up, nor should you be able to",
+  "start": 163.56,
+  "duration": 4.0
+ },
+ {
+  "text": "move with it.",
+  "start": 165.64,
+  "duration": 3.52
+ },
+ {
+  "text": "You may also need a variable to",
+  "start": 167.56,
+  "duration": 4.08
+ },
+ {
+  "text": "represent which color the knight is,",
+  "start": 169.16,
+  "duration": 5.16
+ },
+ {
+  "text": "so that the game can treat it correctly.",
+  "start": 171.64,
+  "duration": 4.319
+ },
+ {
+  "text": "These are just a few of the variables",
+  "start": 174.32,
+  "duration": 3.68
+ },
+ {
+  "text": "that you would need for one piece,",
+  "start": 175.959,
+  "duration": 3.56
+ },
+ {
+  "text": "and you would need one of each of these",
+  "start": 178.0,
+  "duration": 4.2
+ },
+ {
+  "text": "variables for each piece on the board,",
+  "start": 179.519,
+  "duration": 4.041
+ },
+ {
+  "text": "each of which would contain different",
+  "start": 182.2,
+  "duration": 2.64
+ },
+ {
+  "text": "data.",
+  "start": 183.56,
+  "duration": 3.399
+ },
+ {
+  "text": "Clearly, it would be easiest if you",
+  "start": 184.84,
+  "duration": 4.16
+ },
+ {
+  "text": "could group all of the variables related",
+  "start": 186.959,
+  "duration": 5.761
+ },
+ {
+  "text": "to, say, one of your knights together,",
+  "start": 189.0,
+  "duration": 5.32
+ },
+ {
+  "text": "so that you may deal with them as one",
+  "start": 192.72,
+  "duration": 3.2
+ },
+ {
+  "text": "entity.",
+  "start": 194.32,
+  "duration": 2.919
+ },
+ {
+  "text": "Additionally,",
+  "start": 195.92,
+  "duration": 2.84
+ },
+ {
+  "text": "you may want to group your two knights",
+  "start": 197.239,
+  "duration": 4.72
+ },
+ {
+  "text": "together as they behave similarly.",
+  "start": 198.76,
+  "duration": 4.759
+ },
+ {
+  "text": "You then may want to group the pieces of",
+  "start": 201.959,
+  "duration": 3.121
+ },
+ {
+  "text": "each side together",
+  "start": 203.519,
+  "duration": 3.241
+ },
+ {
+  "text": "as they would be treated differently in",
+  "start": 205.08,
+  "duration": 4.0
+ },
+ {
+  "text": "reference to each other.",
+  "start": 206.76,
+  "duration": 4.759
+ },
+ {
+  "text": "In essence, grouping related variables",
+  "start": 209.08,
+  "duration": 4.879
+ },
+ {
+  "text": "together is almost necessary when it",
+  "start": 211.519,
+  "duration": 5.121
+ },
+ {
+  "text": "comes to complex programs.",
+  "start": 213.959,
+  "duration": 5.28
+ },
+ {
+  "text": "This is where the struct, or structure,",
+  "start": 216.64,
+  "duration": 4.36
+ },
+ {
+  "text": "came in.",
+  "start": 219.239,
+  "duration": 3.081
+ },
+ {
+  "text": "In C,",
+  "start": 221.0,
+  "duration": 3.959
+ },
+ {
+  "text": "the structure is similar to an array.",
+  "start": 222.32,
+  "duration": 4.6
+ },
+ {
+  "text": "If you don't know what an array is, I'd",
+  "start": 224.959,
+  "duration": 3.601
+ },
+ {
+  "text": "suggest you check out either our",
+  "start": 226.92,
+  "duration": 3.2
+ },
+ {
+  "text": "introduction to programming course for",
+  "start": 228.56,
+  "duration": 3.08
+ },
+ {
+  "text": "an overview",
+  "start": 230.12,
+  "duration": 3.72
+ },
+ {
+  "text": "or our data structure series for a more",
+  "start": 231.64,
+  "duration": 4.32
+ },
+ {
+  "text": "in-depth look at both arrays and many",
+  "start": 233.84,
+  "duration": 4.44
+ },
+ {
+  "text": "other data structures.",
+  "start": 235.96,
+  "duration": 4.56
+ },
+ {
+  "text": "Both arrays and structures allow the",
+  "start": 238.28,
+  "duration": 4.28
+ },
+ {
+  "text": "programmer to store several pieces of",
+  "start": 240.52,
+  "duration": 3.64
+ },
+ {
+  "text": "data together.",
+  "start": 242.56,
+  "duration": 3.96
+ },
+ {
+  "text": "However, structures vary from arrays in",
+  "start": 244.16,
+  "duration": 4.12
+ },
+ {
+  "text": "that structures allow the programmer to",
+  "start": 246.52,
+  "duration": 4.84
+ },
+ {
+  "text": "store data of different types together.",
+  "start": 248.28,
+  "duration": 5.28
+ },
+ {
+  "text": "For instance, whereas an array would",
+  "start": 251.36,
+  "duration": 4.4
+ },
+ {
+  "text": "allow you to store only ints or only",
+  "start": 253.56,
+  "duration": 3.44
+ },
+ {
+  "text": "strings,",
+  "start": 255.76,
+  "duration": 3.319
+ },
+ {
+  "text": "using a structure, you could store ints",
+  "start": 257.0,
+  "duration": 4.32
+ },
+ {
+  "text": "and strings together along with other",
+  "start": 259.079,
+  "duration": 4.201
+ },
+ {
+  "text": "data types.",
+  "start": 261.32,
+  "duration": 3.48
+ },
+ {
+  "text": "A structure can even store other",
+  "start": 263.28,
+  "duration": 3.44
+ },
+ {
+  "text": "structures within it.",
+  "start": 264.8,
+  "duration": 3.72
+ },
+ {
+  "text": "A structure can be very useful in the",
+  "start": 266.72,
+  "duration": 3.88
+ },
+ {
+  "text": "earlier chess example because you could",
+  "start": 268.52,
+  "duration": 3.96
+ },
+ {
+  "text": "store all of the useful pieces of data",
+  "start": 270.6,
+  "duration": 4.2
+ },
+ {
+  "text": "related to the knight in one structure",
+  "start": 272.48,
+  "duration": 4.88
+ },
+ {
+  "text": "that represents that knight.",
+  "start": 274.8,
+  "duration": 4.08
+ },
+ {
+  "text": "You could then store your knight",
+  "start": 277.36,
+  "duration": 3.52
+ },
+ {
+  "text": "structures together in one structure",
+  "start": 278.88,
+  "duration": 4.039
+ },
+ {
+  "text": "that represents all of the knights and",
+  "start": 280.88,
+  "duration": 3.76
+ },
+ {
+  "text": "so on.",
+  "start": 282.919,
+  "duration": 3.681
+ },
+ {
+  "text": "The structure allowed such grouping to",
+  "start": 284.64,
+  "duration": 3.68
+ },
+ {
+  "text": "take place beyond what arrays were",
+  "start": 286.6,
+  "duration": 3.36
+ },
+ {
+  "text": "capable of.",
+  "start": 288.32,
+  "duration": 3.92
+ },
+ {
+  "text": "The structure is, in many ways, the",
+  "start": 289.96,
+  "duration": 4.44
+ },
+ {
+  "text": "precursor to the object, which, of",
+  "start": 292.24,
+  "duration": 4.679
+ },
+ {
+  "text": "course, object-oriented programming is",
+  "start": 294.4,
+  "duration": 4.76
+ },
+ {
+  "text": "oriented around.",
+  "start": 296.919,
+  "duration": 4.121
+ },
+ {
+  "text": "The main issue with using a structure in",
+  "start": 299.16,
+  "duration": 2.96
+ },
+ {
+  "text": "this way,",
+  "start": 301.04,
+  "duration": 2.76
+ },
+ {
+  "text": "and an issue that objects would come to",
+  "start": 302.12,
+  "duration": 2.799
+ },
+ {
+  "text": "remedy,",
+  "start": 303.8,
+  "duration": 2.64
+ },
+ {
+  "text": "was that you could not define functions",
+  "start": 304.919,
+  "duration": 3.041
+ },
+ {
+  "text": "within a structure. You could only",
+  "start": 306.44,
+  "duration": 3.04
+ },
+ {
+  "text": "reference them.",
+  "start": 307.96,
+  "duration": 3.4
+ },
+ {
+  "text": "When object-oriented programming came",
+  "start": 309.48,
+  "duration": 2.88
+ },
+ {
+  "text": "along,",
+  "start": 311.36,
+  "duration": 2.96
+ },
+ {
+  "text": "objects allowed you to store data of all",
+  "start": 312.36,
+  "duration": 5.4
+ },
+ {
+  "text": "kinds together and, additionally, define",
+  "start": 314.32,
+  "duration": 5.68
+ },
+ {
+  "text": "and store functions.",
+  "start": 317.76,
+  "duration": 4.4
+ },
+ {
+  "text": "Now, before we go much further, I should",
+  "start": 320.0,
+  "duration": 4.64
+ },
+ {
+  "text": "get into exactly what objects are.",
+  "start": 322.16,
+  "duration": 5.36
+ },
+ {
+  "text": "Objects are instances of a class,",
+  "start": 324.64,
+  "duration": 5.04
+ },
+ {
+  "text": "and a class is basically a template for",
+  "start": 327.52,
+  "duration": 3.92
+ },
+ {
+  "text": "an object.",
+  "start": 329.68,
+  "duration": 3.44
+ },
+ {
+  "text": "This may seem like a circular way of",
+  "start": 331.44,
+  "duration": 3.479
+ },
+ {
+  "text": "looking at these concepts, but allow me",
+  "start": 333.12,
+  "duration": 3.44
+ },
+ {
+  "text": "to explain.",
+  "start": 334.919,
+  "duration": 4.361
+ },
+ {
+  "text": "Let's say I define a knight class.",
+  "start": 336.56,
+  "duration": 4.96
+ },
+ {
+  "text": "In this class, I would define and store",
+  "start": 339.28,
+  "duration": 5.04
+ },
+ {
+  "text": "data that is common of all knights.",
+  "start": 341.52,
+  "duration": 4.84
+ },
+ {
+  "text": "This would be, mainly, the way that",
+  "start": 344.32,
+  "duration": 5.12
+ },
+ {
+  "text": "knights are able to move. Thus, in this",
+  "start": 346.36,
+  "duration": 5.52
+ },
+ {
+  "text": "class, I would define a function that",
+  "start": 349.44,
+  "duration": 4.28
+ },
+ {
+  "text": "uses the knight's current position to",
+  "start": 351.88,
+  "duration": 3.6
+ },
+ {
+  "text": "return squares that the knight can move",
+  "start": 353.72,
+  "duration": 2.96
+ },
+ {
+  "text": "to.",
+  "start": 355.48,
+  "duration": 4.24
+ },
+ {
+  "text": "I may also define a position variable,",
+  "start": 356.68,
+  "duration": 5.52
+ },
+ {
+  "text": "as well as a color variable, but I would",
+  "start": 359.72,
+  "duration": 4.6
+ },
+ {
+  "text": "not initialize them.",
+  "start": 362.2,
+  "duration": 4.32
+ },
+ {
+  "text": "When it comes to specific things, such",
+  "start": 364.32,
+  "duration": 4.12
+ },
+ {
+  "text": "as variables that each object under the",
+  "start": 366.52,
+  "duration": 4.88
+ },
+ {
+  "text": "class, in this case, each knight, would",
+  "start": 368.44,
+  "duration": 5.2
+ },
+ {
+  "text": "have different data for, it's best to",
+  "start": 371.4,
+  "duration": 4.36
+ },
+ {
+  "text": "define them when I create the object,",
+  "start": 373.64,
+  "duration": 4.84
+ },
+ {
+  "text": "rather than in the class itself.",
+  "start": 375.76,
+  "duration": 4.92
+ },
+ {
+  "text": "For instance, each of the four knights",
+  "start": 378.48,
+  "duration": 4.36
+ },
+ {
+  "text": "that begin in a game of chess start on",
+  "start": 380.68,
+  "duration": 4.72
+ },
+ {
+  "text": "different squares than one another.",
+  "start": 382.84,
+  "duration": 4.56
+ },
+ {
+  "text": "Initializing the position variable in",
+  "start": 385.4,
+  "duration": 3.96
+ },
+ {
+  "text": "the knight class would imply that you",
+  "start": 387.4,
+  "duration": 3.68
+ },
+ {
+  "text": "want each knight object created from",
+  "start": 389.36,
+  "duration": 3.52
+ },
+ {
+  "text": "this class to begin with the same",
+  "start": 391.08,
+  "duration": 4.28
+ },
+ {
+  "text": "position, which you do not.",
+  "start": 392.88,
+  "duration": 4.72
+ },
+ {
+  "text": "However, each of the knights would",
+  "start": 395.36,
+  "duration": 4.44
+ },
+ {
+  "text": "behave the same in terms of the squares",
+  "start": 397.6,
+  "duration": 3.72
+ },
+ {
+  "text": "it could move to based on their",
+  "start": 399.8,
+  "duration": 2.72
+ },
+ {
+  "text": "position.",
+  "start": 401.32,
+  "duration": 3.12
+ },
+ {
+  "text": "And thus, it is best to define a move",
+  "start": 402.52,
+  "duration": 4.12
+ },
+ {
+  "text": "function in the class, rather than",
+  "start": 404.44,
+  "duration": 4.04
+ },
+ {
+  "text": "repeating the same function definition",
+  "start": 406.64,
+  "duration": 5.52
+ },
+ {
+  "text": "in each object that I create.",
+  "start": 408.48,
+  "duration": 5.76
+ },
+ {
+  "text": "When creating a knight object, you",
+  "start": 412.16,
+  "duration": 4.2
+ },
+ {
+  "text": "initialize its attributes, or its",
+  "start": 414.24,
+  "duration": 4.92
+ },
+ {
+  "text": "variables, and its methods, or its",
+  "start": 416.36,
+  "duration": 5.08
+ },
+ {
+  "text": "functions, to contain information",
+  "start": 419.16,
+  "duration": 4.56
+ },
+ {
+  "text": "specific to that knight.",
+  "start": 421.44,
+  "duration": 4.44
+ },
+ {
+  "text": "Whereas the knight class represents any",
+  "start": 423.72,
+  "duration": 3.48
+ },
+ {
+  "text": "given knight,",
+  "start": 425.88,
+  "duration": 3.92
+ },
+ {
+  "text": "a knight object represents one knight in",
+  "start": 427.2,
+  "duration": 4.12
+ },
+ {
+  "text": "particular.",
+  "start": 429.8,
+  "duration": 4.119
+ },
+ {
+  "text": "Essentially, object-oriented programming",
+  "start": 431.32,
+  "duration": 4.68
+ },
+ {
+  "text": "is the best tool us programmers have",
+  "start": 433.919,
+  "duration": 5.0
+ },
+ {
+  "text": "right now to create complex programs by",
+  "start": 436.0,
+  "duration": 4.72
+ },
+ {
+  "text": "grouping together related data and",
+  "start": 438.919,
+  "duration": 3.041
+ },
+ {
+  "text": "functions.",
+  "start": 440.72,
+  "duration": 3.28
+ },
+ {
+  "text": "Throughout the course of this video, we",
+  "start": 441.96,
+  "duration": 3.8
+ },
+ {
+  "text": "are going to be getting into detail into",
+  "start": 444.0,
+  "duration": 3.68
+ },
+ {
+  "text": "how all of this works using the four",
+  "start": 445.76,
+  "duration": 3.84
+ },
+ {
+  "text": "main principles of object-oriented",
+  "start": 447.68,
+  "duration": 5.48
+ },
+ {
+  "text": "programming. Those being encapsulation,",
+  "start": 449.6,
+  "duration": 6.28
+ },
+ {
+  "text": "abstraction, inheritance, and",
+  "start": 453.16,
+  "duration": 5.4
+ },
+ {
+  "text": "polymorphism.",
+  "start": 455.88,
+  "duration": 4.64
+ },
+ {
+  "text": "This next section is going to be",
+  "start": 458.56,
+  "duration": 4.04
+ },
+ {
+  "text": "focusing on the first of the four main",
+  "start": 460.52,
+  "duration": 3.92
+ },
+ {
+  "text": "principles of object-oriented",
+  "start": 462.6,
+  "duration": 3.04
+ },
+ {
+  "text": "programming,",
+  "start": 464.44,
+  "duration": 3.32
+ },
+ {
+  "text": "encapsulation.",
+  "start": 465.64,
+  "duration": 5.04
+ },
+ {
+  "text": "Encapsulation refers to bundling data",
+  "start": 467.76,
+  "duration": 4.72
+ },
+ {
+  "text": "along with methods that can operate on",
+  "start": 470.68,
+  "duration": 4.76
+ },
+ {
+  "text": "that data within a class.",
+  "start": 472.48,
+  "duration": 5.24
+ },
+ {
+  "text": "Essentially, it is the idea of hiding",
+  "start": 475.44,
+  "duration": 4.32
+ },
+ {
+  "text": "data within a class that anything",
+  "start": 477.72,
+  "duration": 4.08
+ },
+ {
+  "text": "outside that class cannot directly",
+  "start": 479.76,
+  "duration": 3.76
+ },
+ {
+  "text": "interact with.",
+  "start": 481.8,
+  "duration": 3.36
+ },
+ {
+  "text": "That is not to say that they are unable",
+  "start": 483.52,
+  "duration": 3.24
+ },
+ {
+  "text": "to interact with the separate object's",
+  "start": 485.16,
+  "duration": 3.76
+ },
+ {
+  "text": "attributes at all, however.",
+  "start": 486.76,
+  "duration": 4.72
+ },
+ {
+  "text": "Instead, members of other classes",
+  "start": 488.92,
+  "duration": 4.32
+ },
+ {
+  "text": "looking to interact with the attributes",
+  "start": 491.48,
+  "duration": 4.2
+ },
+ {
+  "text": "of an object should only be able to do",
+  "start": 493.24,
+  "duration": 5.84
+ },
+ {
+  "text": "so through that class's methods.",
+  "start": 495.68,
+  "duration": 4.72
+ },
+ {
+  "text": "In practice,",
+  "start": 499.08,
+  "duration": 3.52
+ },
+ {
+  "text": "one way this tends to work is by",
+  "start": 500.4,
+  "duration": 5.24
+ },
+ {
+  "text": "creating getting and setting methods.",
+  "start": 502.6,
+  "duration": 4.92
+ },
+ {
+  "text": "These methods act to either get",
+  "start": 505.64,
+  "duration": 4.24
+ },
+ {
+  "text": "information from an object or set",
+  "start": 507.52,
+  "duration": 4.84
+ },
+ {
+  "text": "attributes to different values.",
+  "start": 509.88,
+  "duration": 4.68
+ },
+ {
+  "text": "For instance, think back to the chess",
+  "start": 512.36,
+  "duration": 4.96
+ },
+ {
+  "text": "example from the previous section.",
+  "start": 514.56,
+  "duration": 5.039
+ },
+ {
+  "text": "If I was moving one piece and I wanted",
+  "start": 517.32,
+  "duration": 3.68
+ },
+ {
+  "text": "to determine whether it was able to",
+  "start": 519.599,
+  "duration": 3.281
+ },
+ {
+  "text": "capture another piece,",
+  "start": 521.0,
+  "duration": 4.12
+ },
+ {
+  "text": "I would need to define a {dot}get method",
+  "start": 522.88,
+  "duration": 4.68
+ },
+ {
+  "text": "associated with each piece that returns",
+  "start": 525.12,
+  "duration": 4.52
+ },
+ {
+  "text": "the piece's color. In this case,",
+  "start": 527.56,
+  "duration": 4.2
+ },
+ {
+  "text": "piece.get_color.",
+  "start": 529.64,
+  "duration": 3.24
+ },
+ {
+  "text": "This way,",
+  "start": 531.76,
+  "duration": 2.96
+ },
+ {
+  "text": "I could check the color of any piece",
+  "start": 532.88,
+  "duration": 4.2
+ },
+ {
+  "text": "from anywhere in my code without having",
+  "start": 534.72,
+  "duration": 4.44
+ },
+ {
+  "text": "to access the internal attributes of",
+  "start": 537.08,
+  "duration": 3.64
+ },
+ {
+  "text": "said pieces.",
+  "start": 539.16,
+  "duration": 3.36
+ },
+ {
+  "text": "This allows us to retrieve the",
+  "start": 540.72,
+  "duration": 5.28
+ },
+ {
+  "text": "information from where it is defined.",
+  "start": 542.52,
+  "duration": 4.84
+ },
+ {
+  "text": "Additionally,",
+  "start": 546.0,
+  "duration": 3.72
+ },
+ {
+  "text": "this makes it easiest to keep track of",
+  "start": 547.36,
+  "duration": 5.8
+ },
+ {
+  "text": "attributes that depend on one another.",
+  "start": 549.72,
+  "duration": 4.8
+ },
+ {
+  "text": "For example,",
+  "start": 553.16,
+  "duration": 3.679
+ },
+ {
+  "text": "if I was programming a game,",
+  "start": 554.52,
+  "duration": 4.319
+ },
+ {
+  "text": "I may have two different attributes for",
+  "start": 556.839,
+  "duration": 3.521
+ },
+ {
+  "text": "the player's health,",
+  "start": 558.839,
+  "duration": 5.0
+ },
+ {
+  "text": "max health and current health.",
+  "start": 560.36,
+  "duration": 5.56
+ },
+ {
+  "text": "When the character levels up,",
+  "start": 563.839,
+  "duration": 4.081
+ },
+ {
+  "text": "I may have their max health increase as",
+  "start": 565.92,
+  "duration": 3.88
+ },
+ {
+  "text": "well.",
+  "start": 567.92,
+  "duration": 3.32
+ },
+ {
+  "text": "When this happens,",
+  "start": 569.8,
+  "duration": 3.12
+ },
+ {
+  "text": "I would want the current health to be",
+  "start": 571.24,
+  "duration": 4.04
+ },
+ {
+  "text": "set to the maximum health.",
+  "start": 572.92,
+  "duration": 4.16
+ },
+ {
+  "text": "Instead of changing both of these values",
+  "start": 575.28,
+  "duration": 3.08
+ },
+ {
+  "text": "directly,",
+  "start": 577.08,
+  "duration": 3.96
+ },
+ {
+  "text": "I can define the set max health method",
+  "start": 578.36,
+  "duration": 5.0
+ },
+ {
+  "text": "such that the current health is also set",
+  "start": 581.04,
+  "duration": 4.4
+ },
+ {
+  "text": "to the maximum health once the maximum",
+  "start": 583.36,
+  "duration": 4.04
+ },
+ {
+  "text": "health has increased.",
+  "start": 585.44,
+  "duration": 3.36
+ },
+ {
+  "text": "Furthermore,",
+  "start": 587.4,
+  "duration": 3.64
+ },
+ {
+  "text": "these setting methods allow values to be",
+  "start": 588.8,
+  "duration": 3.68
+ },
+ {
+  "text": "validated.",
+  "start": 591.04,
+  "duration": 4.24
+ },
+ {
+  "text": "For instance, if current health is not",
+  "start": 592.48,
+  "duration": 5.28
+ },
+ {
+  "text": "able to exceed maximum health,",
+  "start": 595.28,
+  "duration": 4.4
+ },
+ {
+  "text": "then I would have the set current health",
+  "start": 597.76,
+  "duration": 4.28
+ },
+ {
+  "text": "method check if current health would be",
+  "start": 599.68,
+  "duration": 4.92
+ },
+ {
+  "text": "greater to maximum health before making",
+  "start": 602.04,
+  "duration": 5.32
+ },
+ {
+  "text": "the change.",
+  "start": 604.6,
+  "duration": 2.76
+ },
+ {
+  "text": "Finally, you may want some values to be",
+  "start": 607.44,
+  "duration": 5.4
+ },
+ {
+  "text": "read only from outside a class, which",
+  "start": 610.08,
+  "duration": 4.24
+ },
+ {
+  "text": "means you would only define a getter",
+  "start": 612.84,
+  "duration": 4.84
+ },
+ {
+  "text": "method and not a setter method.",
+  "start": 614.32,
+  "duration": 6.32
+ },
+ {
+  "text": "For another example, let's look back at",
+  "start": 617.68,
+  "duration": 4.24
+ },
+ {
+  "text": "chess.",
+  "start": 620.64,
+  "duration": 3.76
+ },
+ {
+  "text": "When dealing with a piece's position,",
+  "start": 621.92,
+  "duration": 4.64
+ },
+ {
+  "text": "you would want to keep track of its rank",
+  "start": 624.4,
+  "duration": 3.44
+ },
+ {
+  "text": "or its row",
+  "start": 626.56,
+  "duration": 4.4
+ },
+ {
+  "text": "and its file or its column.",
+  "start": 627.84,
+  "duration": 5.2
+ },
+ {
+  "text": "When the piece moves, you may think it",
+  "start": 630.96,
+  "duration": 4.72
+ },
+ {
+  "text": "would be okay to just set piece.rank and",
+  "start": 633.04,
+  "duration": 5.04
+ },
+ {
+  "text": "piece.file to new values.",
+  "start": 635.68,
+  "duration": 3.68
+ },
+ {
+  "text": "However,",
+  "start": 638.08,
+  "duration": 3.08
+ },
+ {
+  "text": "as discussed above,",
+  "start": 639.36,
+  "duration": 5.0
+ },
+ {
+  "text": "this is not the best way to handle it.",
+  "start": 641.16,
+  "duration": 4.6
+ },
+ {
+  "text": "It would be better to define a",
+  "start": 644.36,
+  "duration": 3.72
+ },
+ {
+  "text": "piece.move function that takes the",
+  "start": 645.76,
+  "duration": 4.88
+ },
+ {
+  "text": "intended new position and checks if that",
+  "start": 648.08,
+  "duration": 4.68
+ },
+ {
+  "text": "is indeed a valid move.",
+  "start": 650.64,
+  "duration": 4.24
+ },
+ {
+  "text": "The piece would not be able to move if,",
+  "start": 652.76,
+  "duration": 4.96
+ },
+ {
+  "text": "say, the new location is off the board,",
+  "start": 654.88,
+  "duration": 4.76
+ },
+ {
+  "text": "a piece of the same color is already on",
+  "start": 657.72,
+  "duration": 3.119
+ },
+ {
+  "text": "that square,",
+  "start": 659.64,
+  "duration": 3.16
+ },
+ {
+  "text": "or making such a move would put the king",
+  "start": 660.839,
+  "duration": 4.441
+ },
+ {
+  "text": "of the same color in check.",
+  "start": 662.8,
+  "duration": 4.72
+ },
+ {
+  "text": "Additionally, other methods may be",
+  "start": 665.28,
+  "duration": 4.04
+ },
+ {
+  "text": "called from this move method. For",
+  "start": 667.52,
+  "duration": 3.88
+ },
+ {
+  "text": "instance, one that captures an enemy",
+  "start": 669.32,
+  "duration": 4.519
+ },
+ {
+  "text": "piece if it was on that square, or one",
+  "start": 671.4,
+  "duration": 5.16
+ },
+ {
+  "text": "that puts the enemy king in check.",
+  "start": 673.839,
+  "duration": 4.801
+ },
+ {
+  "text": "Were the piece's attributes just to be",
+  "start": 676.56,
+  "duration": 4.68
+ },
+ {
+  "text": "directly changed, you could end up in a",
+  "start": 678.64,
+  "duration": 5.08
+ },
+ {
+  "text": "strange situation where illegal moves",
+  "start": 681.24,
+  "duration": 4.92
+ },
+ {
+  "text": "are played and pieces occupy the same",
+  "start": 683.72,
+  "duration": 3.68
+ },
+ {
+  "text": "square.",
+  "start": 686.16,
+  "duration": 2.679
+ },
+ {
+  "text": "Essentially,",
+  "start": 687.4,
+  "duration": 4.32
+ },
+ {
+  "text": "getter methods allowing validation can",
+  "start": 688.839,
+  "duration": 4.801
+ },
+ {
+  "text": "be very useful.",
+  "start": 691.72,
+  "duration": 4.72
+ },
+ {
+  "text": "Encapsulation is useful for a variety of",
+  "start": 693.64,
+  "duration": 4.16
+ },
+ {
+  "text": "reasons.",
+  "start": 696.44,
+  "duration": 3.92
+ },
+ {
+  "text": "As we just went over, it is best to not",
+  "start": 697.8,
+  "duration": 5.84
+ },
+ {
+  "text": "allow anything external to directly edit",
+  "start": 700.36,
+  "duration": 5.4
+ },
+ {
+  "text": "an object's attributes.",
+  "start": 703.64,
+  "duration": 4.52
+ },
+ {
+  "text": "This is especially true when working on",
+  "start": 705.76,
+  "duration": 5.28
+ },
+ {
+  "text": "large and complex programs where you may",
+  "start": 708.16,
+  "duration": 5.28
+ },
+ {
+  "text": "want individual pieces of the program to",
+  "start": 711.04,
+  "duration": 5.24
+ },
+ {
+  "text": "work well without requiring them to rely",
+  "start": 713.44,
+  "duration": 5.76
+ },
+ {
+  "text": "on every other section of the code.",
+  "start": 716.28,
+  "duration": 4.32
+ },
+ {
+  "text": "In this way,",
+  "start": 719.2,
+  "duration": 3.68
+ },
+ {
+  "text": "preventing each piece of your code from",
+  "start": 720.6,
+  "duration": 4.56
+ },
+ {
+  "text": "referencing and requiring knowledge of",
+  "start": 722.88,
+  "duration": 4.08
+ },
+ {
+  "text": "the inner workings of each other section",
+  "start": 725.16,
+  "duration": 4.32
+ },
+ {
+  "text": "of code is very important to keep your",
+  "start": 726.96,
+  "duration": 4.12
+ },
+ {
+  "text": "program from becoming completely",
+  "start": 729.48,
+  "duration": 4.08
+ },
+ {
+  "text": "entangled in itself.",
+  "start": 731.08,
+  "duration": 4.36
+ },
+ {
+  "text": "This is an idea we will touch upon in",
+  "start": 733.56,
+  "duration": 3.72
+ },
+ {
+  "text": "future sections to come.",
+  "start": 735.44,
+  "duration": 3.8
+ },
+ {
+  "text": "But for now, it's best to understand",
+  "start": 737.28,
+  "duration": 4.36
+ },
+ {
+  "text": "that information hiding, that is keeping",
+  "start": 739.24,
+  "duration": 4.24
+ },
+ {
+  "text": "one class from being able to directly",
+  "start": 741.64,
+  "duration": 4.44
+ },
+ {
+  "text": "access the data of another class,",
+  "start": 743.48,
+  "duration": 4.2
+ },
+ {
+  "text": "is important to keep control of your",
+  "start": 746.08,
+  "duration": 3.72
+ },
+ {
+  "text": "program and reducing its overall",
+  "start": 747.68,
+  "duration": 3.8
+ },
+ {
+  "text": "complexity.",
+  "start": 749.8,
+  "duration": 4.04
+ },
+ {
+  "text": "Overall, encapsulation is a vital",
+  "start": 751.48,
+  "duration": 4.88
+ },
+ {
+  "text": "component of object-oriented programming",
+  "start": 753.84,
+  "duration": 4.24
+ },
+ {
+  "text": "that allows the programmer to maintain",
+  "start": 756.36,
+  "duration": 3.4
+ },
+ {
+  "text": "control of their data",
+  "start": 758.08,
+  "duration": 3.88
+ },
+ {
+  "text": "and to keep their program from ending up",
+  "start": 759.76,
+  "duration": 5.84
+ },
+ {
+  "text": "in any unwanted states.",
+  "start": 761.96,
+  "duration": 3.64
+ },
+ {
+  "text": "In this next section, we are going to be",
+  "start": 768.08,
+  "duration": 4.12
+ },
+ {
+  "text": "discussing the next of the four main",
+  "start": 770.28,
+  "duration": 3.52
+ },
+ {
+  "text": "principles of object-oriented",
+  "start": 772.2,
+  "duration": 4.24
+ },
+ {
+  "text": "programming, abstraction.",
+  "start": 773.8,
+  "duration": 4.72
+ },
+ {
+  "text": "Abstraction refers to the idea of only",
+  "start": 776.44,
+  "duration": 4.2
+ },
+ {
+  "text": "showing essential details and hiding",
+  "start": 778.52,
+  "duration": 3.76
+ },
+ {
+  "text": "everything else.",
+  "start": 780.64,
+  "duration": 4.72
+ },
+ {
+  "text": "This idea is present in everyday life.",
+  "start": 782.28,
+  "duration": 5.32
+ },
+ {
+  "text": "When you drive your car, there are some",
+  "start": 785.36,
+  "duration": 4.68
+ },
+ {
+  "text": "things you need to understand about it.",
+  "start": 787.6,
+  "duration": 4.12
+ },
+ {
+  "text": "You need to understand how the steering",
+  "start": 790.04,
+  "duration": 4.16
+ },
+ {
+  "text": "wheel steers the car and how the gas and",
+  "start": 791.72,
+  "duration": 4.24
+ },
+ {
+  "text": "brake pedals work.",
+  "start": 794.2,
+  "duration": 3.2
+ },
+ {
+  "text": "You ought to need to know how much gas",
+  "start": 795.96,
+  "duration": 3.56
+ },
+ {
+  "text": "your car has and that it needs gas to",
+  "start": 797.4,
+  "duration": 3.28
+ },
+ {
+  "text": "work.",
+  "start": 799.52,
+  "duration": 3.2
+ },
+ {
+  "text": "These are necessary details for you to",
+  "start": 800.68,
+  "duration": 4.52
+ },
+ {
+  "text": "be able to drive the car properly.",
+  "start": 802.72,
+  "duration": 4.76
+ },
+ {
+  "text": "However, the exact way that the car",
+  "start": 805.2,
+  "duration": 4.08
+ },
+ {
+  "text": "works internally isn't something that",
+  "start": 807.48,
+  "duration": 3.4
+ },
+ {
+  "text": "most people need to concern themselves",
+  "start": 809.28,
+  "duration": 4.44
+ },
+ {
+  "text": "with. How the gas reacts in the engine",
+  "start": 810.88,
+  "duration": 4.28
+ },
+ {
+  "text": "and how that translates into the car",
+  "start": 813.72,
+  "duration": 3.64
+ },
+ {
+  "text": "moving forward really isn't important",
+  "start": 815.16,
+  "duration": 3.88
+ },
+ {
+  "text": "while you are driving your car.",
+  "start": 817.36,
+  "duration": 3.28
+ },
+ {
+  "text": "All that matters is that you know it",
+  "start": 819.04,
+  "duration": 3.4
+ },
+ {
+  "text": "will work this way.",
+  "start": 820.64,
+  "duration": 3.68
+ },
+ {
+  "text": "Whoever built the car had to worry about",
+  "start": 822.44,
+  "duration": 3.88
+ },
+ {
+  "text": "how exactly the car would work so that",
+  "start": 824.32,
+  "duration": 3.36
+ },
+ {
+  "text": "you don't have to.",
+  "start": 826.32,
+  "duration": 3.88
+ },
+ {
+  "text": "This idea extends to object-oriented",
+  "start": 827.68,
+  "duration": 3.96
+ },
+ {
+  "text": "programming.",
+  "start": 830.2,
+  "duration": 3.6
+ },
+ {
+  "text": "The classes you create should act like",
+  "start": 831.64,
+  "duration": 3.64
+ },
+ {
+  "text": "your car.",
+  "start": 833.8,
+  "duration": 3.52
+ },
+ {
+  "text": "Users of your classes should not worry",
+  "start": 835.28,
+  "duration": 4.28
+ },
+ {
+  "text": "about the exact inner details of said",
+  "start": 837.32,
+  "duration": 3.68
+ },
+ {
+  "text": "classes.",
+  "start": 839.56,
+  "duration": 3.04
+ },
+ {
+  "text": "This idea is similar to that of",
+  "start": 841.0,
+  "duration": 3.36
+ },
+ {
+  "text": "encapsulation that we discussed in the",
+  "start": 842.6,
+  "duration": 3.8
+ },
+ {
+  "text": "previous section.",
+  "start": 844.36,
+  "duration": 3.92
+ },
+ {
+  "text": "Earlier, we mentioned how you should not",
+  "start": 846.4,
+  "duration": 3.64
+ },
+ {
+  "text": "have classes directly interact with the",
+  "start": 848.28,
+  "duration": 4.0
+ },
+ {
+  "text": "data stored within other classes.",
+  "start": 850.04,
+  "duration": 3.8
+ },
+ {
+  "text": "Rather, have them use the classes'",
+  "start": 852.28,
+  "duration": 4.16
+ },
+ {
+  "text": "methods to access their data.",
+  "start": 853.84,
+  "duration": 4.6
+ },
+ {
+  "text": "This idea is especially important when",
+  "start": 856.44,
+  "duration": 3.28
+ },
+ {
+  "text": "you want to work on your program",
+  "start": 858.44,
+  "duration": 3.4
+ },
+ {
+  "text": "incrementally where you focus on one",
+  "start": 859.72,
+  "duration": 4.28
+ },
+ {
+  "text": "class at a time and ensure that it",
+  "start": 861.84,
+  "duration": 4.92
+ },
+ {
+  "text": "works. This is a very useful approach as",
+  "start": 864.0,
+  "duration": 4.24
+ },
+ {
+  "text": "it can be difficult for you to focus on",
+  "start": 866.76,
+  "duration": 3.56
+ },
+ {
+  "text": "the big picture while programming and",
+  "start": 868.24,
+  "duration": 3.76
+ },
+ {
+  "text": "splitting up your project into smaller",
+  "start": 870.32,
+  "duration": 4.76
+ },
+ {
+  "text": "chunks can make it much more manageable.",
+  "start": 872.0,
+  "duration": 6.16
+ },
+ {
+  "text": "Furthermore, programs nowadays are vast",
+  "start": 875.08,
+  "duration": 5.0
+ },
+ {
+  "text": "and complex to the point where multiple",
+  "start": 878.16,
+  "duration": 5.24
+ },
+ {
+  "text": "programmers tend to work on one project.",
+  "start": 880.08,
+  "duration": 5.8
+ },
+ {
+  "text": "In this case, it's best if the section",
+  "start": 883.4,
+  "duration": 4.08
+ },
+ {
+  "text": "that you are working on is able to",
+  "start": 885.88,
+  "duration": 3.2
+ },
+ {
+  "text": "function without knowledge of the inner",
+  "start": 887.48,
+  "duration": 4.359
+ },
+ {
+  "text": "workings of your colleague's section.",
+  "start": 889.08,
+  "duration": 4.8
+ },
+ {
+  "text": "To achieve this, it's best to think of",
+  "start": 891.839,
+  "duration": 4.321
+ },
+ {
+  "text": "your program in terms of interface and",
+  "start": 893.88,
+  "duration": 4.04
+ },
+ {
+  "text": "implementation.",
+  "start": 896.16,
+  "duration": 4.04
+ },
+ {
+  "text": "The interface refers to the ways that",
+  "start": 897.92,
+  "duration": 4.4
+ },
+ {
+  "text": "sections of code are able to communicate",
+  "start": 900.2,
+  "duration": 3.76
+ },
+ {
+  "text": "with one another.",
+  "start": 902.32,
+  "duration": 3.4
+ },
+ {
+  "text": "This is typically done through methods",
+  "start": 903.96,
+  "duration": 5.0
+ },
+ {
+  "text": "that each class is able to access.",
+  "start": 905.72,
+  "duration": 4.92
+ },
+ {
+  "text": "The exact implementation of these",
+  "start": 908.96,
+  "duration": 4.52
+ },
+ {
+  "text": "methods, or how the methods are coded,",
+  "start": 910.64,
+  "duration": 4.92
+ },
+ {
+  "text": "should be hidden within the class and",
+  "start": 913.48,
+  "duration": 4.52
+ },
+ {
+  "text": "not accessible from the outside.",
+  "start": 915.56,
+  "duration": 4.32
+ },
+ {
+  "text": "Think of this like the car.",
+  "start": 918.0,
+  "duration": 3.68
+ },
+ {
+  "text": "The other classes are able to turn the",
+  "start": 919.88,
+  "duration": 4.08
+ },
+ {
+  "text": "wheel and push the gas, and they know",
+  "start": 921.68,
+  "duration": 4.04
+ },
+ {
+  "text": "what the outcome should be without",
+  "start": 923.96,
+  "duration": 5.52
+ },
+ {
+  "text": "caring about exactly how this gets done.",
+  "start": 925.72,
+  "duration": 5.64
+ },
+ {
+  "text": "Let's return to the chess example that",
+  "start": 929.48,
+  "duration": 4.6
+ },
+ {
+  "text": "we've been using throughout the video.",
+  "start": 931.36,
+  "duration": 4.28
+ },
+ {
+  "text": "Let's say that you are working on making",
+  "start": 934.08,
+  "duration": 3.48
+ },
+ {
+  "text": "the knight work as it should, and a",
+  "start": 935.64,
+  "duration": 3.8
+ },
+ {
+  "text": "fellow programmer is working in the king",
+  "start": 937.56,
+  "duration": 3.72
+ },
+ {
+  "text": "class.",
+  "start": 939.44,
+  "duration": 4.44
+ },
+ {
+  "text": "In order to effectively work together,",
+  "start": 941.28,
+  "duration": 4.84
+ },
+ {
+  "text": "you need to agree on an interface with",
+  "start": 943.88,
+  "duration": 3.88
+ },
+ {
+  "text": "which these pieces are able to",
+  "start": 946.12,
+  "duration": 3.36
+ },
+ {
+  "text": "communicate.",
+  "start": 947.76,
+  "duration": 3.88
+ },
+ {
+  "text": "In this case, say that you are working",
+  "start": 949.48,
+  "duration": 4.2
+ },
+ {
+  "text": "on making the knight unable to move if",
+  "start": 951.64,
+  "duration": 4.32
+ },
+ {
+  "text": "your king is in check.",
+  "start": 953.68,
+  "duration": 4.68
+ },
+ {
+  "text": "As the programmer of the knight class,",
+  "start": 955.96,
+  "duration": 4.28
+ },
+ {
+  "text": "you make the knight use the king's",
+  "start": 958.36,
+  "duration": 3.96
+ },
+ {
+  "text": "getter method that will let the knight",
+  "start": 960.24,
+  "duration": 3.88
+ },
+ {
+  "text": "know whether or not the king is in",
+  "start": 962.32,
+  "duration": 3.36
+ },
+ {
+  "text": "check.",
+  "start": 964.12,
+  "duration": 2.96
+ },
+ {
+  "text": "If it is,",
+  "start": 965.68,
+  "duration": 3.08
+ },
+ {
+  "text": "then you make it so the knight is not",
+  "start": 967.08,
+  "duration": 3.76
+ },
+ {
+  "text": "able to move unless it is able to put",
+  "start": 968.76,
+  "duration": 4.08
+ },
+ {
+  "text": "the king out of check.",
+  "start": 970.84,
+  "duration": 4.16
+ },
+ {
+  "text": "As you program the knight class, you",
+  "start": 972.84,
+  "duration": 3.52
+ },
+ {
+  "text": "should not be concerned with how the",
+  "start": 975.0,
+  "duration": 3.4
+ },
+ {
+  "text": "king is determining whether or not it is",
+  "start": 976.36,
+  "duration": 3.32
+ },
+ {
+  "text": "in check.",
+  "start": 978.4,
+  "duration": 3.04
+ },
+ {
+  "text": "The king's method that tells the knight",
+  "start": 979.68,
+  "duration": 3.32
+ },
+ {
+  "text": "whether or not it is in check is part of",
+  "start": 981.44,
+  "duration": 2.96
+ },
+ {
+  "text": "the interface,",
+  "start": 983.0,
+  "duration": 3.839
+ },
+ {
+  "text": "but how exactly it does that is part of",
+  "start": 984.4,
+  "duration": 4.28
+ },
+ {
+  "text": "the implementation.",
+  "start": 986.839,
+  "duration": 4.321
+ },
+ {
+  "text": "This manner of only allowing the classes",
+  "start": 988.68,
+  "duration": 4.32
+ },
+ {
+  "text": "to interact through a predetermined",
+  "start": 991.16,
+  "duration": 4.32
+ },
+ {
+  "text": "interface prevents different pieces of",
+  "start": 993.0,
+  "duration": 4.8
+ },
+ {
+  "text": "the program from becoming completely",
+  "start": 995.48,
+  "duration": 4.48
+ },
+ {
+  "text": "coupled together.",
+  "start": 997.8,
+  "duration": 4.2
+ },
+ {
+  "text": "If the knight class has to look into the",
+  "start": 999.96,
+  "duration": 3.6
+ },
+ {
+  "text": "king class in order to make a",
+  "start": 1002.0,
+  "duration": 3.28
+ },
+ {
+  "text": "determination,",
+  "start": 1003.56,
+  "duration": 3.4
+ },
+ {
+  "text": "then it is reliant on the king class",
+  "start": 1005.28,
+  "duration": 3.84
+ },
+ {
+  "text": "being set up in a certain way in order",
+  "start": 1006.96,
+  "duration": 4.24
+ },
+ {
+  "text": "to function.",
+  "start": 1009.12,
+  "duration": 4.12
+ },
+ {
+  "text": "If the king class is changed or",
+  "start": 1011.2,
+  "duration": 5.24
+ },
+ {
+  "text": "reorganized or its data is renamed,",
+  "start": 1013.24,
+  "duration": 4.8
+ },
+ {
+  "text": "then the knight class would no longer",
+  "start": 1016.44,
+  "duration": 3.56
+ },
+ {
+  "text": "work, and it too would have to be",
+  "start": 1018.04,
+  "duration": 3.36
+ },
+ {
+  "text": "changed.",
+  "start": 1020.0,
+  "duration": 3.2
+ },
+ {
+  "text": "Assuming the rest of the program was",
+  "start": 1021.4,
+  "duration": 3.52
+ },
+ {
+  "text": "coded in this way,",
+  "start": 1023.2,
+  "duration": 4.32
+ },
+ {
+  "text": "then many other classes would also have",
+  "start": 1024.92,
+  "duration": 4.519
+ },
+ {
+  "text": "to be modified.",
+  "start": 1027.52,
+  "duration": 4.04
+ },
+ {
+  "text": "Creating a set interface through which",
+  "start": 1029.439,
+  "duration": 4.441
+ },
+ {
+  "text": "classes can interact with one another",
+  "start": 1031.56,
+  "duration": 4.519
+ },
+ {
+  "text": "ensures that each individual piece can",
+  "start": 1033.88,
+  "duration": 4.559
+ },
+ {
+  "text": "be changed without creating a ripple",
+  "start": 1036.079,
+  "duration": 4.681
+ },
+ {
+  "text": "effect that causes the entire program to",
+  "start": 1038.439,
+  "duration": 5.561
+ },
+ {
+  "text": "have to change in response.",
+  "start": 1040.76,
+  "duration": 5.48
+ },
+ {
+  "text": "Overall, it's best to keep in mind",
+  "start": 1044.0,
+  "duration": 4.52
+ },
+ {
+  "text": "abstraction when writing object-oriented",
+  "start": 1046.24,
+  "duration": 4.64
+ },
+ {
+  "text": "code as it allows the program to be",
+  "start": 1048.52,
+  "duration": 4.68
+ },
+ {
+  "text": "worked on incrementally and prevents it",
+  "start": 1050.88,
+  "duration": 4.16
+ },
+ {
+  "text": "from becoming completely entangled in",
+  "start": 1053.2,
+  "duration": 4.96
+ },
+ {
+  "text": "itself and very complex.",
+  "start": 1055.04,
+  "duration": 5.04
+ },
+ {
+  "text": "Determine specific points of contact",
+  "start": 1058.16,
+  "duration": 3.56
+ },
+ {
+  "text": "that can act as the interface between",
+  "start": 1060.08,
+  "duration": 2.88
+ },
+ {
+  "text": "classes",
+  "start": 1061.72,
+  "duration": 3.16
+ },
+ {
+  "text": "and only worry about the implementation",
+  "start": 1062.96,
+  "duration": 6.12
+ },
+ {
+  "text": "behind it when working on that section.",
+  "start": 1064.88,
+  "duration": 4.2
+ },
+ {
+  "text": "This next section will be tackling",
+  "start": 1071.4,
+  "duration": 3.4
+ },
+ {
+  "text": "inheritance",
+  "start": 1073.28,
+  "duration": 3.32
+ },
+ {
+  "text": "the third of the main principles of",
+  "start": 1074.8,
+  "duration": 4.56
+ },
+ {
+  "text": "object-oriented programming.",
+  "start": 1076.6,
+  "duration": 4.72
+ },
+ {
+  "text": "Inheritance is the principle that allows",
+  "start": 1079.36,
+  "duration": 3.84
+ },
+ {
+  "text": "you to derive classes from other",
+  "start": 1081.32,
+  "duration": 3.36
+ },
+ {
+  "text": "classes.",
+  "start": 1083.2,
+  "duration": 4.36
+ },
+ {
+  "text": "Classes can inherit certain methods and",
+  "start": 1084.68,
+  "duration": 5.64
+ },
+ {
+  "text": "attributes from another class.",
+  "start": 1087.56,
+  "duration": 4.88
+ },
+ {
+  "text": "We will get into exactly what this means",
+  "start": 1090.32,
+  "duration": 4.52
+ },
+ {
+  "text": "in a moment. But first, let's look at an",
+  "start": 1092.44,
+  "duration": 4.24
+ },
+ {
+  "text": "example.",
+  "start": 1094.84,
+  "duration": 4.24
+ },
+ {
+  "text": "Let's say you are programming a game.",
+  "start": 1096.68,
+  "duration": 4.72
+ },
+ {
+  "text": "In this game, the player has access to",
+  "start": 1099.08,
+  "duration": 5.28
+ },
+ {
+  "text": "weapons to fight their enemies.",
+  "start": 1101.4,
+  "duration": 4.04
+ },
+ {
+  "text": "To begin,",
+  "start": 1104.36,
+  "duration": 3.92
+ },
+ {
+  "text": "you may establish a weapons class.",
+  "start": 1105.44,
+  "duration": 4.52
+ },
+ {
+  "text": "This class would contain many of the",
+  "start": 1108.28,
+  "duration": 3.96
+ },
+ {
+  "text": "pertinent attributes and methods common",
+  "start": 1109.96,
+  "duration": 3.72
+ },
+ {
+  "text": "to weapons.",
+  "start": 1112.24,
+  "duration": 2.92
+ },
+ {
+  "text": "For instance, an attribute that",
+  "start": 1113.68,
+  "duration": 3.12
+ },
+ {
+  "text": "represents the damage that the weapon",
+  "start": 1115.16,
+  "duration": 2.76
+ },
+ {
+  "text": "deals",
+  "start": 1116.8,
+  "duration": 2.68
+ },
+ {
+  "text": "and a method that deals damage to an",
+  "start": 1117.92,
+  "duration": 4.0
+ },
+ {
+  "text": "opponent when called.",
+  "start": 1119.48,
+  "duration": 4.12
+ },
+ {
+  "text": "You then would want some more classes to",
+  "start": 1121.92,
+  "duration": 4.16
+ },
+ {
+  "text": "represent specific weapons such as a",
+  "start": 1123.6,
+  "duration": 4.52
+ },
+ {
+  "text": "sword or a club.",
+  "start": 1126.08,
+  "duration": 4.08
+ },
+ {
+  "text": "These classes would act differently from",
+  "start": 1128.12,
+  "duration": 4.44
+ },
+ {
+  "text": "one another as swords and clubs have",
+  "start": 1130.16,
+  "duration": 4.48
+ },
+ {
+  "text": "certain different attributes such as a",
+  "start": 1132.56,
+  "duration": 4.36
+ },
+ {
+  "text": "sword being made for cutting whereas a",
+  "start": 1134.64,
+  "duration": 4.32
+ },
+ {
+  "text": "club is blunt.",
+  "start": 1136.92,
+  "duration": 4.16
+ },
+ {
+  "text": "These differences would be represented",
+  "start": 1138.96,
+  "duration": 4.72
+ },
+ {
+  "text": "in different values for their attributes",
+  "start": 1141.08,
+  "duration": 4.6
+ },
+ {
+  "text": "as well as possibly different attributes",
+  "start": 1143.68,
+  "duration": 3.56
+ },
+ {
+  "text": "altogether.",
+  "start": 1145.68,
+  "duration": 2.64
+ },
+ {
+  "text": "However,",
+  "start": 1147.24,
+  "duration": 3.64
+ },
+ {
+  "text": "they do share much of the same behavior",
+  "start": 1148.32,
+  "duration": 4.56
+ },
+ {
+  "text": "as they are both members of the weapons",
+  "start": 1150.88,
+  "duration": 3.32
+ },
+ {
+  "text": "class.",
+  "start": 1152.88,
+  "duration": 2.84
+ },
+ {
+  "text": "In this case,",
+  "start": 1154.2,
+  "duration": 2.8
+ },
+ {
+  "text": "the weapon class would be the",
+  "start": 1155.72,
+  "duration": 2.84
+ },
+ {
+  "text": "superclass.",
+  "start": 1157.0,
+  "duration": 3.44
+ },
+ {
+  "text": "And the sword and club classes that",
+  "start": 1158.56,
+  "duration": 3.72
+ },
+ {
+  "text": "extend the weapon class would be",
+  "start": 1160.44,
+  "duration": 4.8
+ },
+ {
+  "text": "subclasses in relation to it.",
+  "start": 1162.28,
+  "duration": 5.32
+ },
+ {
+  "text": "Many of the attributes and methods",
+  "start": 1165.24,
+  "duration": 4.92
+ },
+ {
+  "text": "associated with the weapon class would",
+  "start": 1167.6,
+  "duration": 6.2
+ },
+ {
+  "text": "also be present in its subclasses.",
+  "start": 1170.16,
+  "duration": 6.4
+ },
+ {
+  "text": "Any given sword or club would also want",
+  "start": 1173.8,
+  "duration": 4.68
+ },
+ {
+  "text": "access to the methods that allow them to",
+  "start": 1176.56,
+  "duration": 3.32
+ },
+ {
+  "text": "deal damage.",
+  "start": 1178.48,
+  "duration": 3.16
+ },
+ {
+  "text": "As well as the attributes that detail",
+  "start": 1179.88,
+  "duration": 3.92
+ },
+ {
+  "text": "how much and what type of damage they",
+  "start": 1181.64,
+  "duration": 3.8
+ },
+ {
+  "text": "deal.",
+  "start": 1183.8,
+  "duration": 3.6
+ },
+ {
+  "text": "The class hierarchy does not tend to be",
+  "start": 1185.44,
+  "duration": 3.84
+ },
+ {
+  "text": "so small, however,",
+  "start": 1187.4,
+  "duration": 3.88
+ },
+ {
+  "text": "as in most cases there are many more",
+  "start": 1189.28,
+  "duration": 4.24
+ },
+ {
+  "text": "layers than just one superclass and a",
+  "start": 1191.28,
+  "duration": 4.88
+ },
+ {
+  "text": "couple of subclasses.",
+  "start": 1193.52,
+  "duration": 4.68
+ },
+ {
+  "text": "The weapon class may be a subclass to a",
+  "start": 1196.16,
+  "duration": 4.04
+ },
+ {
+  "text": "broader items class,",
+  "start": 1198.2,
+  "duration": 3.12
+ },
+ {
+  "text": "which could contain many other",
+  "start": 1200.2,
+  "duration": 4.64
+ },
+ {
+  "text": "subclasses with subclasses of their own.",
+  "start": 1201.32,
+  "duration": 4.76
+ },
+ {
+  "text": "Additionally,",
+  "start": 1204.84,
+  "duration": 2.88
+ },
+ {
+  "text": "you may include a wider variety of",
+  "start": 1206.08,
+  "duration": 4.2
+ },
+ {
+  "text": "weapons than just swords and clubs,",
+  "start": 1207.72,
+  "duration": 5.56
+ },
+ {
+  "text": "as well as multiple types of swords that",
+  "start": 1210.28,
+  "duration": 5.36
+ },
+ {
+  "text": "would require different behaviors and",
+  "start": 1213.28,
+  "duration": 4.96
+ },
+ {
+  "text": "thus their own subclasses.",
+  "start": 1215.64,
+  "duration": 4.44
+ },
+ {
+  "text": "When you are writing object-oriented",
+  "start": 1218.24,
+  "duration": 3.12
+ },
+ {
+  "text": "code,",
+  "start": 1220.08,
+  "duration": 3.96
+ },
+ {
+  "text": "many of the classes you create will fit",
+  "start": 1221.36,
+  "duration": 4.4
+ },
+ {
+  "text": "somewhere in the broader class",
+  "start": 1224.04,
+  "duration": 4.08
+ },
+ {
+  "text": "hierarchy, which acts as a web of",
+  "start": 1225.76,
+  "duration": 4.4
+ },
+ {
+  "text": "classes with different relationships to",
+  "start": 1228.12,
+  "duration": 3.72
+ },
+ {
+  "text": "one another.",
+  "start": 1230.16,
+  "duration": 3.88
+ },
+ {
+  "text": "The next important topic to cover in",
+  "start": 1231.84,
+  "duration": 4.6
+ },
+ {
+  "text": "terms of inheritance is the access",
+  "start": 1234.04,
+  "duration": 4.72
+ },
+ {
+  "text": "modifiers that change which classes",
+  "start": 1236.44,
+  "duration": 4.92
+ },
+ {
+  "text": "access which attributes, methods, or",
+  "start": 1238.76,
+  "duration": 5.32
+ },
+ {
+  "text": "even classes as a whole.",
+  "start": 1241.36,
+  "duration": 4.8
+ },
+ {
+  "text": "There are three main access modifiers",
+  "start": 1244.08,
+  "duration": 4.2
+ },
+ {
+  "text": "that we will be discussing.",
+  "start": 1246.16,
+  "duration": 3.32
+ },
+ {
+  "text": "Public,",
+  "start": 1248.28,
+  "duration": 4.0
+ },
+ {
+  "text": "private, and protected.",
+  "start": 1249.48,
+  "duration": 5.84
+ },
+ {
+  "text": "Let's begin with the public modifier.",
+  "start": 1252.28,
+  "duration": 5.24
+ },
+ {
+  "text": "Public is probably the most simple of",
+  "start": 1255.32,
+  "duration": 4.28
+ },
+ {
+  "text": "the modifiers.",
+  "start": 1257.52,
+  "duration": 4.84
+ },
+ {
+  "text": "A public member or class can be accessed",
+  "start": 1259.6,
+  "duration": 4.48
+ },
+ {
+  "text": "from anywhere.",
+  "start": 1262.36,
+  "duration": 3.88
+ },
+ {
+  "text": "This includes any superclasses,",
+  "start": 1264.08,
+  "duration": 4.44
+ },
+ {
+  "text": "subclasses, or anywhere else in the",
+  "start": 1266.24,
+  "duration": 3.72
+ },
+ {
+  "text": "program.",
+  "start": 1268.52,
+  "duration": 3.56
+ },
+ {
+  "text": "This is very useful when you need to",
+  "start": 1269.96,
+  "duration": 4.48
+ },
+ {
+  "text": "have access from a wide variety of",
+  "start": 1272.08,
+  "duration": 4.68
+ },
+ {
+  "text": "places in your program.",
+  "start": 1274.44,
+  "duration": 4.64
+ },
+ {
+  "text": "To better understand this modifier and",
+  "start": 1276.76,
+  "duration": 3.76
+ },
+ {
+  "text": "those to come,",
+  "start": 1279.08,
+  "duration": 3.56
+ },
+ {
+  "text": "look to the example class hierarchy on",
+  "start": 1280.52,
+  "duration": 5.28
+ },
+ {
+  "text": "screen that represents different foods.",
+  "start": 1282.64,
+  "duration": 5.52
+ },
+ {
+  "text": "For each example, the member in question",
+  "start": 1285.8,
+  "duration": 4.76
+ },
+ {
+  "text": "will be defined in the fruit class.",
+  "start": 1288.16,
+  "duration": 4.64
+ },
+ {
+  "text": "Green classes have access and red",
+  "start": 1290.56,
+  "duration": 4.36
+ },
+ {
+  "text": "classes do not.",
+  "start": 1292.8,
+  "duration": 4.52
+ },
+ {
+  "text": "As you can see, a public member being",
+  "start": 1294.92,
+  "duration": 5.32
+ },
+ {
+  "text": "defined in this class or anywhere else",
+  "start": 1297.32,
+  "duration": 4.72
+ },
+ {
+  "text": "can be accessed from anywhere in your",
+  "start": 1300.24,
+  "duration": 4.44
+ },
+ {
+  "text": "program.",
+  "start": 1302.04,
+  "duration": 2.64
+ },
+ {
+  "text": "Next, we have the private modifier.",
+  "start": 1304.76,
+  "duration": 5.92
+ },
+ {
+  "text": "Private members can only be accessed",
+  "start": 1308.28,
+  "duration": 4.4
+ },
+ {
+  "text": "from within the same class that the",
+  "start": 1310.68,
+  "duration": 4.4
+ },
+ {
+  "text": "member is defined.",
+  "start": 1312.68,
+  "duration": 4.72
+ },
+ {
+  "text": "This is best to use if you do not need",
+  "start": 1315.08,
+  "duration": 4.52
+ },
+ {
+  "text": "this information accessed from anywhere",
+  "start": 1317.4,
+  "duration": 4.28
+ },
+ {
+  "text": "else in the program.",
+  "start": 1319.6,
+  "duration": 3.4
+ },
+ {
+  "text": "Additionally,",
+  "start": 1321.68,
+  "duration": 3.4
+ },
+ {
+  "text": "this allows you to create other private",
+  "start": 1323.0,
+  "duration": 4.08
+ },
+ {
+  "text": "members of the same name in separate",
+  "start": 1325.08,
+  "duration": 3.16
+ },
+ {
+  "text": "classes,",
+  "start": 1327.08,
+  "duration": 3.52
+ },
+ {
+  "text": "which will not conflict with one another",
+  "start": 1328.24,
+  "duration": 5.48
+ },
+ {
+  "text": "due to their private access modifier.",
+  "start": 1330.6,
+  "duration": 5.24
+ },
+ {
+  "text": "As you can see on the example class",
+  "start": 1333.72,
+  "duration": 3.48
+ },
+ {
+  "text": "hierarchy,",
+  "start": 1335.84,
+  "duration": 3.2
+ },
+ {
+  "text": "a private member defined in the fruit",
+  "start": 1337.2,
+  "duration": 2.92
+ },
+ {
+  "text": "class",
+  "start": 1339.04,
+  "duration": 3.2
+ },
+ {
+  "text": "can only be accessed inside the fruit",
+  "start": 1340.12,
+  "duration": 4.2
+ },
+ {
+  "text": "class.",
+  "start": 1342.24,
+  "duration": 4.88
+ },
+ {
+  "text": "We then have the protected modifier.",
+  "start": 1344.32,
+  "duration": 4.92
+ },
+ {
+  "text": "A protected variable can be accessed",
+  "start": 1347.12,
+  "duration": 4.56
+ },
+ {
+  "text": "from within the class it is defined,",
+  "start": 1349.24,
+  "duration": 5.76
+ },
+ {
+  "text": "as well as any subclasses of that class.",
+  "start": 1351.68,
+  "duration": 5.88
+ },
+ {
+  "text": "Essentially, protected variables are",
+  "start": 1355.0,
+  "duration": 4.6
+ },
+ {
+  "text": "private to the class hierarchy that they",
+  "start": 1357.56,
+  "duration": 3.76
+ },
+ {
+  "text": "are defined in.",
+  "start": 1359.6,
+  "duration": 3.48
+ },
+ {
+  "text": "This can be seen in the example class",
+  "start": 1361.32,
+  "duration": 5.28
+ },
+ {
+  "text": "hierarchy right now.",
+  "start": 1363.08,
+  "duration": 3.52
+ },
+ {
+  "text": "In this final section, we will be",
+  "start": 1369.64,
+  "duration": 4.16
+ },
+ {
+  "text": "covering the final of the four main",
+  "start": 1371.76,
+  "duration": 3.36
+ },
+ {
+  "text": "principles,",
+  "start": 1373.8,
+  "duration": 2.92
+ },
+ {
+  "text": "polymorphism.",
+  "start": 1375.12,
+  "duration": 4.08
+ },
+ {
+  "text": "Polymorphism describes methods that are",
+  "start": 1376.72,
+  "duration": 5.56
+ },
+ {
+  "text": "able to take on many forms.",
+  "start": 1379.2,
+  "duration": 6.04
+ },
+ {
+  "text": "There are two types of polymorphism.",
+  "start": 1382.28,
+  "duration": 5.36
+ },
+ {
+  "text": "The first one is what is called dynamic",
+  "start": 1385.24,
+  "duration": 4.36
+ },
+ {
+  "text": "polymorphism.",
+  "start": 1387.64,
+  "duration": 4.36
+ },
+ {
+  "text": "Dynamic polymorphism occurs during run",
+  "start": 1389.6,
+  "duration": 3.32
+ },
+ {
+  "text": "time",
+  "start": 1392.0,
+  "duration": 4.28
+ },
+ {
+  "text": "when the program is being executed.",
+  "start": 1392.92,
+  "duration": 5.68
+ },
+ {
+  "text": "This describes when a method signature",
+  "start": 1396.28,
+  "duration": 4.6
+ },
+ {
+  "text": "is present in both a subclass and a",
+  "start": 1398.6,
+  "duration": 4.44
+ },
+ {
+  "text": "superclass.",
+  "start": 1400.88,
+  "duration": 4.48
+ },
+ {
+  "text": "The methods share the same parameters,",
+  "start": 1403.04,
+  "duration": 4.76
+ },
+ {
+  "text": "but have separate implementation.",
+  "start": 1405.36,
+  "duration": 3.72
+ },
+ {
+  "text": "In this case,",
+  "start": 1407.8,
+  "duration": 3.04
+ },
+ {
+  "text": "the subclass's implementation of the",
+  "start": 1409.08,
+  "duration": 5.08
+ },
+ {
+  "text": "method overrides the superclass's.",
+  "start": 1410.84,
+  "duration": 5.72
+ },
+ {
+  "text": "Let's go over an example.",
+  "start": 1414.16,
+  "duration": 4.32
+ },
+ {
+  "text": "Let's say you are writing a program to",
+  "start": 1416.56,
+  "duration": 4.16
+ },
+ {
+  "text": "represent many different types of cars",
+  "start": 1418.48,
+  "duration": 4.72
+ },
+ {
+  "text": "in a class hierarchy.",
+  "start": 1420.72,
+  "duration": 4.72
+ },
+ {
+  "text": "At the top of the hierarchy, you may",
+  "start": 1423.2,
+  "duration": 5.04
+ },
+ {
+  "text": "have the generic car class.",
+  "start": 1425.44,
+  "duration": 5.76
+ },
+ {
+  "text": "You then may create a sports car class",
+  "start": 1428.24,
+  "duration": 6.0
+ },
+ {
+  "text": "as a subclass of the car class.",
+  "start": 1431.2,
+  "duration": 5.56
+ },
+ {
+  "text": "You then may create a {dot} drive method",
+  "start": 1434.24,
+  "duration": 4.8
+ },
+ {
+  "text": "in both of the classes.",
+  "start": 1436.76,
+  "duration": 4.4
+ },
+ {
+  "text": "In each of the classes, the {dot} drive",
+  "start": 1439.04,
+  "duration": 4.16
+ },
+ {
+  "text": "function will take a double representing",
+  "start": 1441.16,
+  "duration": 3.72
+ },
+ {
+  "text": "the number of miles it would like the",
+  "start": 1443.2,
+  "duration": 3.24
+ },
+ {
+  "text": "car to drive.",
+  "start": 1444.88,
+  "duration": 3.28
+ },
+ {
+  "text": "And the car's gas attribute will be",
+  "start": 1446.44,
+  "duration": 4.84
+ },
+ {
+  "text": "decreased by the pertinent amount.",
+  "start": 1448.16,
+  "duration": 4.92
+ },
+ {
+  "text": "In the car class,",
+  "start": 1451.28,
+  "duration": 4.04
+ },
+ {
+  "text": "the {dot} drive function may cause the",
+  "start": 1453.08,
+  "duration": 6.36
+ },
+ {
+  "text": "car's gas to decrease by 0.04 gallons",
+  "start": 1455.32,
+  "duration": 5.6
+ },
+ {
+  "text": "per mile,",
+  "start": 1459.44,
+  "duration": 4.28
+ },
+ {
+  "text": "whereas the sports car class may instead",
+  "start": 1460.92,
+  "duration": 5.84
+ },
+ {
+  "text": "have its gas decreased by 0.02 gallons",
+  "start": 1463.72,
+  "duration": 5.56
+ },
+ {
+  "text": "per mile it drives.",
+  "start": 1466.76,
+  "duration": 4.4
+ },
+ {
+  "text": "If you create an instance of a sports",
+  "start": 1469.28,
+  "duration": 4.68
+ },
+ {
+  "text": "car called my sports car,",
+  "start": 1471.16,
+  "duration": 4.48
+ },
+ {
+  "text": "the sports car implementation of the",
+  "start": 1473.96,
+  "duration": 3.92
+ },
+ {
+  "text": "{dot} drive method will override the",
+  "start": 1475.64,
+  "duration": 4.36
+ },
+ {
+  "text": "generic car version of the {dot} drive",
+  "start": 1477.88,
+  "duration": 3.8
+ },
+ {
+  "text": "method.",
+  "start": 1480.0,
+  "duration": 2.8
+ },
+ {
+  "text": "Therefore,",
+  "start": 1481.68,
+  "duration": 3.68
+ },
+ {
+  "text": "my sports car {dot} drive will decrease",
+  "start": 1482.8,
+  "duration": 5.16
+ },
+ {
+  "text": "my sports car's gas attribute",
+  "start": 1485.36,
+  "duration": 6.48
+ },
+ {
+  "text": "by 0.02 gallons per mile.",
+  "start": 1487.96,
+  "duration": 5.08
+ },
+ {
+  "text": "However,",
+  "start": 1491.84,
+  "duration": 2.84
+ },
+ {
+  "text": "were you to create an instance of the",
+  "start": 1493.04,
+  "duration": 4.44
+ },
+ {
+  "text": "car class called my car,",
+  "start": 1494.68,
+  "duration": 5.2
+ },
+ {
+  "text": "my car {dot} drive would instead",
+  "start": 1497.48,
+  "duration": 4.48
+ },
+ {
+  "text": "decrease mycar's gas",
+  "start": 1499.88,
+  "duration": 5.24
+ },
+ {
+  "text": "by 0.04 gallons per mile.",
+  "start": 1501.96,
+  "duration": 5.36
+ },
+ {
+  "text": "This is an example of dynamic",
+  "start": 1505.12,
+  "duration": 4.88
+ },
+ {
+  "text": "polymorphism as the implementation of a",
+  "start": 1507.32,
+  "duration": 5.4
+ },
+ {
+  "text": "method signature can change depending on",
+  "start": 1510.0,
+  "duration": 5.36
+ },
+ {
+  "text": "which level in the class hierarchy that",
+  "start": 1512.72,
+  "duration": 4.48
+ },
+ {
+  "text": "it is called.",
+  "start": 1515.36,
+  "duration": 4.32
+ },
+ {
+  "text": "This works this way because the form of",
+  "start": 1517.2,
+  "duration": 4.84
+ },
+ {
+  "text": "the method that is called is decided",
+  "start": 1519.68,
+  "duration": 5.72
+ },
+ {
+  "text": "dynamically as the program is run.",
+  "start": 1522.04,
+  "duration": 5.72
+ },
+ {
+  "text": "This idea can be extended across a class",
+  "start": 1525.4,
+  "duration": 6.48
+ },
+ {
+  "text": "hierarchy in more layers than just two.",
+  "start": 1527.76,
+  "duration": 5.88
+ },
+ {
+  "text": "You could add more subclasses",
+  "start": 1531.88,
+  "duration": 3.44
+ },
+ {
+  "text": "representing different types of sports",
+  "start": 1533.64,
+  "duration": 2.68
+ },
+ {
+  "text": "cars",
+  "start": 1535.32,
+  "duration": 3.08
+ },
+ {
+  "text": "with their own .drive methods with",
+  "start": 1536.32,
+  "duration": 4.0
+ },
+ {
+  "text": "different implementations",
+  "start": 1538.4,
+  "duration": 3.64
+ },
+ {
+  "text": "and creating an instance of each of",
+  "start": 1540.32,
+  "duration": 4.08
+ },
+ {
+  "text": "these subclasses would use their own",
+  "start": 1542.04,
+  "duration": 4.92
+ },
+ {
+  "text": "implementation of the .drive method when",
+  "start": 1544.4,
+  "duration": 4.36
+ },
+ {
+  "text": "called.",
+  "start": 1546.96,
+  "duration": 5.28
+ },
+ {
+  "text": "The main benefit of dynamic polymorphism",
+  "start": 1548.76,
+  "duration": 5.56
+ },
+ {
+  "text": "is that it allows you to write methods",
+  "start": 1552.24,
+  "duration": 4.6
+ },
+ {
+  "text": "in the superclass without having to",
+  "start": 1554.32,
+  "duration": 5.52
+ },
+ {
+  "text": "include ifs and else ifs to account for",
+  "start": 1556.84,
+  "duration": 5.92
+ },
+ {
+  "text": "exactly which subclass is being used",
+  "start": 1559.84,
+  "duration": 5.16
+ },
+ {
+  "text": "when the method is called.",
+  "start": 1562.76,
+  "duration": 4.52
+ },
+ {
+  "text": "The second type of polymorphism is",
+  "start": 1565.0,
+  "duration": 4.6
+ },
+ {
+  "text": "static polymorphism.",
+  "start": 1567.28,
+  "duration": 4.52
+ },
+ {
+  "text": "Static polymorphism occurs during",
+  "start": 1569.6,
+  "duration": 6.48
+ },
+ {
+  "text": "compile time rather than run time.",
+  "start": 1571.8,
+  "duration": 6.56
+ },
+ {
+  "text": "This refers to when multiple methods",
+  "start": 1576.08,
+  "duration": 4.84
+ },
+ {
+  "text": "with the same name are defined in the",
+  "start": 1578.36,
+  "duration": 4.2
+ },
+ {
+  "text": "same class.",
+  "start": 1580.92,
+  "duration": 3.08
+ },
+ {
+  "text": "In this case",
+  "start": 1582.56,
+  "duration": 3.28
+ },
+ {
+  "text": "the methods are differentiated by their",
+  "start": 1584.0,
+  "duration": 3.56
+ },
+ {
+  "text": "arguments.",
+  "start": 1585.84,
+  "duration": 3.36
+ },
+ {
+  "text": "Either they take a different number of",
+  "start": 1587.56,
+  "duration": 3.04
+ },
+ {
+  "text": "parameters,",
+  "start": 1589.2,
+  "duration": 4.2
+ },
+ {
+  "text": "they take parameters of different types,",
+  "start": 1590.6,
+  "duration": 4.64
+ },
+ {
+  "text": "or they take parameters in a different",
+  "start": 1593.4,
+  "duration": 4.76
+ },
+ {
+  "text": "order than one another.",
+  "start": 1595.24,
+  "duration": 6.0
+ },
+ {
+  "text": "This is known as method overloading.",
+  "start": 1598.16,
+  "duration": 4.84
+ },
+ {
+  "text": "Despite the names of the methods being",
+  "start": 1601.24,
+  "duration": 3.88
+ },
+ {
+  "text": "the same, they have different method",
+  "start": 1603.0,
+  "duration": 4.52
+ },
+ {
+  "text": "signatures due to their differences in",
+  "start": 1605.12,
+  "duration": 4.96
+ },
+ {
+  "text": "the parameters that they accept.",
+  "start": 1607.52,
+  "duration": 5.28
+ },
+ {
+  "text": "To better understand this, let's go back",
+  "start": 1610.08,
+  "duration": 5.04
+ },
+ {
+  "text": "to the car example.",
+  "start": 1612.8,
+  "duration": 4.32
+ },
+ {
+  "text": "Let's say that you are working within",
+  "start": 1615.12,
+  "duration": 3.96
+ },
+ {
+  "text": "the car class.",
+  "start": 1617.12,
+  "duration": 4.68
+ },
+ {
+  "text": "In this class, you are looking to create",
+  "start": 1619.08,
+  "duration": 5.4
+ },
+ {
+  "text": "three different drive methods.",
+  "start": 1621.8,
+  "duration": 4.8
+ },
+ {
+  "text": "The first drive method's argument",
+  "start": 1624.48,
+  "duration": 4.72
+ },
+ {
+  "text": "accepts one integer and one string as",
+  "start": 1626.6,
+  "duration": 6.36
+ },
+ {
+  "text": "parameters, say speed and destination.",
+  "start": 1629.2,
+  "duration": 5.52
+ },
+ {
+  "text": "For clarity,",
+  "start": 1632.96,
+  "duration": 3.72
+ },
+ {
+  "text": "we will refer to this one as drive",
+  "start": 1634.72,
+  "duration": 3.36
+ },
+ {
+  "text": "method one.",
+  "start": 1636.68,
+  "duration": 3.64
+ },
+ {
+  "text": "However, keep in mind that its method",
+  "start": 1638.08,
+  "duration": 5.04
+ },
+ {
+  "text": "name is just drive.",
+  "start": 1640.32,
+  "duration": 4.92
+ },
+ {
+  "text": "For drive method two,",
+  "start": 1643.12,
+  "duration": 4.32
+ },
+ {
+  "text": "we will set its argument to accept two",
+  "start": 1645.24,
+  "duration": 5.12
+ },
+ {
+  "text": "integers. For instance, distance and",
+  "start": 1647.44,
+  "duration": 4.4
+ },
+ {
+  "text": "speed.",
+  "start": 1650.36,
+  "duration": 4.44
+ },
+ {
+  "text": "Finally, in drive method three,",
+  "start": 1651.84,
+  "duration": 5.0
+ },
+ {
+  "text": "we will have it accept a string first",
+  "start": 1654.8,
+  "duration": 4.72
+ },
+ {
+  "text": "for destination and then an integer for",
+  "start": 1656.84,
+  "duration": 4.6
+ },
+ {
+  "text": "speed.",
+  "start": 1659.52,
+  "duration": 4.88
+ },
+ {
+  "text": "This differs from drive method one in",
+  "start": 1661.44,
+  "duration": 5.48
+ },
+ {
+  "text": "that drive method one's parameters are",
+  "start": 1664.4,
+  "duration": 4.48
+ },
+ {
+  "text": "in reverse order compared to drive",
+  "start": 1666.92,
+  "duration": 4.36
+ },
+ {
+  "text": "method three's.",
+  "start": 1668.88,
+  "duration": 5.08
+ },
+ {
+  "text": "In each of these three example methods,",
+  "start": 1671.28,
+  "duration": 4.68
+ },
+ {
+  "text": "the method signature is different",
+  "start": 1673.96,
+  "duration": 3.56
+ },
+ {
+  "text": "despite the methods having the same",
+  "start": 1675.96,
+  "duration": 2.68
+ },
+ {
+  "text": "name.",
+  "start": 1677.52,
+  "duration": 3.4
+ },
+ {
+  "text": "Therefore, the computer is able to tell",
+  "start": 1678.64,
+  "duration": 4.08
+ },
+ {
+  "text": "the methods apart when the program is",
+  "start": 1680.92,
+  "duration": 4.0
+ },
+ {
+  "text": "being compiled.",
+  "start": 1682.72,
+  "duration": 3.84
+ },
+ {
+  "text": "For example,",
+  "start": 1684.92,
+  "duration": 6.12
+ },
+ {
+  "text": "were I to call my car.drive 45, work,",
+  "start": 1686.56,
+  "duration": 7.12
+ },
+ {
+  "text": "drive method one would be called as the",
+  "start": 1691.04,
+  "duration": 5.0
+ },
+ {
+  "text": "argument given indicates that this is",
+  "start": 1693.68,
+  "duration": 5.16
+ },
+ {
+  "text": "the method I would like to call.",
+  "start": 1696.04,
+  "duration": 7.24
+ },
+ {
+  "text": "Furthermore, my car.drive 15, 60 would",
+  "start": 1698.84,
+  "duration": 6.28
+ },
+ {
+  "text": "call drive method two",
+  "start": 1703.28,
+  "duration": 5.44
+ },
+ {
+  "text": "and my car.drive school, 30 would call",
+  "start": 1705.12,
+  "duration": 5.6
+ },
+ {
+  "text": "drive method three.",
+  "start": 1708.72,
+  "duration": 4.2
+ },
+ {
+  "text": "When implementing method overloading,",
+  "start": 1710.72,
+  "duration": 3.56
+ },
+ {
+  "text": "the different methods tend to have",
+  "start": 1712.92,
+  "duration": 4.44
+ },
+ {
+  "text": "separate but similar effects.",
+  "start": 1714.28,
+  "duration": 4.88
+ },
+ {
+  "text": "Despite drive method one and drive",
+  "start": 1717.36,
+  "duration": 4.36
+ },
+ {
+  "text": "method three taking the same parameters,",
+  "start": 1719.16,
+  "duration": 4.4
+ },
+ {
+  "text": "it is likely that their implementation",
+  "start": 1721.72,
+  "duration": 3.76
+ },
+ {
+  "text": "will be different and thus would achieve",
+  "start": 1723.56,
+  "duration": 4.12
+ },
+ {
+  "text": "separate effects. Otherwise, there would",
+  "start": 1725.48,
+  "duration": 5.16
+ },
+ {
+  "text": "be no reason to have both methods.",
+  "start": 1727.68,
+  "duration": 5.08
+ },
+ {
+  "text": "Keep in mind that method overloading can",
+  "start": 1730.64,
+  "duration": 3.96
+ },
+ {
+  "text": "cause trouble if you do not keep",
+  "start": 1732.76,
+  "duration": 3.32
+ },
+ {
+  "text": "straight which of the methods",
+  "start": 1734.6,
+  "duration": 2.84
+ },
+ {
+  "text": "implementations you would like to",
+  "start": 1736.08,
+  "duration": 4.52
+ },
+ {
+  "text": "execute and what form of the argument is",
+  "start": 1737.44,
+  "duration": 5.4
+ },
+ {
+  "text": "required to do so.",
+  "start": 1740.6,
+  "duration": 4.4
+ },
+ {
+  "text": "Normally, if you call a method with too",
+  "start": 1742.84,
+  "duration": 4.4
+ },
+ {
+  "text": "many parameters or parameters of the",
+  "start": 1745.0,
+  "duration": 4.4
+ },
+ {
+  "text": "incorrect type, then the program will",
+  "start": 1747.24,
+  "duration": 3.4
+ },
+ {
+  "text": "throw an error",
+  "start": 1749.4,
+  "duration": 3.8
+ },
+ {
+  "text": "and you will be able to fix the issue.",
+  "start": 1750.64,
+  "duration": 3.76
+ },
+ {
+  "text": "However,",
+  "start": 1753.2,
+  "duration": 3.64
+ },
+ {
+  "text": "if you mistake the methods argument in",
+  "start": 1754.4,
+  "duration": 4.72
+ },
+ {
+  "text": "such a way that one of the other methods",
+  "start": 1756.84,
+  "duration": 5.04
+ },
+ {
+  "text": "with the same name is called instead,",
+  "start": 1759.12,
+  "duration": 4.68
+ },
+ {
+  "text": "then you may not even be aware that you",
+  "start": 1761.88,
+  "duration": 4.12
+ },
+ {
+  "text": "made a mistake.",
+  "start": 1763.8,
+  "duration": 3.4
+ },
+ {
+  "text": "Overall,",
+  "start": 1766.0,
+  "duration": 3.32
+ },
+ {
+  "text": "polymorphism simply allows methods to",
+  "start": 1767.2,
+  "duration": 4.56
+ },
+ {
+  "text": "take on many different forms.",
+  "start": 1769.32,
+  "duration": 4.88
+ },
+ {
+  "text": "It can be very useful in that it allows",
+  "start": 1771.76,
+  "duration": 5.0
+ },
+ {
+  "text": "methods of the same name to exist both",
+  "start": 1774.2,
+  "duration": 4.16
+ },
+ {
+  "text": "in the same class",
+  "start": 1776.76,
+  "duration": 3.84
+ },
+ {
+  "text": "and in different classes.",
+  "start": 1778.36,
+  "duration": 4.44
+ },
+ {
+  "text": "However, you must be careful to ensure",
+  "start": 1780.6,
+  "duration": 4.16
+ },
+ {
+  "text": "that you are calling the correct form of",
+  "start": 1782.8,
+  "duration": 4.4
+ },
+ {
+  "text": "the method that you want so your program",
+  "start": 1784.76,
+  "duration": 5.76
+ },
+ {
+  "text": "can function as intended.",
+  "start": 1787.2,
+  "duration": 5.68
+ },
+ {
+  "text": "That does it for polymorphism.",
+  "start": 1790.52,
+  "duration": 4.48
+ },
+ {
+  "text": "And with the end of polymorphism, the",
+  "start": 1792.88,
+  "duration": 4.36
+ },
+ {
+  "text": "final of the four main principles,",
+  "start": 1795.0,
+  "duration": 3.96
+ },
+ {
+  "text": "comes the end of this video on an",
+  "start": 1797.24,
+  "duration": 3.4
+ },
+ {
+  "text": "introduction to object-oriented",
+  "start": 1798.96,
+  "duration": 3.36
+ },
+ {
+  "text": "programming.",
+  "start": 1800.64,
+  "duration": 4.12
+ },
+ {
+  "text": "If you enjoyed, consider liking and",
+  "start": 1802.32,
+  "duration": 4.88
+ },
+ {
+  "text": "subscribing to Null Pointer Exception",
+  "start": 1804.76,
+  "duration": 4.64
+ },
+ {
+  "text": "and check out some of our other videos",
+  "start": 1807.2,
+  "duration": 3.96
+ },
+ {
+  "text": "in which we cover a variety of other",
+  "start": 1809.4,
+  "duration": 4.2
+ },
+ {
+  "text": "topics that you may find helpful.",
+  "start": 1811.16,
+  "duration": 5.32
+ },
+ {
+  "text": "Thanks for watching.",
+  "start": 1813.6,
+  "duration": 2.88
+ }
+]

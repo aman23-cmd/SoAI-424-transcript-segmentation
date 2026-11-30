@@ -1,0 +1,1732 @@
+[
+ {
+  "text": "We will be implementing linked list in Python today and will go through",
+  "start": 0.0,
+  "duration": 4.02
+ },
+ {
+  "text": "Various operations on the linked list and the Big O complexity in the end as usual",
+  "start": 4.45,
+  "duration": 5.33
+ },
+ {
+  "text": "We'll have an interesting exercise for you to solve and here is the list of topics",
+  "start": 9.78,
+  "duration": 4.38
+ },
+ {
+  "text": "So if you want to skip ahead to specific topic feel free to understand linked list",
+  "start": 14.32,
+  "duration": 5.42
+ },
+ {
+  "text": "We first need to look into array because there are some issues with arrays that linked list tries to solve",
+  "start": 19.74,
+  "duration": 5.879
+ },
+ {
+  "text": "Here, I have an array of stock prices and it this is a memory layout of those stock prices",
+  "start": 26.23,
+  "duration": 6.86
+ },
+ {
+  "text": "basically",
+  "start": 33.09,
+  "duration": 0.3
+ },
+ {
+  "text": "There are like fire elements in this array if you want to insert an element  284 at location",
+  "start": 33.39,
+  "duration": 6.119
+ },
+ {
+  "text": "number 1 then it will insert 284 at location number 1 and it will",
+  "start": 39.51,
+  "duration": 5.43
+ },
+ {
+  "text": "Swap all the elements, right? So it will copy 305 from location number 1 to 2",
+  "start": 45.43,
+  "duration": 5.719
+ },
+ {
+  "text": "320 from 2 to 3 and so on, so the array insertion",
+  "start": 52.03,
+  "duration": 5.0
+ },
+ {
+  "text": "complexity is order of n let's try to",
+  "start": 57.67,
+  "duration": 2.24
+ },
+ {
+  "text": "Go a little deeper into detail and see how exactly this works when you create an empty list in Python",
+  "start": 60.37,
+  "duration": 7.46
+ },
+ {
+  "text": "Internally in the memory, it will allocate some capacity for that list",
+  "start": 69.07,
+  "duration": 4.61
+ },
+ {
+  "text": "Python list is a dynamic array",
+  "start": 73.99,
+  "duration": 2.48
+ },
+ {
+  "text": "Now if you want to know the difference between static and dynamic array, I highly recommend you watch my array tutorial here",
+  "start": 76.47,
+  "duration": 5.789
+ },
+ {
+  "text": "It is allocating a capacity of five elements",
+  "start": 82.259,
+  "duration": 2.49
+ },
+ {
+  "text": "And when you start inserting elements one by one it will put those values in",
+  "start": 84.79,
+  "duration": 5.719
+ },
+ {
+  "text": "Now at this stage when you have three elements, let's say now you want to insert 284 at location number 1",
+  "start": 91.299,
+  "duration": 7.85
+ },
+ {
+  "text": "What happens is first, it will stab those values to make a space for 284",
+  "start": 99.88,
+  "duration": 6.47
+ },
+ {
+  "text": "So you can see that there are 2 copy operations",
+  "start": 106.99,
+  "duration": 2.779
+ },
+ {
+  "text": "Imagine you have million elements in your array",
+  "start": 110.53,
+  "duration": 3.349
+ },
+ {
+  "text": "Now you have to do million swaps once it has a space for 284",
+  "start": 114.34,
+  "duration": 4.37
+ },
+ {
+  "text": "It will insert there is another scenario where your array is pull of capacity",
+  "start": 118.71,
+  "duration": 5.939
+ },
+ {
+  "text": "Let's say I have populated all 5 elements in my list now",
+  "start": 124.96,
+  "duration": 4.549
+ },
+ {
+  "text": "I want to insert 284 at location 1 the way dynamic array is in this situation",
+  "start": 129.509,
+  "duration": 5.97
+ },
+ {
+  "text": "These are memory locations by the way, and the one which are grayed out",
+  "start": 136.18,
+  "duration": 3.739
+ },
+ {
+  "text": "those are allocated to a different program or",
+  "start": 140.65,
+  "duration": 3.11
+ },
+ {
+  "text": "Some different variable in the same program so it cannot use",
+  "start": 144.52,
+  "duration": 4.61
+ },
+ {
+  "text": "this location after",
+  "start": 149.98,
+  "duration": 2.0
+ },
+ {
+  "text": "292",
+  "start": 152.26,
+  "duration": 1.32
+ },
+ {
+  "text": "Hence, it will go into some different area of memory",
+  "start": 153.58,
+  "duration": 4.19
+ },
+ {
+  "text": "which is a ram and it will allocate more capacity and then it will copy all these elements one by one the",
+  "start": 157.84,
+  "duration": 7.76
+ },
+ {
+  "text": "Way dynamic array works is if the initial capacity is 5 it will allocate",
+  "start": 165.73,
+  "duration": 5.779
+ },
+ {
+  "text": "Additional 5 x 2, which is equal to 10",
+  "start": 172.3,
+  "duration": 3.8
+ },
+ {
+  "text": "memory locations",
+  "start": 176.92,
+  "duration": 1.92
+ },
+ {
+  "text": "Then it will copy all these elements here along with",
+  "start": 178.84,
+  "duration": 3.71
+ },
+ {
+  "text": "284 value so here the overhead is not only swapping the elements but allocating new",
+  "start": 183.16,
+  "duration": 5.809
+ },
+ {
+  "text": "memory as well as copying all",
+  "start": 189.55,
+  "duration": 2.0
+ },
+ {
+  "text": "elements from your old memory area to new memory area so you can see that this is",
+  "start": 192.22,
+  "duration": 5.479
+ },
+ {
+  "text": "Not that efficient imagine you have a data structure like this",
+  "start": 198.07,
+  "duration": 4.399
+ },
+ {
+  "text": "where",
+  "start": 203.47,
+  "duration": 1.26
+ },
+ {
+  "text": "The individual values are stored in two different areas of memory array store the value in",
+  "start": 204.73,
+  "duration": 6.259
+ },
+ {
+  "text": "contiguous memory location",
+  "start": 211.6,
+  "duration": 2.179
+ },
+ {
+  "text": "Whereas this data structure is storing",
+  "start": 214.39,
+  "duration": 3.02
+ },
+ {
+  "text": "Values at random memory locations, but those are linked by these pointers. So here",
+  "start": 218.08,
+  "duration": 5.99
+ },
+ {
+  "text": "My first element has a referenced to the address of my next element",
+  "start": 224.59,
+  "duration": 5.45
+ },
+ {
+  "text": "So next lemon 305 stored at location",
+  "start": 230.68,
+  "duration": 2.779
+ },
+ {
+  "text": "00a1 and the first element",
+  "start": 234.04,
+  "duration": 2.75
+ },
+ {
+  "text": "stores the reference so we are creating like links here and",
+  "start": 237.37,
+  "duration": 3.98
+ },
+ {
+  "text": "Through this links we can access the next element",
+  "start": 242.05,
+  "duration": 3.379
+ },
+ {
+  "text": "in this situation now when you want to insert",
+  "start": 246.07,
+  "duration": 3.049
+ },
+ {
+  "text": "284 at location number one, it becomes very easy because now you are just modifying the links",
+  "start": 250.06,
+  "duration": 6.619
+ },
+ {
+  "text": "So you can see that now I do not have to copy the values from one place to another place",
+  "start": 257.32,
+  "duration": 6.44
+ },
+ {
+  "text": "all I did is",
+  "start": 264.2,
+  "duration": 2.0
+ },
+ {
+  "text": "Change the address of",
+  "start": 266.96,
+  "duration": 2.0
+ },
+ {
+  "text": "This link to c702 because that's address of 284",
+  "start": 270.08,
+  "duration": 4.789
+ },
+ {
+  "text": "previously, it was 00a1",
+  "start": 275.75,
+  "duration": 2.0
+ },
+ {
+  "text": "So this insertion operation becomes extremely easy in this new data structure",
+  "start": 279.14,
+  "duration": 5.359
+ },
+ {
+  "text": "When you want to insert element at the beginning the complexity is order of 1",
+  "start": 285.44,
+  "duration": 4.279
+ },
+ {
+  "text": "Because all you are doing is creating a new node and then modifying those links",
+  "start": 290.42,
+  "duration": 3.98
+ },
+ {
+  "text": "similarly, if you want to delete the element at the beginning order of 1 if you want to insert or delete the element at",
+  "start": 295.28,
+  "duration": 6.529
+ },
+ {
+  "text": "The end or in the middle the complexity is order of n because you have to I trait through those elements",
+  "start": 301.81,
+  "duration": 6.51
+ },
+ {
+  "text": "This data structure is called linked list. It has two main benefits over an array",
+  "start": 309.71,
+  "duration": 5.389
+ },
+ {
+  "text": "first you don't need to pre all allocate the space you saw in the previous example that I have to allocate a",
+  "start": 315.98,
+  "duration": 7.459
+ },
+ {
+  "text": "Capacity of 5 even before I have populated any element in linked list, you will allocate whatever is needed",
+  "start": 324.2,
+  "duration": 7.669
+ },
+ {
+  "text": "second biggest benefit is insertion is easier and we already saw why if you want to",
+  "start": 333.32,
+  "duration": 5.63
+ },
+ {
+  "text": "traverse a linked list",
+  "start": 339.35,
+  "duration": 1.44
+ },
+ {
+  "text": "you have to go through element one by one hence the complexity or Big O complexity of traversal is order of n",
+  "start": 340.79,
+  "duration": 7.309
+ },
+ {
+  "text": "accessing element by value is also order of n",
+  "start": 349.46,
+  "duration": 3.259
+ },
+ {
+  "text": "There is another flavor of linked list called doubly linked list where you not only have a link to your next element",
+  "start": 354.2,
+  "duration": 7.85
+ },
+ {
+  "text": "You have a link to your previous element as well",
+  "start": 362.24,
+  "duration": 2.72
+ },
+ {
+  "text": "So here you can see that this this particular node through your file has a reference to next element",
+  "start": 365.48,
+  "duration": 7.309
+ },
+ {
+  "text": "So 00c5, is that just of the next element but it has address of previous element as well",
+  "start": 372.79,
+  "duration": 6.54
+ },
+ {
+  "text": "Which is 00500 this way if you want to go",
+  "start": 379.37,
+  "duration": 3.59
+ },
+ {
+  "text": "backward if you want to do backward traverse or let's say you have  292 and",
+  "start": 383.75,
+  "duration": 5.119
+ },
+ {
+  "text": "You want to traverse the link in a reverse direction?",
+  "start": 389.15,
+  "duration": 2.75
+ },
+ {
+  "text": "With doubly linked list, it becomes very easy",
+  "start": 392.84,
+  "duration": 2.449
+ },
+ {
+  "text": "This chart shows comparison of Big O complexity for different operations",
+  "start": 397.19,
+  "duration": 4.88
+ },
+ {
+  "text": "the one advantage array has over link list is if you know the indexed of",
+  "start": 403.37,
+  "duration": 4.79
+ },
+ {
+  "text": "Your element in array it's order of one, which is a constant time operation",
+  "start": 409.07,
+  "duration": 4.97
+ },
+ {
+  "text": "because if you want to access Fifth Element",
+  "start": 414.8,
+  "duration": 2.3
+ },
+ {
+  "text": "you just say your array in bracket five and you get that element in a",
+  "start": 417.1,
+  "duration": 6.179
+ },
+ {
+  "text": "constant time in case of linked list if you want to access fifth element you have to go through",
+  "start": 423.83,
+  "duration": 6.889
+ },
+ {
+  "text": "For second third fourth, etc, elements and you to follow those links",
+  "start": 431.15,
+  "duration": 4.19
+ },
+ {
+  "text": "If you want to insert and delete element at the start in array it is order of n",
+  "start": 436.88,
+  "duration": 5.839
+ },
+ {
+  "text": "Because remember you have to copy those values in linked lists. You don't hence the complexity is order of one",
+  "start": 443.33,
+  "duration": 7.459
+ },
+ {
+  "text": "Inserting, deleting element at the end is",
+  "start": 452.66,
+  "duration": 2.48
+ },
+ {
+  "text": "Order of 1 in array. The reason I am saying amortized is because if you have dynamic array",
+  "start": 455.87,
+  "duration": 5.839
+ },
+ {
+  "text": "And if you are reaching the capacity, you have to copy those elements. So there is some additional cost",
+  "start": 461.71,
+  "duration": 5.58
+ },
+ {
+  "text": "the same operation in linked list is order of n",
+  "start": 468.65,
+  "duration": 2.72
+ },
+ {
+  "text": "Inserting element in the middle is order of n in both array and linked list",
+  "start": 472.94,
+  "duration": 4.76
+ },
+ {
+  "text": "Now, let's implement linked list in Python",
+  "start": 478.7,
+  "duration": 3.529
+ },
+ {
+  "text": "I have opened pycharm and I have created two classes here",
+  "start": 482.5,
+  "duration": 4.44
+ },
+ {
+  "text": "The first class is an or class which represents an individual element in the linked list",
+  "start": 486.94,
+  "duration": 5.7
+ },
+ {
+  "text": "It has two class members one is data. The second one is next which is a pointer to the next element",
+  "start": 492.77,
+  "duration": 7.67
+ },
+ {
+  "text": "Data can contain integers numbers or complex objects?",
+  "start": 501.35,
+  "duration": 4.399
+ },
+ {
+  "text": "The second class is a linked list class where you need a head variable which points to the head of the linked list",
+  "start": 506.39,
+  "duration": 7.729
+ },
+ {
+  "text": "First I am going to implement a method called",
+  "start": 515.54,
+  "duration": 3.36
+ },
+ {
+  "text": "insert_at_beginning. So what this method is doing is",
+  "start": 519.5,
+  "duration": 4.3
+ },
+ {
+  "text": "it is taking data value and",
+  "start": 524.78,
+  "duration": 2.8
+ },
+ {
+  "text": "inserting that at the beginning of the linked list, let's say now you can create",
+  "start": 528.589,
+  "duration": 5.28
+ },
+ {
+  "text": "in node",
+  "start": 534.6,
+  "duration": 2.0
+ },
+ {
+  "text": "With value data and",
+  "start": 537.03,
+  "duration": 2.0
+ },
+ {
+  "text": "then the next",
+  "start": 539.67,
+  "duration": 2.0
+ },
+ {
+  "text": "element for that nodes so you can see that the",
+  "start": 542.82,
+  "duration": 2.539
+ },
+ {
+  "text": "Second argument in this constructor of Nohr class is a pointer to the next element",
+  "start": 546.42,
+  "duration": 7.34
+ },
+ {
+  "text": "now, let's say you already have a head and if you're inserting anything in front of it what's gonna happen is",
+  "start": 554.28,
+  "duration": 6.889
+ },
+ {
+  "text": "you will put you will create a node element and the next value of that node will be your",
+  "start": 561.81,
+  "duration": 6.739
+ },
+ {
+  "text": "current head and",
+  "start": 568.83,
+  "duration": 1.77
+ },
+ {
+  "text": "Once that node is created. You can say that my head now",
+  "start": 570.6,
+  "duration": 4.52
+ },
+ {
+  "text": "Is node",
+  "start": 575.85,
+  "duration": 1.08
+ },
+ {
+  "text": "So we will test this method out but for testing this we need one utility function called print",
+  "start": 576.93,
+  "duration": 7.85
+ },
+ {
+  "text": "So now I am going to print my linked list",
+  "start": 585.54,
+  "duration": 3.23
+ },
+ {
+  "text": "First thing in this function is if",
+  "start": 591.9,
+  "duration": 2.689
+ },
+ {
+  "text": "let's say",
+  "start": 595.95,
+  "duration": 1.47
+ },
+ {
+  "text": "my head is",
+  "start": 597.42,
+  "duration": 2.0
+ },
+ {
+  "text": "Blank, I have a blank linked list. Then I would print that my linked list is empty",
+  "start": 599.52,
+  "duration": 5.059
+ },
+ {
+  "text": "And return",
+  "start": 607.2,
+  "duration": 2.0
+ },
+ {
+  "text": "If it is not blank then I can just create a temporary variable called ITR which is a traitor and",
+  "start": 612.96,
+  "duration": 7.19
+ },
+ {
+  "text": "assign head to it and",
+  "start": 621.06,
+  "duration": 2.0
+ },
+ {
+  "text": "while ID are",
+  "start": 623.64,
+  "duration": 2.0
+ },
+ {
+  "text": "Okay, ITR is equal to I TR",
+  "start": 626.55,
+  "duration": 2.66
+ },
+ {
+  "text": "plussed",
+  "start": 630.0,
+  "duration": 1.83
+ },
+ {
+  "text": "ITER is equal to I TR dot next",
+  "start": 631.83,
+  "duration": 2.209
+ },
+ {
+  "text": "So you are now following the link in your link. Listen, I trading through element one by one",
+  "start": 634.589,
+  "duration": 5.33
+ },
+ {
+  "text": "In each iteration you want to print a value?",
+  "start": 640.89,
+  "duration": 2.51
+ },
+ {
+  "text": "so for printing a value, what I'm going to do is I'm going to just create a linked list string and",
+  "start": 643.95,
+  "duration": 6.229
+ },
+ {
+  "text": "in that string I",
+  "start": 651.45,
+  "duration": 2.0
+ },
+ {
+  "text": "Will",
+  "start": 654.6,
+  "duration": 2.0
+ },
+ {
+  "text": "Append",
+  "start": 656.7,
+  "duration": 1.76
+ },
+ {
+  "text": "that",
+  "start": 658.46,
+  "duration": 1.71
+ },
+ {
+  "text": "Data from the string now, we'll just use this character just to show kind of the link between the two elements",
+  "start": 660.17,
+  "duration": 6.59
+ },
+ {
+  "text": "and",
+  "start": 667.52,
+  "duration": 1.53
+ },
+ {
+  "text": "then",
+  "start": 669.05,
+  "duration": 1.29
+ },
+ {
+  "text": "print that",
+  "start": 670.34,
+  "duration": 2.0
+ },
+ {
+  "text": "Ll STR",
+  "start": 673.04,
+  "duration": 2.0
+ },
+ {
+  "text": "Let's taste these two methods out. So first I'm going to create my linked list and",
+  "start": 675.08,
+  "duration": 6.44
+ },
+ {
+  "text": "Insert some values. So let's say insert value at the beginning. So I inserted five I inserted",
+  "start": 683.57,
+  "duration": 6.77
+ },
+ {
+  "text": "Let's say 89, and then I'm printing that",
+  "start": 691.91,
+  "duration": 4.73
+ },
+ {
+  "text": "so",
+  "start": 698.0,
+  "duration": 1.29
+ },
+ {
+  "text": "Let me remove this extra space, right?",
+  "start": 699.29,
+  "duration": 2.21
+ },
+ {
+  "text": "Click run add it and it runs so you can see that first",
+  "start": 702.26,
+  "duration": 5.419
+ },
+ {
+  "text": "I inserted five and then in front of that I inserted 89",
+  "start": 707.68,
+  "duration": 4.41
+ },
+ {
+  "text": "Hence, it printed 89 and five",
+  "start": 712.09,
+  "duration": 2.669
+ },
+ {
+  "text": "If you want to debug this you can put a breakpoint and right click debug that way you get",
+  "start": 715.04,
+  "duration": 5.929
+ },
+ {
+  "text": "Understanding of internally how linked list is working. So my linked list ll is here and",
+  "start": 721.64,
+  "duration": 5.75
+ },
+ {
+  "text": "my head is",
+  "start": 728.21,
+  "duration": 1.83
+ },
+ {
+  "text": "Pointing to data which is 89 then it has a next element and next element is also of type node",
+  "start": 730.04,
+  "duration": 6.71
+ },
+ {
+  "text": "And the value is 5 and the next to that is none now",
+  "start": 736.75,
+  "duration": 4.289
+ },
+ {
+  "text": "I'm going to implement next method which is inserting at end in this method first. We need to check if",
+  "start": 741.04,
+  "duration": 7.35
+ },
+ {
+  "text": "Let's say you're calling this method when the linked list is blank. So your head is blank in",
+  "start": 749.6,
+  "duration": 6.17
+ },
+ {
+  "text": "That case your head would be the node",
+  "start": 756.29,
+  "duration": 3.95
+ },
+ {
+  "text": "Created using that data",
+  "start": 761.54,
+  "duration": 2.0
+ },
+ {
+  "text": "And again remember in this node. The second argument is next",
+  "start": 763.64,
+  "duration": 4.039
+ },
+ {
+  "text": "So the since you're inserting the element at the end",
+  "start": 768.11,
+  "duration": 2.51
+ },
+ {
+  "text": "The next of that element will be null and now you're pointing yourself dot head to that element",
+  "start": 771.05,
+  "duration": 5.78
+ },
+ {
+  "text": "So this is very simple all logic and you just return from here. Now. Let's say your linked list is not blank",
+  "start": 776.83,
+  "duration": 6.75
+ },
+ {
+  "text": "In that case, what you want to do is you want to I trade through the linked list and go at the end",
+  "start": 784.34,
+  "duration": 5.779
+ },
+ {
+  "text": "and at the end you want to insert this element, so",
+  "start": 790.87,
+  "duration": 2.669
+ },
+ {
+  "text": "again, I will create an I turn and",
+  "start": 794.18,
+  "duration": 2.21
+ },
+ {
+  "text": "While I taught next which means if I to dot next has some value",
+  "start": 798.02,
+  "duration": 5.989
+ },
+ {
+  "text": "That means I am not at the end",
+  "start": 804.2,
+  "duration": 2.0
+ },
+ {
+  "text": "so then I will keep on iterating and",
+  "start": 806.3,
+  "duration": 2.21
+ },
+ {
+  "text": "when my ITER dot next becomes null it makes it means I am at the last element and",
+  "start": 808.91,
+  "duration": 5.869
+ },
+ {
+  "text": "When I am at the last element in that element, I will say okay",
+  "start": 815.21,
+  "duration": 3.679
+ },
+ {
+  "text": "the next",
+  "start": 819.62,
+  "duration": 1.35
+ },
+ {
+  "text": "Of the last element was null and now I want to point it to the new node, which I am going to create here",
+  "start": 820.97,
+  "duration": 6.53
+ },
+ {
+  "text": "So that new node will be node",
+  "start": 827.5,
+  "duration": 2.0
+ },
+ {
+  "text": "data and none",
+  "start": 829.79,
+  "duration": 2.0
+ },
+ {
+  "text": "Let's taste this method so here I created lets say 5 and 89",
+  "start": 833.36,
+  "duration": 5.54
+ },
+ {
+  "text": "Okay, so my linked list is 89 first and then 5 now I want to insert at the end",
+  "start": 840.02,
+  "duration": 7.94
+ },
+ {
+  "text": "What do I want to insert? Let's say some value say 79",
+  "start": 848.48,
+  "duration": 3.739
+ },
+ {
+  "text": "79",
+  "start": 852.83,
+  "duration": 1.59
+ },
+ {
+  "text": "right click",
+  "start": 854.42,
+  "duration": 2.0
+ },
+ {
+  "text": "So you can see that 89 5 and 79",
+  "start": 857.33,
+  "duration": 3.109
+ },
+ {
+  "text": "You can also remove these values and just keep on inserting at the end. So let's say I want to insert 79 first",
+  "start": 861.68,
+  "duration": 7.88
+ },
+ {
+  "text": "then one and",
+  "start": 870.32,
+  "duration": 2.0
+ },
+ {
+  "text": "then",
+  "start": 872.42,
+  "duration": 2.0
+ },
+ {
+  "text": "Some big value and we render on this I will see 79 1 and 9 8",
+  "start": 874.459,
+  "duration": 5.69
+ },
+ {
+  "text": "7 6 so it this is working as expected",
+  "start": 880.73,
+  "duration": 2.45
+ },
+ {
+  "text": "The next method I want to implement will take a list of values as an input and it will create a new",
+  "start": 884.54,
+  "duration": 7.58
+ },
+ {
+  "text": "Fresh linked list. Ok, so here in this linked list first",
+  "start": 892.279,
+  "duration": 4.16
+ },
+ {
+  "text": "I will say self dot head is none because I am typing out all the current values and I am inserting",
+  "start": 896.44,
+  "duration": 6.089
+ },
+ {
+  "text": "new values and the way it will look like is let's say you create a new linked list and",
+  "start": 902.99,
+  "duration": 5.299
+ },
+ {
+  "text": "Then you just call for example this matter",
+  "start": 909.11,
+  "duration": 5.299
+ },
+ {
+  "text": "So I want to insert all these values and it should create a linked list out of that. Okay?",
+  "start": 915.14,
+  "duration": 5.449
+ },
+ {
+  "text": "So for that I have to iterate through that input list",
+  "start": 921.29,
+  "duration": 4.519
+ },
+ {
+  "text": "and I can simply say",
+  "start": 926.929,
+  "duration": 3.08
+ },
+ {
+  "text": "Insert at the end those values because I have this inserted for add and function which I can use. Okay",
+  "start": 930.739,
+  "duration": 7.46
+ },
+ {
+  "text": "So let's run this function",
+  "start": 939.619,
+  "duration": 2.0
+ },
+ {
+  "text": "Voila so this works see it will just create a linked list out of all these values",
+  "start": 944.149,
+  "duration": 5.839
+ },
+ {
+  "text": "Alright now I have this function. The next step is to implement a function",
+  "start": 951.35,
+  "duration": 6.649
+ },
+ {
+  "text": "Which can",
+  "start": 959.6,
+  "duration": 1.62
+ },
+ {
+  "text": "Return me a length of the linked list. So I'm just going to copy/paste the function",
+  "start": 961.22,
+  "duration": 4.489
+ },
+ {
+  "text": "I'm not going to explain you how to write that code because this is pretty simple",
+  "start": 965.709,
+  "duration": 3.75
+ },
+ {
+  "text": "All you're doing is you're having a counter and then you are iterating through a linked list and you are counting it",
+  "start": 969.459,
+  "duration": 5.969
+ },
+ {
+  "text": "So that gives you the length. Okay, so let me",
+  "start": 975.459,
+  "duration": 3.539
+ },
+ {
+  "text": "print",
+  "start": 980.119,
+  "duration": 1.17
+ },
+ {
+  "text": "the length of the linked list length of my linked list",
+  "start": 981.289,
+  "duration": 4.07
+ },
+ {
+  "text": "Is ll dot get length and when you run it",
+  "start": 985.699,
+  "duration": 3.289
+ },
+ {
+  "text": "You can see that it's saying four because I have four elements in my list now",
+  "start": 988.989,
+  "duration": 4.89
+ },
+ {
+  "text": "This GATT late' length function is going to be useful in few other methods that we are going to implement",
+  "start": 993.879,
+  "duration": 6.659
+ },
+ {
+  "text": "so now I want to implement a method which can",
+  "start": 1001.059,
+  "duration": 3.14
+ },
+ {
+  "text": "Remove an element at a given index",
+  "start": 1005.169,
+  "duration": 2.78
+ },
+ {
+  "text": "Okay. So for example, I want to call",
+  "start": 1008.47,
+  "duration": 3.559
+ },
+ {
+  "text": "something like",
+  "start": 1012.609,
+  "duration": 2.0
+ },
+ {
+  "text": "This",
+  "start": 1017.319,
+  "duration": 2.0
+ },
+ {
+  "text": "Okay, and what this should do is it",
+  "start": 1019.6,
+  "duration": 3.409
+ },
+ {
+  "text": "Should remove the element at index 2 which is 0 1 2",
+  "start": 1023.529,
+  "duration": 4.099
+ },
+ {
+  "text": "So I'm going to create this linked list and then remove grapes from that linked list. How do I do that?",
+  "start": 1027.97,
+  "duration": 4.369
+ },
+ {
+  "text": "You just implement this method saying that remove at?",
+  "start": 1032.889,
+  "duration": 3.5
+ },
+ {
+  "text": "This index, so I want to remove the element add this particular index, okay",
+  "start": 1038.589,
+  "duration": 4.969
+ },
+ {
+  "text": "So for that first thing you need to do is you need to validate that index and that index",
+  "start": 1044.319,
+  "duration": 5.089
+ },
+ {
+  "text": "If it is less than 0 or",
+  "start": 1051.34,
+  "duration": 2.0
+ },
+ {
+  "text": "It is",
+  "start": 1055.059,
+  "duration": 2.0
+ },
+ {
+  "text": "See now length cat length function is being useful if it is",
+  "start": 1057.14,
+  "duration": 3.799
+ },
+ {
+  "text": "Greater than equal to that length",
+  "start": 1061.49,
+  "duration": 1.89
+ },
+ {
+  "text": "Because I'm saying equal to because the index starts at zero",
+  "start": 1063.38,
+  "duration": 3.589
+ },
+ {
+  "text": "Then I will raise the exception saying that",
+  "start": 1067.82,
+  "duration": 3.71
+ },
+ {
+  "text": "This is not a valid index",
+  "start": 1072.23,
+  "duration": 2.75
+ },
+ {
+  "text": "Okay",
+  "start": 1076.67,
+  "duration": 2.0
+ },
+ {
+  "text": "After that",
+  "start": 1078.98,
+  "duration": 2.0
+ },
+ {
+  "text": "You can check one more specific condition is",
+  "start": 1081.95,
+  "duration": 3.17
+ },
+ {
+  "text": "What if you are trying to?",
+  "start": 1086.12,
+  "duration": 2.0
+ },
+ {
+  "text": "remove the head",
+  "start": 1088.25,
+  "duration": 1.44
+ },
+ {
+  "text": "So in that case you will say index is equal to 0 it means remove the element at the beginning of the linked list",
+  "start": 1089.69,
+  "duration": 5.39
+ },
+ {
+  "text": "Which is a head",
+  "start": 1095.08,
+  "duration": 1.9
+ },
+ {
+  "text": "Death scenario is also very simple in that case",
+  "start": 1096.98,
+  "duration": 2.569
+ },
+ {
+  "text": "All you do is you say self dot head is self dot head dot next. Okay so that we are pointing to the next element",
+  "start": 1099.549,
+  "duration": 7.59
+ },
+ {
+  "text": "and you return",
+  "start": 1108.169,
+  "duration": 2.0
+ },
+ {
+  "text": "the good thing about Python is it will do garbage collection for you if you are using",
+  "start": 1110.57,
+  "duration": 5.84
+ },
+ {
+  "text": "C++ type of language then you have to explicitly",
+  "start": 1116.929,
+  "duration": 2.33
+ },
+ {
+  "text": "Clean up the memory associated with your head here",
+  "start": 1120.26,
+  "duration": 3.919
+ },
+ {
+  "text": "Alright now that we have handled those two special cases",
+  "start": 1126.799,
+  "duration": 3.29
+ },
+ {
+  "text": "let's",
+  "start": 1131.27,
+  "duration": 1.26
+ },
+ {
+  "text": "start with count because you are removing the index and in linked list, you have to manually",
+  "start": 1132.53,
+  "duration": 5.779
+ },
+ {
+  "text": "Maintain the count to reach that particular index. Ok, so as usual, I will do my I",
+  "start": 1139.07,
+  "duration": 6.109
+ },
+ {
+  "text": "Turn initialize it to head and why lighter?",
+  "start": 1145.7,
+  "duration": 3.53
+ },
+ {
+  "text": "Heitor is equal to either dot next",
+  "start": 1150.14,
+  "duration": 2.179
+ },
+ {
+  "text": "So this is a simple loop which goes through each of the elements in your linked list",
+  "start": 1153.71,
+  "duration": 5.18
+ },
+ {
+  "text": "now what we are doing is",
+  "start": 1160.04,
+  "duration": 2.0
+ },
+ {
+  "text": "We are removing the element at a given index now just visualize",
+  "start": 1162.11,
+  "duration": 4.91
+ },
+ {
+  "text": "in linked list",
+  "start": 1167.75,
+  "duration": 1.38
+ },
+ {
+  "text": "you have to stop at the element which is prior to the element that you are trying to remove and",
+  "start": 1169.13,
+  "duration": 6.38
+ },
+ {
+  "text": "In that element you can modify those links that you have",
+  "start": 1175.91,
+  "duration": 3.949
+ },
+ {
+  "text": "The link is basically the next length that you have and that will automatically remove the element",
+  "start": 1180.47,
+  "duration": 5.27
+ },
+ {
+  "text": "So I need to stop at the previous element, which means when my count is equal to index minus one. I",
+  "start": 1186.86,
+  "duration": 6.479
+ },
+ {
+  "text": "Need to do something",
+  "start": 1194.429,
+  "duration": 1.891
+ },
+ {
+  "text": "Okay here I need to do something. So what do I need to do? So I omit the previous element?",
+  "start": 1196.32,
+  "duration": 5.27
+ },
+ {
+  "text": "previous elements next link is",
+  "start": 1202.379,
+  "duration": 2.69
+ },
+ {
+  "text": "pointing to this particular index that I am trying to remove",
+  "start": 1205.859,
+  "duration": 2.66
+ },
+ {
+  "text": "Once I remove that element it will point to next elements next",
+  "start": 1210.21,
+  "duration": 5.419
+ },
+ {
+  "text": "Okay. I hope you can visualize that",
+  "start": 1216.779,
+  "duration": 2.0
+ },
+ {
+  "text": "And once you achieve that you just break out of the loop",
+  "start": 1218.879,
+  "duration": 2.51
+ },
+ {
+  "text": "So that's it for this method now, let's test it right click run",
+  "start": 1223.32,
+  "duration": 5.809
+ },
+ {
+  "text": "Okay, this did not work because I think I did not update this count, okay, so I need to update the count",
+  "start": 1233.999,
+  "duration": 7.97
+ },
+ {
+  "text": "And when I run it I find that",
+  "start": 1245.039,
+  "duration": 2.81
+ },
+ {
+  "text": "Grapes which was at index 2 because 0 1 2 so see the crêpes is removed",
+  "start": 1249.509,
+  "duration": 7.04
+ },
+ {
+  "text": "Now in this particular list if I say remove at",
+  "start": 1259.049,
+  "duration": 4.309
+ },
+ {
+  "text": "20 which is of course and an invalid index",
+  "start": 1264.33,
+  "duration": 2.63
+ },
+ {
+  "text": "It should throw an exception which it did see it it throw that exception",
+  "start": 1267.149,
+  "duration": 5.599
+ },
+ {
+  "text": "Also, if you put less than some negative index etcetera again, it's going to throw exception that the index is invalid",
+  "start": 1273.419,
+  "duration": 6.859
+ },
+ {
+  "text": "Next function I want to implement is insert add where I provide an index and the value and it",
+  "start": 1282.539,
+  "duration": 7.699
+ },
+ {
+  "text": "inserts figs for example in this case at the",
+  "start": 1291.239,
+  "duration": 3.5
+ },
+ {
+  "text": "Location 0 which is in front of banana. Ok, so I have first check",
+  "start": 1295.259,
+  "duration": 5.51
+ },
+ {
+  "text": "The same check I did in the previous function which is checking whether index is valid or not. Let's say your index is valid and",
+  "start": 1301.59,
+  "duration": 7.099
+ },
+ {
+  "text": "Another special condition is now you are trying to insert at zeroth location",
+  "start": 1309.539,
+  "duration": 4.79
+ },
+ {
+  "text": "Okay",
+  "start": 1314.519,
+  "duration": 0.5
+ },
+ {
+  "text": "In that case you can just say self dot insert at beginning because we have inserted beginning function",
+  "start": 1315.019,
+  "duration": 7.349
+ },
+ {
+  "text": "Why not make you of it?",
+  "start": 1322.369,
+  "duration": 2.0
+ },
+ {
+  "text": "And you can just return",
+  "start": 1324.99,
+  "duration": 2.0
+ },
+ {
+  "text": "For all other cases you need to keep a count",
+  "start": 1327.75,
+  "duration": 3.5
+ },
+ {
+  "text": "so I'm initializing my counter to be zero and",
+  "start": 1332.04,
+  "duration": 2.75
+ },
+ {
+  "text": "as usual I",
+  "start": 1335.85,
+  "duration": 2.0
+ },
+ {
+  "text": "traitor initializer to self dot head and",
+  "start": 1337.92,
+  "duration": 3.14
+ },
+ {
+  "text": "While ITR ITR is equal to ITR dot next so this is a simple loop going through each of the elements in the linked list",
+  "start": 1342.57,
+  "duration": 7.37
+ },
+ {
+  "text": "Here again, you want to check whether your count is index minus one",
+  "start": 1351.72,
+  "duration": 5.66
+ },
+ {
+  "text": "Because when you are inserting the element in the linked list",
+  "start": 1358.89,
+  "duration": 2.569
+ },
+ {
+  "text": "You want to modify the next pointer of the previous element?",
+  "start": 1361.98,
+  "duration": 4.43
+ },
+ {
+  "text": "That's why we are stopping at the previous elements index minus one. That's why we are doing that",
+  "start": 1366.48,
+  "duration": 4.459
+ },
+ {
+  "text": "Once you are here and by the way, if we we need to write some code here",
+  "start": 1373.68,
+  "duration": 4.549
+ },
+ {
+  "text": "But before I forget because I did last time I want to increment my count",
+  "start": 1378.23,
+  "duration": 4.979
+ },
+ {
+  "text": "Okay, all right now, what do we want to do here",
+  "start": 1385.68,
+  "duration": 2.809
+ },
+ {
+  "text": "Let's see. You are at the element prior to the prior to the element that you want to insert that",
+  "start": 1389.67,
+  "duration": 6.469
+ },
+ {
+  "text": "In this situation",
+  "start": 1397.68,
+  "duration": 2.0
+ },
+ {
+  "text": "You can first create a node, okay",
+  "start": 1401.43,
+  "duration": 2.809
+ },
+ {
+  "text": "So your node is basically the node containing data and the second argument in no class is the next",
+  "start": 1405.06,
+  "duration": 7.039
+ },
+ {
+  "text": "element next pointer",
+  "start": 1412.29,
+  "duration": 2.0
+ },
+ {
+  "text": "so the next pointer here will be it--are dot next because you are at the previous element and",
+  "start": 1414.45,
+  "duration": 6.05
+ },
+ {
+  "text": "previous elements next will be your this elements next because you are kind of sneaking in between",
+  "start": 1421.26,
+  "duration": 5.989
+ },
+ {
+  "text": "and",
+  "start": 1428.13,
+  "duration": 2.0
+ },
+ {
+  "text": "Then ITR next will be node. Okay, and once you do that, you can just break the loop",
+  "start": 1430.14,
+  "duration": 7.099
+ },
+ {
+  "text": "Let's run this code",
+  "start": 1438.63,
+  "duration": 2.0
+ },
+ {
+  "text": "So here you can see that figs I try to insert at the beginning and it did insert so this was my original list",
+  "start": 1442.29,
+  "duration": 7.819
+ },
+ {
+  "text": "Now in the beginning I have figs",
+  "start": 1450.75,
+  "duration": 2.42
+ },
+ {
+  "text": "Let's try to call this matter more time and let's say now",
+  "start": 1454.65,
+  "duration": 3.52
+ },
+ {
+  "text": "at",
+  "start": 1459.5,
+  "duration": 1.02
+ },
+ {
+  "text": "This location. So let's say zero one two",
+  "start": 1460.52,
+  "duration": 3.17
+ },
+ {
+  "text": "Okay before mango, I want to insert jackfruit. Alright, I love jackfruit",
+  "start": 1464.03,
+  "duration": 7.309
+ },
+ {
+  "text": "Onto",
+  "start": 1472.91,
+  "duration": 2.0
+ },
+ {
+  "text": "So you see my original list",
+  "start": 1476.66,
+  "duration": 3.38
+ },
+ {
+  "text": "Okay, let me print list after this so you kind of get an idea",
+  "start": 1481.85,
+  "duration": 5.06
+ },
+ {
+  "text": "So before inserting jackfruit my list was like this now at the",
+  "start": 1488.87,
+  "duration": 5.39
+ },
+ {
+  "text": "Index to which is at the mango",
+  "start": 1494.96,
+  "duration": 2.27
+ },
+ {
+  "text": "I inserted jackfruit so you can see the jackfruit came in place of mango and",
+  "start": 1497.23,
+  "duration": 4.14
+ },
+ {
+  "text": "Mango was pushed down by one position in the linked list",
+  "start": 1501.44,
+  "duration": 3.2
+ },
+ {
+  "text": "You can insert string values integer values when complex objects. So let me just quickly demo you",
+  "start": 1504.64,
+  "duration": 6.599
+ },
+ {
+  "text": "the",
+  "start": 1512.54,
+  "duration": 1.08
+ },
+ {
+  "text": "Integer values. How does it apply?",
+  "start": 1513.62,
+  "duration": 2.15
+ },
+ {
+  "text": "So if I have something like this where I'm inserting couple of values and then I'm saying insert at the end",
+  "start": 1515.77,
+  "duration": 5.819
+ },
+ {
+  "text": "so if I do run see I",
+  "start": 1521.59,
+  "duration": 2.609
+ },
+ {
+  "text": "had up till 99 and then it inserted 67 I can taste few other method as well, which is",
+  "start": 1524.93,
+  "duration": 6.289
+ },
+ {
+  "text": "Let's say I want to remove",
+  "start": 1532.16,
+  "duration": 2.0
+ },
+ {
+  "text": "lesser 12, so the",
+  "start": 1534.41,
+  "duration": 2.0
+ },
+ {
+  "text": "location of 1201 - so -",
+  "start": 1536.93,
+  "duration": 2.599
+ },
+ {
+  "text": "ll dot print",
+  "start": 1540.56,
+  "duration": 2.0
+ },
+ {
+  "text": "Run it and it removed - the code that I showed you is available on my github location. This is the location",
+  "start": 1544.52,
+  "duration": 6.829
+ },
+ {
+  "text": "I'm gonna provide a",
+  "start": 1551.35,
+  "duration": 2.0
+ },
+ {
+  "text": "Link in the video description, so please check the video description for the code that I used in this tutorial also",
+  "start": 1553.43,
+  "duration": 6.889
+ },
+ {
+  "text": "I have a very interesting exercise for you exercise is as usual the most",
+  "start": 1560.45,
+  "duration": 5.119
+ },
+ {
+  "text": "Interesting part of any tutorial if you just watch the tutorial you are not going to learn anything",
+  "start": 1565.79,
+  "duration": 4.429
+ },
+ {
+  "text": "It's like swimming. I give this swimming example all the time, unless you practice coding you are not going to learn it",
+  "start": 1570.29,
+  "duration": 6.979
+ },
+ {
+  "text": "So forget it, if you don't want to do exercise you're wasting your time",
+  "start": 1577.28,
+  "duration": 5.119
+ },
+ {
+  "text": "So for this exercise, I have two problems that I want to want you to solve. The first one is",
+  "start": 1582.56,
+  "duration": 7.369
+ },
+ {
+  "text": "implement",
+  "start": 1590.54,
+  "duration": 1.2
+ },
+ {
+  "text": "These two additional methods in the linked list class that I already have so you can take this particular class",
+  "start": 1591.74,
+  "duration": 5.78
+ },
+ {
+  "text": "okay, copy the whole thing and add these two methods and",
+  "start": 1597.74,
+  "duration": 4.43
+ },
+ {
+  "text": "These two methods are inserting and removing",
+  "start": 1603.17,
+  "duration": 2.239
+ },
+ {
+  "text": "The elements by values in our original code. We did it by index now you are removing it and adding it after value and",
+  "start": 1606.62,
+  "duration": 7.579
+ },
+ {
+  "text": "It's to support all of these calls",
+  "start": 1614.84,
+  "duration": 2.63
+ },
+ {
+  "text": "there is a solution link here, but if you click on solution link before",
+  "start": 1618.14,
+  "duration": 4.729
+ },
+ {
+  "text": "Before trying on your own then what will happen is I have a magic you are going to get a virus in your computer",
+  "start": 1625.79,
+  "duration": 6.289
+ },
+ {
+  "text": "Okay, so do not look at the solution directly",
+  "start": 1632.33,
+  "duration": 3.17
+ },
+ {
+  "text": "Try to implement yourself first and then look at the solution",
+  "start": 1636.02,
+  "duration": 4.309
+ },
+ {
+  "text": "The second exercise is to implement doubly linked list",
+  "start": 1640.73,
+  "duration": 4.04
+ },
+ {
+  "text": "In doubly linked lists. The only difference is you have a link to previous element as well",
+  "start": 1645.5,
+  "duration": 4.91
+ },
+ {
+  "text": "so your node class will look something like this and",
+  "start": 1650.41,
+  "duration": 2.669
+ },
+ {
+  "text": "you want to implement two function, which is print forward bring backward and",
+  "start": 1653.78,
+  "duration": 4.88
+ },
+ {
+  "text": "all other remaining methods that we had you have to operate those matters to account for your",
+  "start": 1659.3,
+  "duration": 6.829
+ },
+ {
+  "text": "Node dot previous element again. There is a solution link here",
+  "start": 1666.41,
+  "duration": 4.069
+ },
+ {
+  "text": "But look at the solution only after you have tried it yourself",
+  "start": 1671.03,
+  "duration": 3.289
+ },
+ {
+  "text": "That's all I had for this tutorial. I hope you're having amazing time",
+  "start": 1675.26,
+  "duration": 4.579
+ },
+ {
+  "text": "if you like this video, please give it a thumbs up because those thumbs up helps in YouTube ranking and",
+  "start": 1679.84,
+  "duration": 6.239
+ },
+ {
+  "text": "Other people can also benefit from this tutorial",
+  "start": 1686.69,
+  "duration": 2.9
+ },
+ {
+  "text": "Okay in the next tutorial we are going to look into hash table. Thank you",
+  "start": 1689.93,
+  "duration": 5.029
+ }
+]

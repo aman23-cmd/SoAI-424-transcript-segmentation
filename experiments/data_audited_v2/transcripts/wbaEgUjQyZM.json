@@ -1,0 +1,3312 @@
+[
+ {
+  "text": "it's not an exaggeration to say that",
+  "start": 2.159,
+  "duration": 5.321
+ },
+ {
+  "text": "object-oriented programming or o has",
+  "start": 4.319,
+  "duration": 5.841
+ },
+ {
+  "text": "revolutionize the way we write code it's",
+  "start": 7.48,
+  "duration": 4.6
+ },
+ {
+  "text": "the programming Paradigm at the center",
+  "start": 10.16,
+  "duration": 4.719
+ },
+ {
+  "text": "of the mobile apps we use every day as",
+  "start": 12.08,
+  "duration": 4.8
+ },
+ {
+  "text": "well as the massive Enterprise systems",
+  "start": 14.879,
+  "duration": 4.881
+ },
+ {
+  "text": "that underpin the entire tech industry",
+  "start": 16.88,
+  "duration": 4.88
+ },
+ {
+  "text": "you could say that it's the single most",
+  "start": 19.76,
+  "duration": 4.08
+ },
+ {
+  "text": "influential programming Paradigm in",
+  "start": 21.76,
+  "duration": 4.359
+ },
+ {
+  "text": "modern software development and a",
+  "start": 23.84,
+  "duration": 4.48
+ },
+ {
+  "text": "concept that you absolutely must know in",
+  "start": 26.119,
+  "duration": 4.56
+ },
+ {
+  "text": "your programming Journey so let's break",
+  "start": 28.32,
+  "duration": 4.48
+ },
+ {
+  "text": "down the fundamentals of object-oriented",
+  "start": 30.679,
+  "duration": 4.081
+ },
+ {
+  "text": "programming from the ground up using",
+  "start": 32.8,
+  "duration": 3.759
+ },
+ {
+  "text": "plenty of real world examples to get",
+  "start": 34.76,
+  "duration": 4.119
+ },
+ {
+  "text": "there then we'll unpack O's",
+  "start": 36.559,
+  "duration": 4.361
+ },
+ {
+  "text": "indispensable role in helping us write",
+  "start": 38.879,
+  "duration": 5.321
+ },
+ {
+  "text": "cleaner scalable and more efficient code",
+  "start": 40.92,
+  "duration": 4.76
+ },
+ {
+  "text": "an understanding that will serve you",
+  "start": 44.2,
+  "duration": 4.28
+ },
+ {
+  "text": "throughout your entire career start your",
+  "start": 45.68,
+  "duration": 5.199
+ },
+ {
+  "text": "engines if you've come this far you're",
+  "start": 48.48,
+  "duration": 4.2
+ },
+ {
+  "text": "probably familiar with popular",
+  "start": 50.879,
+  "duration": 4.921
+ },
+ {
+  "text": "programming languages like Java python",
+  "start": 52.68,
+  "duration": 6.44
+ },
+ {
+  "text": "C++ and JavaScript these are all",
+  "start": 55.8,
+  "duration": 5.68
+ },
+ {
+  "text": "objectoriented programming languages but",
+  "start": 59.12,
+  "duration": 4.999
+ },
+ {
+  "text": "to really understand how these languages",
+  "start": 61.48,
+  "duration": 5.48
+ },
+ {
+  "text": "actually work we need to start with O's",
+  "start": 64.119,
+  "duration": 5.961
+ },
+ {
+  "text": "two most foundational Concepts objects",
+  "start": 66.96,
+  "duration": 4.36
+ },
+ {
+  "text": "and",
+  "start": 70.08,
+  "duration": 3.52
+ },
+ {
+  "text": "classes what makes object-oriented",
+  "start": 71.32,
+  "duration": 4.839
+ },
+ {
+  "text": "programming such a powerful tool is that",
+  "start": 73.6,
+  "duration": 4.6
+ },
+ {
+  "text": "it's designed to mirror the real world",
+  "start": 76.159,
+  "duration": 4.681
+ },
+ {
+  "text": "where everything around us is an object",
+  "start": 78.2,
+  "duration": 4.4
+ },
+ {
+  "text": "each with its own attributes and",
+  "start": 80.84,
+  "duration": 4.2
+ },
+ {
+  "text": "behaviors we'll get more into objects in",
+  "start": 82.6,
+  "duration": 4.32
+ },
+ {
+  "text": "just a second but I actually think it's",
+  "start": 85.04,
+  "duration": 4.2
+ },
+ {
+  "text": "helpful to start with classes take the",
+  "start": 86.92,
+  "duration": 6.479
+ },
+ {
+  "text": "example of of a car in oop a class acts",
+  "start": 89.24,
+  "duration": 6.239
+ },
+ {
+  "text": "as a sort of blueprint for everything",
+  "start": 93.399,
+  "duration": 4.281
+ },
+ {
+  "text": "that comes after so in this example you",
+  "start": 95.479,
+  "duration": 4.361
+ },
+ {
+  "text": "might have a car class that defines",
+  "start": 97.68,
+  "duration": 4.479
+ },
+ {
+  "text": "specific properties inside of that class",
+  "start": 99.84,
+  "duration": 5.48
+ },
+ {
+  "text": "like color model and engine type along",
+  "start": 102.159,
+  "duration": 5.041
+ },
+ {
+  "text": "with specific behaviors like start",
+  "start": 105.32,
+  "duration": 4.96
+ },
+ {
+  "text": "engine or accelerate in our example the",
+  "start": 107.2,
+  "duration": 5.959
+ },
+ {
+  "text": "car class has two properties color and",
+  "start": 110.28,
+  "duration": 5.92
+ },
+ {
+  "text": "model and one method start engine this",
+  "start": 113.159,
+  "duration": 5.161
+ },
+ {
+  "text": "method represents the action of starting",
+  "start": 116.2,
+  "duration": 4.64
+ },
+ {
+  "text": "the car's engine which can be invoked by",
+  "start": 118.32,
+  "duration": 5.28
+ },
+ {
+  "text": "any object created from this class so",
+  "start": 120.84,
+  "duration": 4.4
+ },
+ {
+  "text": "now is a good time to talk a bit more",
+  "start": 123.6,
+  "duration": 4.04
+ },
+ {
+  "text": "about objects once the blueprint or",
+  "start": 125.24,
+  "duration": 4.6
+ },
+ {
+  "text": "class is set you can create multiple",
+  "start": 127.64,
+  "duration": 5.239
+ },
+ {
+  "text": "instances of it known as objects objects",
+  "start": 129.84,
+  "duration": 5.44
+ },
+ {
+  "text": "are the actual instances created from a",
+  "start": 132.879,
+  "duration": 5.281
+ },
+ {
+  "text": "class each object is a specific instance",
+  "start": 135.28,
+  "duration": 4.959
+ },
+ {
+  "text": "of the class and can have unique values",
+  "start": 138.16,
+  "duration": 4.6
+ },
+ {
+  "text": "for its attributes for example while the",
+  "start": 140.239,
+  "duration": 5.0
+ },
+ {
+  "text": "car class provides the general blueprint",
+  "start": 142.76,
+  "duration": 5.119
+ },
+ {
+  "text": "there might be different objects created",
+  "start": 145.239,
+  "duration": 5.241
+ },
+ {
+  "text": "from this class for example to objects",
+  "start": 147.879,
+  "duration": 6.161
+ },
+ {
+  "text": "might be my car and your car where my",
+  "start": 150.48,
+  "duration": 6.56
+ },
+ {
+  "text": "car is red in a Toyota Corolla and your",
+  "start": 154.04,
+  "duration": 6.16
+ },
+ {
+  "text": "car is blue and a Honda Civic or to put",
+  "start": 157.04,
+  "duration": 6.04
+ },
+ {
+  "text": "it another way oop allows the creation",
+  "start": 160.2,
+  "duration": 5.039
+ },
+ {
+  "text": "of objects that can have unique",
+  "start": 163.08,
+  "duration": 4.519
+ },
+ {
+  "text": "characteristics despite being based on",
+  "start": 165.239,
+  "duration": 5.521
+ },
+ {
+  "text": "the same blueprint here my car is an",
+  "start": 167.599,
+  "duration": 6.321
+ },
+ {
+  "text": "object created from the car class it has",
+  "start": 170.76,
+  "duration": 6.0
+ },
+ {
+  "text": "a color of red and a model of Toyota",
+  "start": 173.92,
+  "duration": 5.36
+ },
+ {
+  "text": "Corolla when we call the start engine",
+  "start": 176.76,
+  "duration": 4.92
+ },
+ {
+  "text": "method on on my car it prints engine",
+  "start": 179.28,
+  "duration": 4.72
+ },
+ {
+  "text": "started this demonstrates how objects",
+  "start": 181.68,
+  "duration": 4.0
+ },
+ {
+  "text": "can have different values for their",
+  "start": 184.0,
+  "duration": 4.4
+ },
+ {
+  "text": "properties making each instance unique",
+  "start": 185.68,
+  "duration": 4.76
+ },
+ {
+  "text": "even if they share the same class let's",
+  "start": 188.4,
+  "duration": 4.04
+ },
+ {
+  "text": "move on to another concept that is",
+  "start": 190.44,
+  "duration": 5.799
+ },
+ {
+  "text": "integral to oop methods methods are",
+  "start": 192.44,
+  "duration": 5.96
+ },
+ {
+  "text": "functions defined within a class that",
+  "start": 196.239,
+  "duration": 5.161
+ },
+ {
+  "text": "describe the actions an object can take",
+  "start": 198.4,
+  "duration": 5.399
+ },
+ {
+  "text": "for example a start engine method in a",
+  "start": 201.4,
+  "duration": 4.64
+ },
+ {
+  "text": "car class represents the car's ability",
+  "start": 203.799,
+  "duration": 5.201
+ },
+ {
+  "text": "to start its engine oop allows these",
+  "start": 206.04,
+  "duration": 5.36
+ },
+ {
+  "text": "objects to interact within the system",
+  "start": 209.0,
+  "duration": 4.84
+ },
+ {
+  "text": "each behaving according to the structure",
+  "start": 211.4,
+  "duration": 5.08
+ },
+ {
+  "text": "and rules defined by their class this",
+  "start": 213.84,
+  "duration": 4.64
+ },
+ {
+  "text": "organization makes it easier to model",
+  "start": 216.48,
+  "duration": 4.52
+ },
+ {
+  "text": "complex systems like a fleet of cars in",
+  "start": 218.48,
+  "duration": 4.92
+ },
+ {
+  "text": "a simulation or a network of users in a",
+  "start": 221.0,
+  "duration": 4.799
+ },
+ {
+  "text": "social media application because we're",
+  "start": 223.4,
+  "duration": 4.399
+ },
+ {
+  "text": "able to break the system down into",
+  "start": 225.799,
+  "duration": 4.681
+ },
+ {
+  "text": "manageable reusable pieces let's go back",
+  "start": 227.799,
+  "duration": 4.881
+ },
+ {
+  "text": "to our car example the car class has a",
+  "start": 230.48,
+  "duration": 4.88
+ },
+ {
+  "text": "method called start engine this method",
+  "start": 232.68,
+  "duration": 4.559
+ },
+ {
+  "text": "represents the action of starting the",
+  "start": 235.36,
+  "duration": 4.719
+ },
+ {
+  "text": "car's engine which can be invoked by any",
+  "start": 237.239,
+  "duration": 5.041
+ },
+ {
+  "text": "object created from this class methods",
+  "start": 240.079,
+  "duration": 4.24
+ },
+ {
+  "text": "bring objects to Life by enabling them",
+  "start": 242.28,
+  "duration": 4.92
+ },
+ {
+  "text": "to perform actions each object is a",
+  "start": 244.319,
+  "duration": 5.161
+ },
+ {
+  "text": "self-contained unit that encapsulates",
+  "start": 247.2,
+  "duration": 4.759
+ },
+ {
+  "text": "both data and behavior making the code",
+  "start": 249.48,
+  "duration": 4.599
+ },
+ {
+  "text": "more intuitive and aligned with how we",
+  "start": 251.959,
+  "duration": 4.761
+ },
+ {
+  "text": "naturally perceive the world around us",
+  "start": 254.079,
+  "duration": 4.921
+ },
+ {
+  "text": "therefore by organizing code around",
+  "start": 256.72,
+  "duration": 5.0
+ },
+ {
+  "text": "objects oop helps developers create",
+  "start": 259.0,
+  "duration": 5.0
+ },
+ {
+  "text": "software that is a lot more modular",
+  "start": 261.72,
+  "duration": 5.08
+ },
+ {
+  "text": "scalable and easier to maintain now",
+  "start": 264.0,
+  "duration": 5.199
+ },
+ {
+  "text": "let's explore the four core principles",
+  "start": 266.8,
+  "duration": 6.2
+ },
+ {
+  "text": "that make oop so powerful inheritance",
+  "start": 269.199,
+  "duration": 5.921
+ },
+ {
+  "text": "encapsulation abstraction and",
+  "start": 273.0,
+  "duration": 4.12
+ },
+ {
+  "text": "polymorphism we'll also explore how",
+  "start": 275.12,
+  "duration": 3.88
+ },
+ {
+  "text": "these Concepts relate to real world",
+  "start": 277.12,
+  "duration": 3.68
+ },
+ {
+  "text": "examples and look to some basic code",
+  "start": 279.0,
+  "duration": 3.44
+ },
+ {
+  "text": "templates to start putting what we're",
+  "start": 280.8,
+  "duration": 4.0
+ },
+ {
+  "text": "learning into practice let's start with",
+  "start": 282.44,
+  "duration": 4.92
+ },
+ {
+  "text": "inheritance inheritance allows a new",
+  "start": 284.8,
+  "duration": 5.2
+ },
+ {
+  "text": "class to inherit properties and methods",
+  "start": 287.36,
+  "duration": 4.76
+ },
+ {
+  "text": "from an existing class sort of like how",
+  "start": 290.0,
+  "duration": 4.52
+ },
+ {
+  "text": "a child inherits genetic traits from",
+  "start": 292.12,
+  "duration": 4.639
+ },
+ {
+  "text": "their parents inheritance is such a",
+  "start": 294.52,
+  "duration": 4.519
+ },
+ {
+  "text": "powerful concept because it makes it a",
+  "start": 296.759,
+  "duration": 5.121
+ },
+ {
+  "text": "lot easier for us to build new",
+  "start": 299.039,
+  "duration": 5.041
+ },
+ {
+  "text": "functionalities without having to start",
+  "start": 301.88,
+  "duration": 4.599
+ },
+ {
+  "text": "completely from scratch consider the",
+  "start": 304.08,
+  "duration": 5.0
+ },
+ {
+  "text": "organizational structure of a company at",
+  "start": 306.479,
+  "duration": 4.961
+ },
+ {
+  "text": "the top you have a general employee",
+  "start": 309.08,
+  "duration": 4.119
+ },
+ {
+  "text": "class which accounts for every",
+  "start": 311.44,
+  "duration": 3.96
+ },
+ {
+  "text": "individual at the company every employee",
+  "start": 313.199,
+  "duration": 4.56
+ },
+ {
+  "text": "in the company shares common attributes",
+  "start": 315.4,
+  "duration": 5.48
+ },
+ {
+  "text": "like name salary and employee ID however",
+  "start": 317.759,
+  "duration": 5.241
+ },
+ {
+  "text": "each role within the company such as",
+  "start": 320.88,
+  "duration": 5.28
+ },
+ {
+  "text": "manager developer and designer has",
+  "start": 323.0,
+  "duration": 5.84
+ },
+ {
+  "text": "specific responsibilities and behaviors",
+  "start": 326.16,
+  "duration": 4.56
+ },
+ {
+  "text": "for instance the manager class might",
+  "start": 328.84,
+  "duration": 4.96
+ },
+ {
+  "text": "have a method assign tasks the developer",
+  "start": 330.72,
+  "duration": 5.52
+ },
+ {
+  "text": "class might have a method write code and",
+  "start": 333.8,
+  "duration": 4.36
+ },
+ {
+  "text": "the designer class might have a method",
+  "start": 336.24,
+  "duration": 4.36
+ },
+ {
+  "text": "create design these subclasses inherit",
+  "start": 338.16,
+  "duration": 4.36
+ },
+ {
+  "text": "the common properties from the employee",
+  "start": 340.6,
+  "duration": 4.439
+ },
+ {
+  "text": "class such as name and salary but also",
+  "start": 342.52,
+  "duration": 4.48
+ },
+ {
+  "text": "Define their unique behaviors",
+  "start": 345.039,
+  "duration": 3.921
+ },
+ {
+  "text": "inheritance allows you to create a",
+  "start": 347.0,
+  "duration": 4.16
+ },
+ {
+  "text": "hierarchy of classes that share common",
+  "start": 348.96,
+  "duration": 4.32
+ },
+ {
+  "text": "features while allowing for specialized",
+  "start": 351.16,
+  "duration": 4.96
+ },
+ {
+  "text": "behavior in child classes the parent",
+  "start": 353.28,
+  "duration": 5.32
+ },
+ {
+  "text": "class also known as the super class",
+  "start": 356.12,
+  "duration": 4.28
+ },
+ {
+  "text": "contains the general attributes and",
+  "start": 358.6,
+  "duration": 4.64
+ },
+ {
+  "text": "methods child classes or subclasses",
+  "start": 360.4,
+  "duration": 4.88
+ },
+ {
+  "text": "inherit the same attributes and methods",
+  "start": 363.24,
+  "duration": 4.079
+ },
+ {
+  "text": "as their parents but also have the",
+  "start": 365.28,
+  "duration": 4.639
+ },
+ {
+  "text": "ability to introduce additional features",
+  "start": 367.319,
+  "duration": 5.201
+ },
+ {
+  "text": "or override existing ones let's look at",
+  "start": 369.919,
+  "duration": 4.72
+ },
+ {
+  "text": "a code example to see how inheritance",
+  "start": 372.52,
+  "duration": 4.28
+ },
+ {
+  "text": "Works in practice using the company",
+  "start": 374.639,
+  "duration": 4.801
+ },
+ {
+  "text": "structure as our model in this example",
+  "start": 376.8,
+  "duration": 4.959
+ },
+ {
+  "text": "the employee class is the parent class",
+  "start": 379.44,
+  "duration": 4.479
+ },
+ {
+  "text": "that defines common attributes like name",
+  "start": 381.759,
+  "duration": 5.121
+ },
+ {
+  "text": "and salary and a method get details to",
+  "start": 383.919,
+  "duration": 5.28
+ },
+ {
+  "text": "display these details the manager",
+  "start": 386.88,
+  "duration": 5.319
+ },
+ {
+  "text": "develops ER and designer classes inherit",
+  "start": 389.199,
+  "duration": 5.481
+ },
+ {
+  "text": "from employee gaining these common",
+  "start": 392.199,
+  "duration": 5.041
+ },
+ {
+  "text": "features however each subclass also",
+  "start": 394.68,
+  "duration": 5.28
+ },
+ {
+  "text": "introduces its specific methods assign",
+  "start": 397.24,
+  "duration": 4.92
+ },
+ {
+  "text": "tasks for manager write code for",
+  "start": 399.96,
+  "duration": 5.44
+ },
+ {
+  "text": "developer and create design for designer",
+  "start": 402.16,
+  "duration": 5.479
+ },
+ {
+  "text": "this structure allows us to reuse code",
+  "start": 405.4,
+  "duration": 4.16
+ },
+ {
+  "text": "efficiently while also catering to the",
+  "start": 407.639,
+  "duration": 4.361
+ },
+ {
+  "text": "unique needs of each role inheritance",
+  "start": 409.56,
+  "duration": 4.6
+ },
+ {
+  "text": "not only simplifies code by allowing",
+  "start": 412.0,
+  "duration": 4.68
+ },
+ {
+  "text": "reuse of common attributes and methods",
+  "start": 414.16,
+  "duration": 4.439
+ },
+ {
+  "text": "but also promotes a logical and",
+  "start": 416.68,
+  "duration": 3.88
+ },
+ {
+  "text": "organized structure within your program",
+  "start": 418.599,
+  "duration": 3.761
+ },
+ {
+  "text": "just like in a family tree where traits",
+  "start": 420.56,
+  "duration": 3.84
+ },
+ {
+  "text": "are passed down from parents to children",
+  "start": 422.36,
+  "duration": 4.76
+ },
+ {
+  "text": "in oop inheritance ensures that you can",
+  "start": 424.4,
+  "duration": 5.16
+ },
+ {
+  "text": "build on existing code making it easier",
+  "start": 427.12,
+  "duration": 5.759
+ },
+ {
+  "text": "to maintain and extend let's move on to",
+  "start": 429.56,
+  "duration": 5.84
+ },
+ {
+  "text": "encapsulation just like a turtle shell",
+  "start": 432.879,
+  "duration": 5.081
+ },
+ {
+  "text": "protects its body encapsulation in",
+  "start": 435.4,
+  "duration": 4.68
+ },
+ {
+  "text": "object-oriented programming safeguards",
+  "start": 437.96,
+  "duration": 4.72
+ },
+ {
+  "text": "and objects internal data it ensures",
+  "start": 440.08,
+  "duration": 4.679
+ },
+ {
+  "text": "that data can only be accessed or",
+  "start": 442.68,
+  "duration": 4.359
+ },
+ {
+  "text": "modified through specific methods",
+  "start": 444.759,
+  "duration": 4.801
+ },
+ {
+  "text": "maintaining both security and simplicity",
+  "start": 447.039,
+  "duration": 4.401
+ },
+ {
+  "text": "this protective layer makes the object",
+  "start": 449.56,
+  "duration": 4.359
+ },
+ {
+  "text": "easier to manage and interact with just",
+  "start": 451.44,
+  "duration": 4.479
+ },
+ {
+  "text": "as the shell Shields and shapes the",
+  "start": 453.919,
+  "duration": 5.041
+ },
+ {
+  "text": "turtle consider a medical record system",
+  "start": 455.919,
+  "duration": 5.441
+ },
+ {
+  "text": "where each patient's data is extremely",
+  "start": 458.96,
+  "duration": 4.32
+ },
+ {
+  "text": "sensitive and must be handled with the",
+  "start": 461.36,
+  "duration": 4.44
+ },
+ {
+  "text": "utmost care a patient's medical history",
+  "start": 463.28,
+  "duration": 4.68
+ },
+ {
+  "text": "treatments and personal information are",
+  "start": 465.8,
+  "duration": 4.0
+ },
+ {
+  "text": "encapsulated within an object",
+  "start": 467.96,
+  "duration": 3.959
+ },
+ {
+  "text": "representing that patient access to this",
+  "start": 469.8,
+  "duration": 4.48
+ },
+ {
+  "text": "data is strictly controlled only",
+  "start": 471.919,
+  "duration": 3.921
+ },
+ {
+  "text": "authorized methods can update or",
+  "start": 474.28,
+  "duration": 3.44
+ },
+ {
+  "text": "retrieve the information ensuring that",
+  "start": 475.84,
+  "duration": 4.799
+ },
+ {
+  "text": "the data remains secure and consistent",
+  "start": 477.72,
+  "duration": 5.039
+ },
+ {
+  "text": "in this system doctors and medical staff",
+  "start": 480.639,
+  "duration": 3.881
+ },
+ {
+  "text": "interact with the patient's data through",
+  "start": 482.759,
+  "duration": 4.12
+ },
+ {
+  "text": "specific methods like update medical",
+  "start": 484.52,
+  "duration": 4.359
+ },
+ {
+  "text": "history or git medical record they",
+  "start": 486.879,
+  "duration": 4.481
+ },
+ {
+  "text": "cannot directly alter the internal data",
+  "start": 488.879,
+  "duration": 4.32
+ },
+ {
+  "text": "such as the medical history or personal",
+  "start": 491.36,
+  "duration": 4.32
+ },
+ {
+  "text": "details without going through these",
+  "start": 493.199,
+  "duration": 5.0
+ },
+ {
+  "text": "predefined methods the encapsulation",
+  "start": 495.68,
+  "duration": 4.56
+ },
+ {
+  "text": "ensures that all interactions with the",
+  "start": 498.199,
+  "duration": 4.161
+ },
+ {
+  "text": "data are validated and tracked",
+  "start": 500.24,
+  "duration": 4.239
+ },
+ {
+  "text": "protecting the patient's privacy and the",
+  "start": 502.36,
+  "duration": 4.6
+ },
+ {
+  "text": "Integrity of the information all right",
+  "start": 504.479,
+  "duration": 5.601
+ },
+ {
+  "text": "so how does encapsulation actually work",
+  "start": 506.96,
+  "duration": 6.04
+ },
+ {
+  "text": "in O languages bundled data which we",
+  "start": 510.08,
+  "duration": 5.04
+ },
+ {
+  "text": "call attributes and the methods that",
+  "start": 513.0,
+  "duration": 4.159
+ },
+ {
+  "text": "operate on that data into a single",
+  "start": 515.12,
+  "duration": 4.52
+ },
+ {
+  "text": "object which is Created from a class",
+  "start": 517.159,
+  "duration": 4.36
+ },
+ {
+  "text": "public methods are accessible from",
+  "start": 519.64,
+  "duration": 3.759
+ },
+ {
+  "text": "outside the class and allow other",
+  "start": 521.519,
+  "duration": 3.521
+ },
+ {
+  "text": "objects to interact with the",
+  "start": 523.399,
+  "duration": 4.481
+ },
+ {
+  "text": "encapsulated data in a controlled manner",
+  "start": 525.04,
+  "duration": 4.44
+ },
+ {
+  "text": "private attributes are hidden from",
+  "start": 527.88,
+  "duration": 4.12
+ },
+ {
+  "text": "outside access and can only be modified",
+  "start": 529.48,
+  "duration": 5.0
+ },
+ {
+  "text": "by the class's own methods ensuring that",
+  "start": 532.0,
+  "duration": 5.04
+ },
+ {
+  "text": "the internal State remains consistent",
+  "start": 534.48,
+  "duration": 4.96
+ },
+ {
+  "text": "and protected from unintended or un",
+  "start": 537.04,
+  "duration": 5.4
+ },
+ {
+  "text": "authorized changes back to our example",
+  "start": 539.44,
+  "duration": 5.079
+ },
+ {
+  "text": "the patient class encapsulates the",
+  "start": 542.44,
+  "duration": 4.32
+ },
+ {
+  "text": "patient's medical history attribute",
+  "start": 544.519,
+  "duration": 4.481
+ },
+ {
+  "text": "making it private this means that it",
+  "start": 546.76,
+  "duration": 5.04
+ },
+ {
+  "text": "cannot be accessed or modified directly",
+  "start": 549.0,
+  "duration": 5.12
+ },
+ {
+  "text": "from outside the class instead we use",
+  "start": 551.8,
+  "duration": 4.8
+ },
+ {
+  "text": "public methods like get medical history",
+  "start": 554.12,
+  "duration": 5.12
+ },
+ {
+  "text": "to retrieve the medical history and add",
+  "start": 556.6,
+  "duration": 4.56
+ },
+ {
+  "text": "medical records to update it this",
+  "start": 559.24,
+  "duration": 4.279
+ },
+ {
+  "text": "ensures that any changes to the patients",
+  "start": 561.16,
+  "duration": 4.76
+ },
+ {
+  "text": "data are made in a controlled and",
+  "start": 563.519,
+  "duration": 4.32
+ },
+ {
+  "text": "validated manner protecting the",
+  "start": 565.92,
+  "duration": 4.2
+ },
+ {
+  "text": "Integrity of the data in summary",
+  "start": 567.839,
+  "duration": 4.801
+ },
+ {
+  "text": "encapsulation is like a protective shell",
+  "start": 570.12,
+  "duration": 5.12
+ },
+ {
+  "text": "around your data by controlling access",
+  "start": 572.64,
+  "duration": 5.28
+ },
+ {
+  "text": "through specific methods it safeguards",
+  "start": 575.24,
+  "duration": 4.839
+ },
+ {
+  "text": "the internal state of an object making",
+  "start": 577.92,
+  "duration": 5.08
+ },
+ {
+  "text": "your code more secure reliable and",
+  "start": 580.079,
+  "duration": 4.841
+ },
+ {
+  "text": "easier to maintain just as a turtle",
+  "start": 583.0,
+  "duration": 4.2
+ },
+ {
+  "text": "shell protects it from external threats",
+  "start": 584.92,
+  "duration": 4.56
+ },
+ {
+  "text": "encapsulation Shields your data from",
+  "start": 587.2,
+  "duration": 4.48
+ },
+ {
+  "text": "unauthorized or accidental changes",
+  "start": 589.48,
+  "duration": 4.0
+ },
+ {
+  "text": "ensuring that it remains safe and",
+  "start": 591.68,
+  "duration": 4.0
+ },
+ {
+  "text": "consistent on to the next core principle",
+  "start": 593.48,
+  "duration": 4.4
+ },
+ {
+  "text": "of object-oriented programming",
+  "start": 595.68,
+  "duration": 4.44
+ },
+ {
+  "text": "abstraction imagine you're sitting",
+  "start": 597.88,
+  "duration": 4.6
+ },
+ {
+  "text": "behind the wheel of a car you interact",
+  "start": 600.12,
+  "duration": 4.04
+ },
+ {
+  "text": "with the dashboard turn the steering",
+  "start": 602.48,
+  "duration": 4.039
+ },
+ {
+  "text": "wheel press the gas pedal or use the",
+  "start": 604.16,
+  "duration": 5.2
+ },
+ {
+  "text": "brake a car is a complex system with",
+  "start": 606.519,
+  "duration": 5.201
+ },
+ {
+  "text": "tons of intricate component parts but",
+  "start": 609.36,
+  "duration": 4.24
+ },
+ {
+  "text": "you don't need to understand each system",
+  "start": 611.72,
+  "duration": 3.84
+ },
+ {
+  "text": "in order to operate the car for instance",
+  "start": 613.6,
+  "duration": 4.12
+ },
+ {
+  "text": "when you press the brake pedal you don't",
+  "start": 615.56,
+  "duration": 4.44
+ },
+ {
+  "text": "need to know how hydraulic fluid applies",
+  "start": 617.72,
+  "duration": 4.2
+ },
+ {
+  "text": "pressure to the brake pads or how the",
+  "start": 620.0,
+  "duration": 3.8
+ },
+ {
+  "text": "antiock braking system modulates",
+  "start": 621.92,
+  "duration": 3.44
+ },
+ {
+  "text": "pressure to prevent skitting all you",
+  "start": 623.8,
+  "duration": 3.8
+ },
+ {
+  "text": "need to know is that pressing the pedal",
+  "start": 625.36,
+  "duration": 5.0
+ },
+ {
+  "text": "slows the car down this is abstraction",
+  "start": 627.6,
+  "duration": 5.359
+ },
+ {
+  "text": "at work in object-oriented programming",
+  "start": 630.36,
+  "duration": 4.64
+ },
+ {
+  "text": "abstraction functions in a similar way",
+  "start": 632.959,
+  "duration": 4.201
+ },
+ {
+  "text": "it exposes only the necessary parts of",
+  "start": 635.0,
+  "duration": 4.2
+ },
+ {
+  "text": "an object's functionality to the user",
+  "start": 637.16,
+  "duration": 4.119
+ },
+ {
+  "text": "like the gas pedal or the steering wheel",
+  "start": 639.2,
+  "duration": 4.439
+ },
+ {
+  "text": "while hiding the complex implementation",
+  "start": 641.279,
+  "duration": 4.321
+ },
+ {
+  "text": "details like the engine or braking",
+  "start": 643.639,
+  "duration": 4.121
+ },
+ {
+  "text": "system for example when you're using a",
+  "start": 645.6,
+  "duration": 4.6
+ },
+ {
+  "text": "car object you interact with methods",
+  "start": 647.76,
+  "duration": 5.0
+ },
+ {
+  "text": "like accelerate or break without needing",
+  "start": 650.2,
+  "duration": 4.84
+ },
+ {
+  "text": "to see or understand the internal code",
+  "start": 652.76,
+  "duration": 3.879
+ },
+ {
+  "text": "responsible for handling speed",
+  "start": 655.04,
+  "duration": 4.28
+ },
+ {
+  "text": "calculations or fuel efficiency just",
+  "start": 656.639,
+  "duration": 4.44
+ },
+ {
+  "text": "just as a driver doesn't need to be a",
+  "start": 659.32,
+  "duration": 4.24
+ },
+ {
+  "text": "mechanic to operate a car a programmer",
+  "start": 661.079,
+  "duration": 4.841
+ },
+ {
+  "text": "using an object doesn't need to know the",
+  "start": 663.56,
+  "duration": 4.6
+ },
+ {
+  "text": "underlying implementation only how to",
+  "start": 665.92,
+  "duration": 4.32
+ },
+ {
+  "text": "interact with the objects exposed",
+  "start": 668.16,
+  "duration": 4.84
+ },
+ {
+  "text": "methods here's another example imagine",
+  "start": 670.24,
+  "duration": 5.039
+ },
+ {
+  "text": "withdrawing cash from an ATM you",
+  "start": 673.0,
+  "duration": 4.24
+ },
+ {
+  "text": "interact with a simple interface you",
+  "start": 675.279,
+  "duration": 4.521
+ },
+ {
+  "text": "insert your card enter your PIN select",
+  "start": 677.24,
+  "duration": 4.32
+ },
+ {
+  "text": "the amount to withdraw and the Machine",
+  "start": 679.8,
+  "duration": 4.4
+ },
+ {
+  "text": "dispenses your cash the entire process",
+  "start": 681.56,
+  "duration": 4.68
+ },
+ {
+  "text": "feels straightforward but behind the",
+  "start": 684.2,
+  "duration": 4.52
+ },
+ {
+  "text": "scenes complex systems are at work",
+  "start": 686.24,
+  "duration": 4.08
+ },
+ {
+  "text": "checking your account balance",
+  "start": 688.72,
+  "duration": 3.52
+ },
+ {
+  "text": "communicating with your bank and",
+  "start": 690.32,
+  "duration": 3.959
+ },
+ {
+  "text": "recording the transaction this is",
+  "start": 692.24,
+  "duration": 4.48
+ },
+ {
+  "text": "another great example of abstraction the",
+  "start": 694.279,
+  "duration": 4.961
+ },
+ {
+  "text": "ATM provides a simple user-friendly",
+  "start": 696.72,
+  "duration": 4.28
+ },
+ {
+  "text": "interface that allows you to complete",
+  "start": 699.24,
+  "duration": 4.039
+ },
+ {
+  "text": "your task without needing to understand",
+  "start": 701.0,
+  "duration": 4.36
+ },
+ {
+  "text": "the intricate banking systems that make",
+  "start": 703.279,
+  "duration": 4.641
+ },
+ {
+  "text": "it all possible the complexity is hidden",
+  "start": 705.36,
+  "duration": 4.76
+ },
+ {
+  "text": "from you the user so you can focus on",
+  "start": 707.92,
+  "duration": 5.0
+ },
+ {
+  "text": "the task at hand getting your cash in",
+  "start": 710.12,
+  "duration": 4.44
+ },
+ {
+  "text": "programming abstraction allows",
+  "start": 712.92,
+  "duration": 3.76
+ },
+ {
+  "text": "developers to create simple interfaces",
+  "start": 714.56,
+  "duration": 4.68
+ },
+ {
+  "text": "for more complex underlying code this",
+  "start": 716.68,
+  "duration": 4.36
+ },
+ {
+  "text": "this is done by defining abstract",
+  "start": 719.24,
+  "duration": 3.8
+ },
+ {
+  "text": "classes or interfaces that provide a",
+  "start": 721.04,
+  "duration": 4.039
+ },
+ {
+  "text": "highlevel blueprint for other classes to",
+  "start": 723.04,
+  "duration": 4.68
+ },
+ {
+  "text": "implement an abstract class is a class",
+  "start": 725.079,
+  "duration": 5.0
+ },
+ {
+  "text": "that cannot be instantiated on its own",
+  "start": 727.72,
+  "duration": 4.679
+ },
+ {
+  "text": "and is meant to be subclassed it often",
+  "start": 730.079,
+  "duration": 4.681
+ },
+ {
+  "text": "contains abstract methods methods that",
+  "start": 732.399,
+  "duration": 4.281
+ },
+ {
+  "text": "are declared but contain no",
+  "start": 734.76,
+  "duration": 3.879
+ },
+ {
+  "text": "implementation subclasses of the",
+  "start": 736.68,
+  "duration": 3.76
+ },
+ {
+  "text": "abstract class must provide an",
+  "start": 738.639,
+  "duration": 4.041
+ },
+ {
+  "text": "implementation for these methods an",
+  "start": 740.44,
+  "duration": 4.48
+ },
+ {
+  "text": "interface is similar to an abstract",
+  "start": 742.68,
+  "duration": 4.44
+ },
+ {
+  "text": "class but is even more restrictive it",
+  "start": 744.92,
+  "duration": 4.8
+ },
+ {
+  "text": "can only contain method declarations and",
+  "start": 747.12,
+  "duration": 4.839
+ },
+ {
+  "text": "those methods must be implemented by any",
+  "start": 749.72,
+  "duration": 4.359
+ },
+ {
+  "text": "class that uses the interface back to",
+  "start": 751.959,
+  "duration": 4.88
+ },
+ {
+  "text": "our ATM example the payment class is an",
+  "start": 754.079,
+  "duration": 5.841
+ },
+ {
+  "text": "abstract class with two abstract methods",
+  "start": 756.839,
+  "duration": 5.44
+ },
+ {
+  "text": "process payment and get transaction",
+  "start": 759.92,
+  "duration": 4.32
+ },
+ {
+  "text": "details these methods are just",
+  "start": 762.279,
+  "duration": 4.36
+ },
+ {
+  "text": "placeholders without any implementation",
+  "start": 764.24,
+  "duration": 4.719
+ },
+ {
+  "text": "the credit card payment and Paypal",
+  "start": 766.639,
+  "duration": 5.0
+ },
+ {
+  "text": "payment classes are concrete subclasses",
+  "start": 768.959,
+  "duration": 5.081
+ },
+ {
+  "text": "that Implement these abstract methods",
+  "start": 771.639,
+  "duration": 4.64
+ },
+ {
+  "text": "providing specific behavior for credit",
+  "start": 774.04,
+  "duration": 4.72
+ },
+ {
+  "text": "card and PayPal payments respectively",
+  "start": 776.279,
+  "duration": 4.481
+ },
+ {
+  "text": "the complete transaction function",
+  "start": 778.76,
+  "duration": 4.36
+ },
+ {
+  "text": "accepts any object that is a subass of",
+  "start": 780.76,
+  "duration": 4.879
+ },
+ {
+  "text": "payment and uses the abstract methods to",
+  "start": 783.12,
+  "duration": 4.399
+ },
+ {
+  "text": "process the payment and retrieve",
+  "start": 785.639,
+  "duration": 3.721
+ },
+ {
+  "text": "transaction details this function",
+  "start": 787.519,
+  "duration": 3.401
+ },
+ {
+  "text": "doesn't need to know the specifics of",
+  "start": 789.36,
+  "duration": 4.039
+ },
+ {
+  "text": "how each payment method works it just",
+  "start": 790.92,
+  "duration": 4.64
+ },
+ {
+  "text": "interacts with the abstract interface",
+  "start": 793.399,
+  "duration": 4.88
+ },
+ {
+  "text": "provided by the payment class to recap",
+  "start": 795.56,
+  "duration": 4.48
+ },
+ {
+  "text": "abstraction is all about creating a",
+  "start": 798.279,
+  "duration": 4.12
+ },
+ {
+  "text": "simple highlevel interface that hides",
+  "start": 800.04,
+  "duration": 4.599
+ },
+ {
+  "text": "the complexity underneath this not only",
+  "start": 802.399,
+  "duration": 4.041
+ },
+ {
+  "text": "makes your code easier to use and",
+  "start": 804.639,
+  "duration": 3.481
+ },
+ {
+  "text": "understand but also makes it more",
+  "start": 806.44,
+  "duration": 4.0
+ },
+ {
+  "text": "flexible and scale scalable by focusing",
+  "start": 808.12,
+  "duration": 4.399
+ },
+ {
+  "text": "on what an object does rather than how",
+  "start": 810.44,
+  "duration": 4.72
+ },
+ {
+  "text": "it does it abstraction is a key aspect",
+  "start": 812.519,
+  "duration": 5.241
+ },
+ {
+  "text": "of oop that helps us create cleaner more",
+  "start": 815.16,
+  "duration": 5.0
+ },
+ {
+  "text": "maintainable code finally let's look at",
+  "start": 817.76,
+  "duration": 5.68
+ },
+ {
+  "text": "the fourth core principle of oop",
+  "start": 820.16,
+  "duration": 5.96
+ },
+ {
+  "text": "polymorphism polymorphism allows methods",
+  "start": 823.44,
+  "duration": 4.8
+ },
+ {
+  "text": "to be used interchangeably across",
+  "start": 826.12,
+  "duration": 4.079
+ },
+ {
+  "text": "different objects think of it like a",
+  "start": 828.24,
+  "duration": 4.399
+ },
+ {
+  "text": "Swiss army knife one tool with many",
+  "start": 830.199,
+  "duration": 4.161
+ },
+ {
+  "text": "functions each serving a different",
+  "start": 832.639,
+  "duration": 3.681
+ },
+ {
+  "text": "purpose depending on the situation",
+  "start": 834.36,
+  "duration": 4.32
+ },
+ {
+  "text": "imagine you're using an online store and",
+  "start": 836.32,
+  "duration": 4.759
+ },
+ {
+  "text": "you have multiple payment options credit",
+  "start": 838.68,
+  "duration": 4.839
+ },
+ {
+  "text": "card PayPal or a cryptocurrency from",
+  "start": 841.079,
+  "duration": 4.401
+ },
+ {
+  "text": "your perspective as the user the payment",
+  "start": 843.519,
+  "duration": 3.961
+ },
+ {
+  "text": "process is pretty straightforward you",
+  "start": 845.48,
+  "duration": 3.88
+ },
+ {
+  "text": "select your payment method enter the",
+  "start": 847.48,
+  "duration": 3.76
+ },
+ {
+  "text": "necessary details and confirm the",
+  "start": 849.36,
+  "duration": 4.44
+ },
+ {
+  "text": "payment but behind the scenes the system",
+  "start": 851.24,
+  "duration": 4.32
+ },
+ {
+  "text": "is handling each payment type",
+  "start": 853.8,
+  "duration": 3.68
+ },
+ {
+  "text": "differently in a payment processing",
+  "start": 855.56,
+  "duration": 4.199
+ },
+ {
+  "text": "system you might have a single method",
+  "start": 857.48,
+  "duration": 4.64
+ },
+ {
+  "text": "called process payment which can handle",
+  "start": 859.759,
+  "duration": 4.76
+ },
+ {
+  "text": "different types of payments despite the",
+  "start": 862.12,
+  "duration": 4.44
+ },
+ {
+  "text": "varying processes behind credit card",
+  "start": 864.519,
+  "duration": 5.401
+ },
+ {
+  "text": "transactions PayPal or crypto currencies",
+  "start": 866.56,
+  "duration": 6.32
+ },
+ {
+  "text": "the user experiences a uniform interface",
+  "start": 869.92,
+  "duration": 5.08
+ },
+ {
+  "text": "this is a great example of polymorphism",
+  "start": 872.88,
+  "duration": 4.48
+ },
+ {
+  "text": "the same method is used but it produces",
+  "start": 875.0,
+  "duration": 4.199
+ },
+ {
+  "text": "different behaviors depending on the",
+  "start": 877.36,
+  "duration": 4.719
+ },
+ {
+  "text": "object calling it polymorphism in oop is",
+  "start": 879.199,
+  "duration": 5.44
+ },
+ {
+  "text": "typically achieved in two main ways",
+  "start": 882.079,
+  "duration": 5.32
+ },
+ {
+  "text": "method overriding and Method overloading",
+  "start": 884.639,
+  "duration": 5.481
+ },
+ {
+  "text": "method overriding occurs when a subclass",
+  "start": 887.399,
+  "duration": 4.961
+ },
+ {
+  "text": "provides a specific implementation of a",
+  "start": 890.12,
+  "duration": 4.279
+ },
+ {
+  "text": "method that is already defined in its",
+  "start": 892.36,
+  "duration": 4.56
+ },
+ {
+  "text": "super class the overridden method in the",
+  "start": 894.399,
+  "duration": 4.961
+ },
+ {
+  "text": "subass is used instead of the the one in",
+  "start": 896.92,
+  "duration": 4.76
+ },
+ {
+  "text": "the super class when the object is of",
+  "start": 899.36,
+  "duration": 5.0
+ },
+ {
+  "text": "the subclass type method overloading",
+  "start": 901.68,
+  "duration": 4.56
+ },
+ {
+  "text": "allows multiple methods with the same",
+  "start": 904.36,
+  "duration": 3.96
+ },
+ {
+  "text": "name but different parameters in the",
+  "start": 906.24,
+  "duration": 4.399
+ },
+ {
+  "text": "same class depending on the arguments",
+  "start": 908.32,
+  "duration": 4.68
+ },
+ {
+  "text": "passed the appropriate method is called",
+  "start": 910.639,
+  "duration": 4.921
+ },
+ {
+  "text": "back to our payment processor example we",
+  "start": 913.0,
+  "duration": 5.079
+ },
+ {
+  "text": "have a base class payment with a method",
+  "start": 915.56,
+  "duration": 5.44
+ },
+ {
+  "text": "process payment each subass credit card",
+  "start": 918.079,
+  "duration": 5.081
+ },
+ {
+  "text": "payment Paypal payment and crypto",
+  "start": 921.0,
+  "duration": 4.519
+ },
+ {
+  "text": "payment overrides this method to provide",
+  "start": 923.16,
+  "duration": 5.32
+ },
+ {
+  "text": "its specific implementation the process",
+  "start": 925.519,
+  "duration": 5.041
+ },
+ {
+  "text": "any pay payment function demonstrates",
+  "start": 928.48,
+  "duration": 4.44
+ },
+ {
+  "text": "polymorphism by accepting any payment",
+  "start": 930.56,
+  "duration": 4.92
+ },
+ {
+  "text": "method object and calling its process",
+  "start": 932.92,
+  "duration": 4.64
+ },
+ {
+  "text": "payment method this way the same",
+  "start": 935.48,
+  "duration": 3.599
+ },
+ {
+  "text": "function works with different types of",
+  "start": 937.56,
+  "duration": 3.959
+ },
+ {
+  "text": "payment objects each executing its own",
+  "start": 939.079,
+  "duration": 4.721
+ },
+ {
+  "text": "version of the method just like a Swiss",
+  "start": 941.519,
+  "duration": 4.32
+ },
+ {
+  "text": "army knife adapts to different tasks",
+  "start": 943.8,
+  "duration": 4.839
+ },
+ {
+  "text": "with different tools polymorphism allows",
+  "start": 945.839,
+  "duration": 5.281
+ },
+ {
+  "text": "your methods to adapt different objects",
+  "start": 948.639,
+  "duration": 4.481
+ },
+ {
+  "text": "making your code more Dynamic and",
+  "start": 951.12,
+  "duration": 4.839
+ },
+ {
+  "text": "scalable polymorphism is such a powerful",
+  "start": 953.12,
+  "duration": 5.079
+ },
+ {
+  "text": "tool in the oop toolkit because it",
+  "start": 955.959,
+  "duration": 5.161
+ },
+ {
+  "text": "enables us to seamlessly add new classes",
+  "start": 958.199,
+  "duration": 5.12
+ },
+ {
+  "text": "and override methods without changing",
+  "start": 961.12,
+  "duration": 4.519
+ },
+ {
+  "text": "the code that uses these classes which",
+  "start": 963.319,
+  "duration": 4.52
+ },
+ {
+  "text": "goes a long way towards enhancing the",
+  "start": 965.639,
+  "duration": 4.601
+ },
+ {
+  "text": "flexibility and extensibility of our",
+  "start": 967.839,
+  "duration": 4.68
+ },
+ {
+  "text": "code now that we've covered the four",
+  "start": 970.24,
+  "duration": 4.24
+ },
+ {
+  "text": "core principles of object-oriented",
+  "start": 972.519,
+  "duration": 4.401
+ },
+ {
+  "text": "programming let's move on to another",
+  "start": 974.48,
+  "duration": 5.12
+ },
+ {
+  "text": "important topic the relationship between",
+  "start": 976.92,
+  "duration": 4.919
+ },
+ {
+  "text": "classes class relationships are",
+  "start": 979.6,
+  "duration": 4.2
+ },
+ {
+  "text": "fundamental to how different components",
+  "start": 981.839,
+  "duration": 4.12
+ },
+ {
+  "text": "of a system interact and work together",
+  "start": 983.8,
+  "duration": 3.88
+ },
+ {
+  "text": "by defining these connections we can",
+  "start": 985.959,
+  "duration": 4.44
+ },
+ {
+  "text": "create software that's modular reusable",
+  "start": 987.68,
+  "duration": 4.839
+ },
+ {
+  "text": "and easier to maintain let's explore the",
+  "start": 990.399,
+  "duration": 3.92
+ },
+ {
+  "text": "main types of relationships between",
+  "start": 992.519,
+  "duration": 4.0
+ },
+ {
+  "text": "classes and see how they help structure",
+  "start": 994.319,
+  "duration": 4.88
+ },
+ {
+  "text": "a welld design system inheritance our",
+  "start": 996.519,
+  "duration": 4.841
+ },
+ {
+  "text": "first core principle of object-oriented",
+  "start": 999.199,
+  "duration": 4.88
+ },
+ {
+  "text": "programming represents an is a",
+  "start": 1001.36,
+  "duration": 4.839
+ },
+ {
+  "text": "relationship between classes it allows a",
+  "start": 1004.079,
+  "duration": 4.281
+ },
+ {
+  "text": "new class or subass to inherit",
+  "start": 1006.199,
+  "duration": 3.921
+ },
+ {
+  "text": "properties and methods from an existing",
+  "start": 1008.36,
+  "duration": 4.12
+ },
+ {
+  "text": "class or super class for example if you",
+  "start": 1010.12,
+  "duration": 4.56
+ },
+ {
+  "text": "have a vehicle class and you create a",
+  "start": 1012.48,
+  "duration": 5.0
+ },
+ {
+  "text": "car class that inherit from vehicle the",
+  "start": 1014.68,
+  "duration": 4.68
+ },
+ {
+  "text": "car is a type of vehicle",
+  "start": 1017.48,
+  "duration": 3.88
+ },
+ {
+  "text": "the car class will inherit common",
+  "start": 1019.36,
+  "duration": 4.039
+ },
+ {
+  "text": "properties like wheels and engine from",
+  "start": 1021.36,
+  "duration": 4.479
+ },
+ {
+  "text": "the vehicle class but it can also have",
+  "start": 1023.399,
+  "duration": 5.001
+ },
+ {
+  "text": "its specific properties like trunk size",
+  "start": 1025.839,
+  "duration": 5.041
+ },
+ {
+  "text": "Association represents a has a",
+  "start": 1028.4,
+  "duration": 4.76
+ },
+ {
+  "text": "relationship between classes where one",
+  "start": 1030.88,
+  "duration": 4.4
+ },
+ {
+  "text": "class is associated with another it's a",
+  "start": 1033.16,
+  "duration": 3.799
+ },
+ {
+  "text": "broad term that can include different",
+  "start": 1035.28,
+  "duration": 3.919
+ },
+ {
+  "text": "types of connections between classes",
+  "start": 1036.959,
+  "duration": 3.761
+ },
+ {
+  "text": "let's look at two key types of",
+  "start": 1039.199,
+  "duration": 4.161
+ },
+ {
+  "text": "Association unidirectional Association",
+  "start": 1040.72,
+  "duration": 4.839
+ },
+ {
+  "text": "and bidirectional Association in",
+  "start": 1043.36,
+  "duration": 4.679
+ },
+ {
+  "text": "unidirectional Association one class",
+  "start": 1045.559,
+  "duration": 4.721
+ },
+ {
+  "text": "knows about the other and interacts with",
+  "start": 1048.039,
+  "duration": 4.961
+ },
+ {
+  "text": "it in bidirectional association both",
+  "start": 1050.28,
+  "duration": 5.0
+ },
+ {
+  "text": "classes are aware of each other and can",
+  "start": 1053.0,
+  "duration": 4.52
+ },
+ {
+  "text": "interact with each other a library class",
+  "start": 1055.28,
+  "duration": 4.279
+ },
+ {
+  "text": "might have an association with a book",
+  "start": 1057.52,
+  "duration": 4.92
+ },
+ {
+  "text": "class the library has book so there is a",
+  "start": 1059.559,
+  "duration": 5.441
+ },
+ {
+  "text": "relationship between library and book",
+  "start": 1062.44,
+  "duration": 4.68
+ },
+ {
+  "text": "aggregation is a specialized form of",
+  "start": 1065.0,
+  "duration": 4.84
+ },
+ {
+  "text": "Association that represents a whole part",
+  "start": 1067.12,
+  "duration": 4.64
+ },
+ {
+  "text": "relationship between classes it is a",
+  "start": 1069.84,
+  "duration": 3.64
+ },
+ {
+  "text": "weaker relationship compared to",
+  "start": 1071.76,
+  "duration": 4.279
+ },
+ {
+  "text": "composition meaning the part can exist",
+  "start": 1073.48,
+  "duration": 4.64
+ },
+ {
+  "text": "independently of the whole imagine a",
+  "start": 1076.039,
+  "duration": 4.481
+ },
+ {
+  "text": "basketball team a team class might be",
+  "start": 1078.12,
+  "duration": 4.919
+ },
+ {
+  "text": "composed of multiple player objects even",
+  "start": 1080.52,
+  "duration": 4.68
+ },
+ {
+  "text": "if the team is dissolved the players can",
+  "start": 1083.039,
+  "duration": 4.041
+ },
+ {
+  "text": "still exist independently they may",
+  "start": 1085.2,
+  "duration": 3.92
+ },
+ {
+  "text": "belong to other teams or simply be",
+  "start": 1087.08,
+  "duration": 4.56
+ },
+ {
+  "text": "individual players composition is a",
+  "start": 1089.12,
+  "duration": 4.64
+ },
+ {
+  "text": "stronger form of aggregation where the",
+  "start": 1091.64,
+  "duration": 4.6
+ },
+ {
+  "text": "part cannot exist independently of the",
+  "start": 1093.76,
+  "duration": 4.6
+ },
+ {
+  "text": "hole when the hole is destroyed the",
+  "start": 1096.24,
+  "duration": 4.319
+ },
+ {
+  "text": "parts are also destroyed consider a",
+  "start": 1098.36,
+  "duration": 4.88
+ },
+ {
+  "text": "house class composed of room objects if",
+  "start": 1100.559,
+  "duration": 4.961
+ },
+ {
+  "text": "the house is demolished the rooms do not",
+  "start": 1103.24,
+  "duration": 4.4
+ },
+ {
+  "text": "exist independently they are integral",
+  "start": 1105.52,
+  "duration": 4.0
+ },
+ {
+  "text": "parts of the house and there or cease to",
+  "start": 1107.64,
+  "duration": 4.36
+ },
+ {
+  "text": "exist along with the house dependency is",
+  "start": 1109.52,
+  "duration": 4.76
+ },
+ {
+  "text": "a relationship where one class depends",
+  "start": 1112.0,
+  "duration": 4.36
+ },
+ {
+  "text": "on another class to function a change in",
+  "start": 1114.28,
+  "duration": 4.04
+ },
+ {
+  "text": "one class may affect the other for",
+  "start": 1116.36,
+  "duration": 4.6
+ },
+ {
+  "text": "example a car class might depend on an",
+  "start": 1118.32,
+  "duration": 5.32
+ },
+ {
+  "text": "engine class the car needs an engine to",
+  "start": 1120.96,
+  "duration": 4.4
+ },
+ {
+  "text": "run so there is a dependency",
+  "start": 1123.64,
+  "duration": 3.44
+ },
+ {
+  "text": "relationship between the two let's",
+  "start": 1125.36,
+  "duration": 3.799
+ },
+ {
+  "text": "quickly recap the key relationships",
+  "start": 1127.08,
+  "duration": 3.88
+ },
+ {
+  "text": "between classes in object-oriented",
+  "start": 1129.159,
+  "duration": 4.201
+ },
+ {
+  "text": "programming inheritance has an is a",
+  "start": 1130.96,
+  "duration": 4.44
+ },
+ {
+  "text": "relationship where one class is a",
+  "start": 1133.36,
+  "duration": 5.0
+ },
+ {
+  "text": "subtype of another for example car is a",
+  "start": 1135.4,
+  "duration": 4.279
+ },
+ {
+  "text": "vehicle",
+  "start": 1138.36,
+  "duration": 3.92
+ },
+ {
+  "text": "Association represents a has a",
+  "start": 1139.679,
+  "duration": 4.601
+ },
+ {
+  "text": "relationship where one class is",
+  "start": 1142.28,
+  "duration": 4.48
+ },
+ {
+  "text": "associated with another for example a",
+  "start": 1144.28,
+  "duration": 5.96
+ },
+ {
+  "text": "library has books aggregation has a",
+  "start": 1146.76,
+  "duration": 5.96
+ },
+ {
+  "text": "whole part relationship where Parts can",
+  "start": 1150.24,
+  "duration": 5.36
+ },
+ {
+  "text": "exist independently for example a team",
+  "start": 1152.72,
+  "duration": 5.88
+ },
+ {
+  "text": "has players composition has a strong",
+  "start": 1155.6,
+  "duration": 5.24
+ },
+ {
+  "text": "whole part relationship where Parts",
+  "start": 1158.6,
+  "duration": 5.0
+ },
+ {
+  "text": "cannot exist independently for example a",
+  "start": 1160.84,
+  "duration": 6.56
+ },
+ {
+  "text": "house has rooms finally dependency is",
+  "start": 1163.6,
+  "duration": 5.88
+ },
+ {
+  "text": "where one class depends on a different",
+  "start": 1167.4,
+  "duration": 5.8
+ },
+ {
+  "text": "class for example car depends on engine",
+  "start": 1169.48,
+  "duration": 5.4
+ },
+ {
+  "text": "understanding these relationships is",
+  "start": 1173.2,
+  "duration": 3.64
+ },
+ {
+  "text": "critical to designing robust and",
+  "start": 1174.88,
+  "duration": 4.4
+ },
+ {
+  "text": "maintainable object-oriented systems we",
+  "start": 1176.84,
+  "duration": 4.36
+ },
+ {
+  "text": "must be able to clearly Define how",
+  "start": 1179.28,
+  "duration": 3.36
+ },
+ {
+  "text": "different components of the system",
+  "start": 1181.2,
+  "duration": 3.32
+ },
+ {
+  "text": "interact and depend on each other in",
+  "start": 1182.64,
+  "duration": 4.519
+ },
+ {
+  "text": "order to ensure seamless communication",
+  "start": 1184.52,
+  "duration": 5.08
+ },
+ {
+  "text": "minimize complexity and promote code",
+  "start": 1187.159,
+  "duration": 5.081
+ },
+ {
+  "text": "reusability and scalability to this",
+  "start": 1189.6,
+  "duration": 4.92
+ },
+ {
+  "text": "point we've explored the fundamentals of",
+  "start": 1192.24,
+  "duration": 4.52
+ },
+ {
+  "text": "object-oriented programming using a few",
+  "start": 1194.52,
+  "duration": 4.639
+ },
+ {
+  "text": "examples to help illustrate The Core",
+  "start": 1196.76,
+  "duration": 4.72
+ },
+ {
+  "text": "Concepts now it's time to look at the",
+  "start": 1199.159,
+  "duration": 5.0
+ },
+ {
+  "text": "real world benefits of oop in modern",
+  "start": 1201.48,
+  "duration": 4.72
+ },
+ {
+  "text": "software development listen closely",
+  "start": 1204.159,
+  "duration": 3.801
+ },
+ {
+  "text": "because these benefits will remain",
+  "start": 1206.2,
+  "duration": 3.64
+ },
+ {
+  "text": "useful throughout your entire coding",
+  "start": 1207.96,
+  "duration": 4.16
+ },
+ {
+  "text": "Journey you've probably heard the term",
+  "start": 1209.84,
+  "duration": 4.44
+ },
+ {
+  "text": "modularity maybe in the context of",
+  "start": 1212.12,
+  "duration": 4.96
+ },
+ {
+  "text": "creating modular code modularity is one",
+  "start": 1214.28,
+  "duration": 5.16
+ },
+ {
+  "text": "of the key strengths of oop and it's",
+  "start": 1217.08,
+  "duration": 4.32
+ },
+ {
+  "text": "really important to talk about here as",
+  "start": 1219.44,
+  "duration": 3.64
+ },
+ {
+  "text": "we discussed earlier in an",
+  "start": 1221.4,
+  "duration": 4.08
+ },
+ {
+  "text": "object-oriented system code is broken",
+  "start": 1223.08,
+  "duration": 4.4
+ },
+ {
+  "text": "down into small self-contained units",
+  "start": 1225.48,
+  "duration": 4.199
+ },
+ {
+  "text": "known as objects each object represents",
+  "start": 1227.48,
+  "duration": 4.079
+ },
+ {
+  "text": "a specific part of the program with its",
+  "start": 1229.679,
+  "duration": 4.041
+ },
+ {
+  "text": "own data and behavior imagine a",
+  "start": 1231.559,
+  "duration": 4.48
+ },
+ {
+  "text": "construction project instead of building",
+  "start": 1233.72,
+  "duration": 4.76
+ },
+ {
+  "text": "the entire structure as one piece",
+  "start": 1236.039,
+  "duration": 4.401
+ },
+ {
+  "text": "different teams handle separate parts",
+  "start": 1238.48,
+  "duration": 4.48
+ },
+ {
+  "text": "think Plumbing electrical and carpentry",
+  "start": 1240.44,
+  "duration": 4.04
+ },
+ {
+  "text": "with each team working on their",
+  "start": 1242.96,
+  "duration": 4.04
+ },
+ {
+  "text": "respective modules in oop each object",
+  "start": 1244.48,
+  "duration": 4.88
+ },
+ {
+  "text": "handles a specific aspect of the program",
+  "start": 1247.0,
+  "duration": 4.32
+ },
+ {
+  "text": "making the overall system easier to",
+  "start": 1249.36,
+  "duration": 4.199
+ },
+ {
+  "text": "develop and troubleshoot this focus on",
+  "start": 1251.32,
+  "duration": 4.4
+ },
+ {
+  "text": "modularity means that developers can",
+  "start": 1253.559,
+  "duration": 5.081
+ },
+ {
+  "text": "focus on one object at a time without",
+  "start": 1255.72,
+  "duration": 5.079
+ },
+ {
+  "text": "worrying about the entire system if you",
+  "start": 1258.64,
+  "duration": 4.32
+ },
+ {
+  "text": "need to update or fix a bug you can go",
+  "start": 1260.799,
+  "duration": 4.641
+ },
+ {
+  "text": "directly to the relevant object make the",
+  "start": 1262.96,
+  "duration": 4.48
+ },
+ {
+  "text": "necessary changes and then test it",
+  "start": 1265.44,
+  "duration": 4.52
+ },
+ {
+  "text": "independently before integrating it back",
+  "start": 1267.44,
+  "duration": 4.599
+ },
+ {
+  "text": "into the system a related advantage of",
+  "start": 1269.96,
+  "duration": 4.92
+ },
+ {
+  "text": "oop is reusability this one's pretty",
+  "start": 1272.039,
+  "duration": 4.921
+ },
+ {
+  "text": "straightforward all it means is that",
+  "start": 1274.88,
+  "duration": 4.08
+ },
+ {
+  "text": "once you've created a class you can",
+  "start": 1276.96,
+  "duration": 3.88
+ },
+ {
+  "text": "reuse it across different parts of your",
+  "start": 1278.96,
+  "duration": 4.76
+ },
+ {
+  "text": "program or even in different projects",
+  "start": 1280.84,
+  "duration": 5.24
+ },
+ {
+  "text": "consider a car manufacturer they often",
+  "start": 1283.72,
+  "duration": 4.559
+ },
+ {
+  "text": "use the same engine design in multiple",
+  "start": 1286.08,
+  "duration": 5.079
+ },
+ {
+  "text": "car models this reuse of a proven design",
+  "start": 1288.279,
+  "duration": 5.561
+ },
+ {
+  "text": "saves time and resources similarly in",
+  "start": 1291.159,
+  "duration": 5.88
+ },
+ {
+  "text": "oop a well-designed class can be reused",
+  "start": 1293.84,
+  "duration": 5.319
+ },
+ {
+  "text": "across various programs reducing the",
+  "start": 1297.039,
+  "duration": 4.401
+ },
+ {
+  "text": "need to rewrite code from scratch for",
+  "start": 1299.159,
+  "duration": 4.721
+ },
+ {
+  "text": "instance if you've written a user class",
+  "start": 1301.44,
+  "duration": 4.44
+ },
+ {
+  "text": "for managing user accounts in one",
+  "start": 1303.88,
+  "duration": 4.24
+ },
+ {
+  "text": "application you can easily reuse this",
+  "start": 1305.88,
+  "duration": 4.159
+ },
+ {
+  "text": "class in another application whether",
+  "start": 1308.12,
+  "duration": 4.679
+ },
+ {
+  "text": "it's a web app a mobile app or a desktop",
+  "start": 1310.039,
+  "duration": 5.041
+ },
+ {
+  "text": "app this reusability leads to faster",
+  "start": 1312.799,
+  "duration": 4.641
+ },
+ {
+  "text": "development consistent Behavior across",
+  "start": 1315.08,
+  "duration": 5.32
+ },
+ {
+  "text": "applications and fewer bugs now let's",
+  "start": 1317.44,
+  "duration": 5.16
+ },
+ {
+  "text": "move on to something that's absolutely",
+  "start": 1320.4,
+  "duration": 4.519
+ },
+ {
+  "text": "critical in today's Tech landscape",
+  "start": 1322.6,
+  "duration": 4.559
+ },
+ {
+  "text": "security object-oriented programming",
+  "start": 1324.919,
+  "duration": 4.681
+ },
+ {
+  "text": "enhances security by protecting data",
+  "start": 1327.159,
+  "duration": 5.0
+ },
+ {
+  "text": "through encapsulation remember our",
+  "start": 1329.6,
+  "duration": 4.959
+ },
+ {
+  "text": "turtle shell encapsulation means that an",
+  "start": 1332.159,
+  "duration": 4.76
+ },
+ {
+  "text": "object's data is kept safe inside the",
+  "start": 1334.559,
+  "duration": 4.281
+ },
+ {
+  "text": "object and can only be accessed or",
+  "start": 1336.919,
+  "duration": 4.12
+ },
+ {
+  "text": "modified through well-defined methods",
+  "start": 1338.84,
+  "duration": 4.199
+ },
+ {
+  "text": "imagine a bank vault where valuable",
+  "start": 1341.039,
+  "duration": 4.12
+ },
+ {
+  "text": "assets are stored only authorized",
+  "start": 1343.039,
+  "duration": 4.161
+ },
+ {
+  "text": "personnel with the right keys can access",
+  "start": 1345.159,
+  "duration": 4.4
+ },
+ {
+  "text": "the contents in o op an object's",
+  "start": 1347.2,
+  "duration": 4.599
+ },
+ {
+  "text": "internal data is secured and only",
+  "start": 1349.559,
+  "duration": 4.36
+ },
+ {
+  "text": "authorized methods can interact with it",
+  "start": 1351.799,
+  "duration": 3.721
+ },
+ {
+  "text": "now for a technical example",
+  "start": 1353.919,
+  "duration": 3.88
+ },
+ {
+  "text": "encapsulation helps prevent accidental",
+  "start": 1355.52,
+  "duration": 4.639
+ },
+ {
+  "text": "or unauthorized modifications to an",
+  "start": 1357.799,
+  "duration": 4.721
+ },
+ {
+  "text": "object's data for example in a banking",
+  "start": 1360.159,
+  "duration": 4.321
+ },
+ {
+  "text": "system you wouldn't want an outside",
+  "start": 1362.52,
+  "duration": 4.12
+ },
+ {
+  "text": "entity directly altering a customer's",
+  "start": 1364.48,
+  "duration": 4.76
+ },
+ {
+  "text": "balance instead you encapsulate this",
+  "start": 1366.64,
+  "duration": 4.68
+ },
+ {
+  "text": "data within an object and provide",
+  "start": 1369.24,
+  "duration": 4.319
+ },
+ {
+  "text": "specific methods like deposit and",
+  "start": 1371.32,
+  "duration": 5.0
+ },
+ {
+  "text": "withdraw to safely manage changes",
+  "start": 1373.559,
+  "duration": 4.641
+ },
+ {
+  "text": "maintaining and updating code becomes",
+  "start": 1376.32,
+  "duration": 4.32
+ },
+ {
+  "text": "much simpler with oop since everything",
+  "start": 1378.2,
+  "duration": 5.24
+ },
+ {
+  "text": "is organized into objects changes in one",
+  "start": 1380.64,
+  "duration": 4.32
+ },
+ {
+  "text": "part of the program can be made",
+  "start": 1383.44,
+  "duration": 3.44
+ },
+ {
+  "text": "independently without affecting the",
+  "start": 1384.96,
+  "duration": 4.199
+ },
+ {
+  "text": "entire system think of a well-organized",
+  "start": 1386.88,
+  "duration": 4.96
+ },
+ {
+  "text": "library if a new book arrives or an old",
+  "start": 1389.159,
+  "duration": 5.0
+ },
+ {
+  "text": "one needs updating you can easily locate",
+  "start": 1391.84,
+  "duration": 4.52
+ },
+ {
+  "text": "it in its specific section without",
+  "start": 1394.159,
+  "duration": 4.681
+ },
+ {
+  "text": "disrupting the entire collection in oop",
+  "start": 1396.36,
+  "duration": 4.52
+ },
+ {
+  "text": "you can make changes to individual",
+  "start": 1398.84,
+  "duration": 3.92
+ },
+ {
+  "text": "objects without needing to overhaul the",
+  "start": 1400.88,
+  "duration": 3.52
+ },
+ {
+  "text": "entire code base here's another",
+  "start": 1402.76,
+  "duration": 4.399
+ },
+ {
+  "text": "technical example because objects are",
+  "start": 1404.4,
+  "duration": 5.48
+ },
+ {
+  "text": "self-contained you can easily understand",
+  "start": 1407.159,
+  "duration": 5.201
+ },
+ {
+  "text": "and modify one object without worrying",
+  "start": 1409.88,
+  "duration": 5.52
+ },
+ {
+  "text": "about unintended consequences in other",
+  "start": 1412.36,
+  "duration": 4.84
+ },
+ {
+  "text": "parts of the program this modularity",
+  "start": 1415.4,
+  "duration": 3.879
+ },
+ {
+  "text": "leads to easier debugging quicker",
+  "start": 1417.2,
+  "duration": 4.68
+ },
+ {
+  "text": "updates and more efficient management of",
+  "start": 1419.279,
+  "duration": 5.201
+ },
+ {
+  "text": "the software life cycle to sum it all up",
+  "start": 1421.88,
+  "duration": 4.399
+ },
+ {
+  "text": "object-oriented programming allows you",
+  "start": 1424.48,
+  "duration": 4.439
+ },
+ {
+  "text": "to build software that is not only well",
+  "start": 1426.279,
+  "duration": 5.0
+ },
+ {
+  "text": "structured and easy to manage but also",
+  "start": 1428.919,
+  "duration": 4.521
+ },
+ {
+  "text": "secure and efficient whether you're",
+  "start": 1431.279,
+  "duration": 4.52
+ },
+ {
+  "text": "developing small applications or large",
+  "start": 1433.44,
+  "duration": 5.119
+ },
+ {
+  "text": "scale systems oop is there to help you",
+  "start": 1435.799,
+  "duration": 5.601
+ },
+ {
+  "text": "create robust maintainable and scalable",
+  "start": 1438.559,
+  "duration": 5.0
+ },
+ {
+  "text": "software which raises the next obvious",
+  "start": 1441.4,
+  "duration": 3.96
+ },
+ {
+  "text": "question how do you actually structure",
+  "start": 1443.559,
+  "duration": 4.961
+ },
+ {
+  "text": "an oop program structuring an oop",
+  "start": 1445.36,
+  "duration": 5.08
+ },
+ {
+  "text": "program involves identifying the",
+  "start": 1448.52,
+  "duration": 4.159
+ },
+ {
+  "text": "entities you want to model organizing",
+  "start": 1450.44,
+  "duration": 4.32
+ },
+ {
+  "text": "them into classes and then creating",
+  "start": 1452.679,
+  "duration": 4.12
+ },
+ {
+  "text": "objects that represent specific",
+  "start": 1454.76,
+  "duration": 4.519
+ },
+ {
+  "text": "instances of those classes this approach",
+  "start": 1456.799,
+  "duration": 4.12
+ },
+ {
+  "text": "helps you think logically about your",
+  "start": 1459.279,
+  "duration": 3.52
+ },
+ {
+  "text": "problem and plan your program",
+  "start": 1460.919,
+  "duration": 4.521
+ },
+ {
+  "text": "effectively take this example program as",
+  "start": 1462.799,
+  "duration": 4.36
+ },
+ {
+  "text": "a first step we identified the key",
+  "start": 1465.44,
+  "duration": 4.92
+ },
+ {
+  "text": "entities book member and library then we",
+  "start": 1467.159,
+  "duration": 5.841
+ },
+ {
+  "text": "created classes for each finally we",
+  "start": 1470.36,
+  "duration": 4.96
+ },
+ {
+  "text": "instantiated objects from these classes",
+  "start": 1473.0,
+  "duration": 5.2
+ },
+ {
+  "text": "to simulate a simple library system by",
+  "start": 1475.32,
+  "duration": 4.359
+ },
+ {
+  "text": "following these steps you can",
+  "start": 1478.2,
+  "duration": 3.4
+ },
+ {
+  "text": "effectively structure and manage your",
+  "start": 1479.679,
+  "duration": 4.441
+ },
+ {
+  "text": "code using oop principles and just like",
+  "start": 1481.6,
+  "duration": 4.76
+ },
+ {
+  "text": "we did here it's okay to start small",
+  "start": 1484.12,
+  "duration": 3.559
+ },
+ {
+  "text": "we've covered the basics of",
+  "start": 1486.36,
+  "duration": 3.6
+ },
+ {
+  "text": "object-oriented programming it's Core",
+  "start": 1487.679,
+  "duration": 5.281
+ },
+ {
+  "text": "Concepts principles and benefits but",
+  "start": 1489.96,
+  "duration": 4.88
+ },
+ {
+  "text": "this is just the beginning to deepen",
+  "start": 1492.96,
+  "duration": 3.68
+ },
+ {
+  "text": "your understanding you're ready to move",
+  "start": 1494.84,
+  "duration": 4.319
+ },
+ {
+  "text": "on to more complex topics like design",
+  "start": 1496.64,
+  "duration": 4.88
+ },
+ {
+  "text": "patterns more importantly you're ready",
+  "start": 1499.159,
+  "duration": 4.681
+ },
+ {
+  "text": "to start implementing oop in different",
+  "start": 1501.52,
+  "duration": 4.0
+ },
+ {
+  "text": "programming languages maybe even",
+  "start": 1503.84,
+  "duration": 3.48
+ },
+ {
+  "text": "starting to build your own projects",
+  "start": 1505.52,
+  "duration": 3.759
+ },
+ {
+  "text": "using these Concepts if you're ready to",
+  "start": 1507.32,
+  "duration": 4.52
+ },
+ {
+  "text": "level up your skills even further we",
+  "start": 1509.279,
+  "duration": 4.561
+ },
+ {
+  "text": "linked a few interactive online courses",
+  "start": 1511.84,
+  "duration": 5.199
+ },
+ {
+  "text": "and projects below educative is a great",
+  "start": 1513.84,
+  "duration": 5.199
+ },
+ {
+  "text": "place to actually get Hands-On with the",
+  "start": 1517.039,
+  "duration": 4.161
+ },
+ {
+  "text": "concepts we discussed today without any",
+  "start": 1519.039,
+  "duration": 4.52
+ },
+ {
+  "text": "setup downloads or configuration but we",
+  "start": 1521.2,
+  "duration": 4.68
+ },
+ {
+  "text": "did it thank you for watching if you",
+  "start": 1523.559,
+  "duration": 4.84
+ },
+ {
+  "text": "found this video helpful uh please like",
+  "start": 1525.88,
+  "duration": 4.76
+ },
+ {
+  "text": "please comment please share it uh and if",
+  "start": 1528.399,
+  "duration": 4.441
+ },
+ {
+  "text": "you're interested in checking out more",
+  "start": 1530.64,
+  "duration": 4.039
+ },
+ {
+  "text": "tutorials like this go ahead and",
+  "start": 1532.84,
+  "duration": 7.28
+ },
+ {
+  "text": "subscribe to our Channel happy coding",
+  "start": 1534.679,
+  "duration": 5.441
+ }
+]

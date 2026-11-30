@@ -1,0 +1,4477 @@
+[
+ {
+  "text": "in this video you're going to learn",
+  "start": 1.04,
+  "duration": 3.04
+ },
+ {
+  "text": "everything you need to know about java",
+  "start": 2.639,
+  "duration": 4.001
+ },
+ {
+  "text": "collections so by the end of this video",
+  "start": 4.08,
+  "duration": 4.24
+ },
+ {
+  "text": "you'll be able to write java code with",
+  "start": 6.64,
+  "duration": 4.959
+ },
+ {
+  "text": "confidence hi i'm adani and i've taught",
+  "start": 8.32,
+  "duration": 5.04
+ },
+ {
+  "text": "millions of people how to code through",
+  "start": 11.599,
+  "duration": 3.761
+ },
+ {
+  "text": "this channel and my online school",
+  "start": 13.36,
+  "duration": 4.56
+ },
+ {
+  "text": "codewoodmash.com this video is part of",
+  "start": 15.36,
+  "duration": 5.12
+ },
+ {
+  "text": "my ultimate java mastery course so once",
+  "start": 17.92,
+  "duration": 4.16
+ },
+ {
+  "text": "you finish this video if you want to",
+  "start": 20.48,
+  "duration": 3.12
+ },
+ {
+  "text": "learn more you may want to look at the",
+  "start": 22.08,
+  "duration": 3.76
+ },
+ {
+  "text": "complete course now let's jump in and",
+  "start": 23.6,
+  "duration": 5.4
+ },
+ {
+  "text": "get started",
+  "start": 25.84,
+  "duration": 3.16
+ },
+ {
+  "text": "let's start this section by brief",
+  "start": 32.16,
+  "duration": 2.8
+ },
+ {
+  "text": "overview of what we have in the",
+  "start": 33.68,
+  "duration": 2.879
+ },
+ {
+  "text": "collections framework",
+  "start": 34.96,
+  "duration": 3.36
+ },
+ {
+  "text": "so the green boxes you see here are",
+  "start": 36.559,
+  "duration": 4.0
+ },
+ {
+  "text": "interfaces and the blue boxes are",
+  "start": 38.32,
+  "duration": 4.8
+ },
+ {
+  "text": "classes that implement these interfaces",
+  "start": 40.559,
+  "duration": 4.241
+ },
+ {
+  "text": "now don't worry about memorizing any of",
+  "start": 43.12,
+  "duration": 3.119
+ },
+ {
+  "text": "these we're going to get back to this",
+  "start": 44.8,
+  "duration": 2.88
+ },
+ {
+  "text": "slide several times throughout this",
+  "start": 46.239,
+  "duration": 2.48
+ },
+ {
+  "text": "section",
+  "start": 47.68,
+  "duration": 2.879
+ },
+ {
+  "text": "so at the top of this hierarchy we have",
+  "start": 48.719,
+  "duration": 3.761
+ },
+ {
+  "text": "the iterable interface",
+  "start": 50.559,
+  "duration": 4.0
+ },
+ {
+  "text": "this interface represents an object that",
+  "start": 52.48,
+  "duration": 4.559
+ },
+ {
+  "text": "can be used in a for each statement so",
+  "start": 54.559,
+  "duration": 4.081
+ },
+ {
+  "text": "if we implement this interface in our",
+  "start": 57.039,
+  "duration": 3.601
+ },
+ {
+  "text": "generic list class we'll be able to use",
+  "start": 58.64,
+  "duration": 4.16
+ },
+ {
+  "text": "it in a for each loop i'll show you how",
+  "start": 60.64,
+  "duration": 3.519
+ },
+ {
+  "text": "to do that later",
+  "start": 62.8,
+  "duration": 2.8
+ },
+ {
+  "text": "below that we have the collection",
+  "start": 64.159,
+  "duration": 2.481
+ },
+ {
+  "text": "interface",
+  "start": 65.6,
+  "duration": 2.8
+ },
+ {
+  "text": "this interface extends the iterable",
+  "start": 66.64,
+  "duration": 3.68
+ },
+ {
+  "text": "interface and adds additional",
+  "start": 68.4,
+  "duration": 4.32
+ },
+ {
+  "text": "functionality it represents an object",
+  "start": 70.32,
+  "duration": 4.479
+ },
+ {
+  "text": "that can act like a container or a",
+  "start": 72.72,
+  "duration": 4.079
+ },
+ {
+  "text": "collection of objects now here's a",
+  "start": 74.799,
+  "duration": 3.68
+ },
+ {
+  "text": "question for you what are the",
+  "start": 76.799,
+  "duration": 3.041
+ },
+ {
+  "text": "capabilities that we need in a",
+  "start": 78.479,
+  "duration": 3.521
+ },
+ {
+  "text": "collection we should be able to add an",
+  "start": 79.84,
+  "duration": 3.84
+ },
+ {
+  "text": "object to a collection we should be able",
+  "start": 82.0,
+  "duration": 4.0
+ },
+ {
+  "text": "to remove an object we should be able to",
+  "start": 83.68,
+  "duration": 4.079
+ },
+ {
+  "text": "check for the existence of an object and",
+  "start": 86.0,
+  "duration": 2.88
+ },
+ {
+  "text": "so on",
+  "start": 87.759,
+  "duration": 2.801
+ },
+ {
+  "text": "so these are the operations that the",
+  "start": 88.88,
+  "duration": 4.239
+ },
+ {
+  "text": "collection interface declares",
+  "start": 90.56,
+  "duration": 4.16
+ },
+ {
+  "text": "if you search for java collection",
+  "start": 93.119,
+  "duration": 2.64
+ },
+ {
+  "text": "interface",
+  "start": 94.72,
+  "duration": 2.399
+ },
+ {
+  "text": "on this page",
+  "start": 95.759,
+  "duration": 3.121
+ },
+ {
+  "text": "you can see all the operations that this",
+  "start": 97.119,
+  "duration": 4.0
+ },
+ {
+  "text": "interface declares for example we have",
+  "start": 98.88,
+  "duration": 4.72
+ },
+ {
+  "text": "add for adding an object we have add all",
+  "start": 101.119,
+  "duration": 4.481
+ },
+ {
+  "text": "we have clear and so on",
+  "start": 103.6,
+  "duration": 3.76
+ },
+ {
+  "text": "now below this collection interface we",
+  "start": 105.6,
+  "duration": 5.28
+ },
+ {
+  "text": "have three sub interfaces list queue and",
+  "start": 107.36,
+  "duration": 4.32
+ },
+ {
+  "text": "set",
+  "start": 110.88,
+  "duration": 2.879
+ },
+ {
+  "text": "each of these again inherits all the",
+  "start": 111.68,
+  "duration": 3.84
+ },
+ {
+  "text": "capability declared in the collection",
+  "start": 113.759,
+  "duration": 4.241
+ },
+ {
+  "text": "interface and add something extra",
+  "start": 115.52,
+  "duration": 4.8
+ },
+ {
+  "text": "for example the list interface allows us",
+  "start": 118.0,
+  "duration": 4.719
+ },
+ {
+  "text": "to work with an ordered collection and",
+  "start": 120.32,
+  "duration": 4.399
+ },
+ {
+  "text": "access objects using their index just",
+  "start": 122.719,
+  "duration": 3.841
+ },
+ {
+  "text": "like how we can access an object by its",
+  "start": 124.719,
+  "duration": 4.32
+ },
+ {
+  "text": "index in an array now we have different",
+  "start": 126.56,
+  "duration": 4.24
+ },
+ {
+  "text": "implementations of this interface in the",
+  "start": 129.039,
+  "duration": 3.761
+ },
+ {
+  "text": "collections framework the one that you",
+  "start": 130.8,
+  "duration": 3.84
+ },
+ {
+  "text": "would be using most of the time is the",
+  "start": 132.8,
+  "duration": 3.439
+ },
+ {
+  "text": "arraylist class which is an",
+  "start": 134.64,
+  "duration": 4.08
+ },
+ {
+  "text": "implementation of a dynamic array so",
+  "start": 136.239,
+  "duration": 4.72
+ },
+ {
+  "text": "internally it uses an array to store",
+  "start": 138.72,
+  "duration": 4.8
+ },
+ {
+  "text": "objects if the array gets full it will",
+  "start": 140.959,
+  "duration": 4.64
+ },
+ {
+  "text": "automatically resize the array",
+  "start": 143.52,
+  "duration": 4.32
+ },
+ {
+  "text": "we have another implementation called",
+  "start": 145.599,
+  "duration": 4.401
+ },
+ {
+  "text": "linked list which is based on the linked",
+  "start": 147.84,
+  "duration": 4.399
+ },
+ {
+  "text": "list data structure the explanation of",
+  "start": 150.0,
+  "duration": 4.08
+ },
+ {
+  "text": "linked lists goes beyond the scope of",
+  "start": 152.239,
+  "duration": 3.681
+ },
+ {
+  "text": "this course i've covered them in detail",
+  "start": 154.08,
+  "duration": 3.76
+ },
+ {
+  "text": "in my data structures and algorithms",
+  "start": 155.92,
+  "duration": 2.959
+ },
+ {
+  "text": "course",
+  "start": 157.84,
+  "duration": 2.64
+ },
+ {
+  "text": "so we have two different implementations",
+  "start": 158.879,
+  "duration": 3.761
+ },
+ {
+  "text": "of the list interface again most of the",
+  "start": 160.48,
+  "duration": 3.6
+ },
+ {
+  "text": "time you will be using the arraylist",
+  "start": 162.64,
+  "duration": 2.239
+ },
+ {
+  "text": "class",
+  "start": 164.08,
+  "duration": 2.64
+ },
+ {
+  "text": "the q interface also extends the",
+  "start": 164.879,
+  "duration": 3.761
+ },
+ {
+  "text": "collection interface and provides",
+  "start": 166.72,
+  "duration": 4.32
+ },
+ {
+  "text": "additional operations for working with a",
+  "start": 168.64,
+  "duration": 4.8
+ },
+ {
+  "text": "queue of objects we use cues in",
+  "start": 171.04,
+  "duration": 4.559
+ },
+ {
+  "text": "situations where we have a resource that",
+  "start": 173.44,
+  "duration": 5.2
+ },
+ {
+  "text": "can be shared amongst many consumers a",
+  "start": 175.599,
+  "duration": 4.72
+ },
+ {
+  "text": "good example of this is the printer at",
+  "start": 178.64,
+  "duration": 3.84
+ },
+ {
+  "text": "your office different people can print",
+  "start": 180.319,
+  "duration": 3.92
+ },
+ {
+  "text": "different papers at the same time but a",
+  "start": 182.48,
+  "duration": 3.2
+ },
+ {
+  "text": "printer is not going to be able to print",
+  "start": 184.239,
+  "duration": 3.761
+ },
+ {
+  "text": "them all simultaneously so each job",
+  "start": 185.68,
+  "duration": 4.479
+ },
+ {
+  "text": "should go in a queue the printer will",
+  "start": 188.0,
+  "duration": 4.319
+ },
+ {
+  "text": "then take these jobs one by one and",
+  "start": 190.159,
+  "duration": 4.08
+ },
+ {
+  "text": "process them now in the collections",
+  "start": 192.319,
+  "duration": 3.761
+ },
+ {
+  "text": "framework the class that implements the",
+  "start": 194.239,
+  "duration": 4.161
+ },
+ {
+  "text": "qr interface is called priority queue",
+  "start": 196.08,
+  "duration": 3.439
+ },
+ {
+  "text": "we're going to look at that later in",
+  "start": 198.4,
+  "duration": 2.24
+ },
+ {
+  "text": "this section",
+  "start": 199.519,
+  "duration": 2.881
+ },
+ {
+  "text": "and finally we have the set interface",
+  "start": 200.64,
+  "duration": 3.679
+ },
+ {
+  "text": "which represents a collection without",
+  "start": 202.4,
+  "duration": 4.08
+ },
+ {
+  "text": "duplicates the class that implements",
+  "start": 204.319,
+  "duration": 4.56
+ },
+ {
+  "text": "this interface is called hiset",
+  "start": 206.48,
+  "duration": 4.64
+ },
+ {
+  "text": "so that was a very basic overview",
+  "start": 208.879,
+  "duration": 3.44
+ },
+ {
+  "text": "throughout this section we're going to",
+  "start": 211.12,
+  "duration": 3.119
+ },
+ {
+  "text": "explore each of these building blocks in",
+  "start": 212.319,
+  "duration": 4.321
+ },
+ {
+  "text": "detail",
+  "start": 214.239,
+  "duration": 2.401
+ },
+ {
+  "text": "[Music]",
+  "start": 217.9,
+  "duration": 5.699
+ },
+ {
+  "text": "as i told you in the last video the",
+  "start": 221.84,
+  "duration": 3.84
+ },
+ {
+  "text": "iterable interface is at the top of our",
+  "start": 223.599,
+  "duration": 4.321
+ },
+ {
+  "text": "hierarchy now more accurately this",
+  "start": 225.68,
+  "duration": 4.16
+ },
+ {
+  "text": "interface is not part of the collections",
+  "start": 227.92,
+  "duration": 3.879
+ },
+ {
+  "text": "framework in fact it's part of the",
+  "start": 229.84,
+  "duration": 4.64
+ },
+ {
+  "text": "java.lang package so it's one of the",
+  "start": 231.799,
+  "duration": 5.08
+ },
+ {
+  "text": "fundamental interfaces in java and",
+  "start": 234.48,
+  "duration": 4.64
+ },
+ {
+  "text": "represents an object that we can iterate",
+  "start": 236.879,
+  "duration": 4.08
+ },
+ {
+  "text": "or loop over",
+  "start": 239.12,
+  "duration": 3.36
+ },
+ {
+  "text": "now before we look at the specifics of",
+  "start": 240.959,
+  "duration": 3.441
+ },
+ {
+  "text": "this interface let's talk about the",
+  "start": 242.48,
+  "duration": 3.759
+ },
+ {
+  "text": "problem it tries to solve",
+  "start": 244.4,
+  "duration": 3.119
+ },
+ {
+  "text": "so here in the main method i'm going to",
+  "start": 246.239,
+  "duration": 3.681
+ },
+ {
+  "text": "create a generic list",
+  "start": 247.519,
+  "duration": 5.92
+ },
+ {
+  "text": "new generic list of strings",
+  "start": 249.92,
+  "duration": 5.76
+ },
+ {
+  "text": "let's add a couple of objects here",
+  "start": 253.439,
+  "duration": 4.961
+ },
+ {
+  "text": "so add a and b",
+  "start": 255.68,
+  "duration": 4.399
+ },
+ {
+  "text": "now we want to iterate over this list",
+  "start": 258.4,
+  "duration": 4.32
+ },
+ {
+  "text": "and print each item so we write a for",
+  "start": 260.079,
+  "duration": 6.161
+ },
+ {
+  "text": "each loop for item in list look we have",
+  "start": 262.72,
+  "duration": 5.919
+ },
+ {
+  "text": "a compilation error here for each not",
+  "start": 266.24,
+  "duration": 5.44
+ },
+ {
+  "text": "applicable to type generic list",
+  "start": 268.639,
+  "duration": 5.441
+ },
+ {
+  "text": "now one way to solve this problem is to",
+  "start": 271.68,
+  "duration": 4.4
+ },
+ {
+  "text": "go back to the generic list class and",
+  "start": 274.08,
+  "duration": 5.679
+ },
+ {
+  "text": "make this private field public",
+  "start": 276.08,
+  "duration": 5.44
+ },
+ {
+  "text": "then we'll be able to access the items",
+  "start": 279.759,
+  "duration": 4.401
+ },
+ {
+  "text": "array from outside of this class",
+  "start": 281.52,
+  "duration": 5.28
+ },
+ {
+  "text": "so here in the main method we can type",
+  "start": 284.16,
+  "duration": 4.16
+ },
+ {
+  "text": "list.items",
+  "start": 286.8,
+  "duration": 3.679
+ },
+ {
+  "text": "now we can iterate over this array and",
+  "start": 288.32,
+  "duration": 4.24
+ },
+ {
+  "text": "print each item",
+  "start": 290.479,
+  "duration": 3.601
+ },
+ {
+  "text": "now the problem with this approach is",
+  "start": 292.56,
+  "duration": 3.76
+ },
+ {
+  "text": "that we have exposed the internal",
+  "start": 294.08,
+  "duration": 3.839
+ },
+ {
+  "text": "implementation of this class to the",
+  "start": 296.32,
+  "duration": 2.56
+ },
+ {
+  "text": "outside",
+  "start": 297.919,
+  "duration": 2.401
+ },
+ {
+  "text": "so if we decide to change this",
+  "start": 298.88,
+  "duration": 4.319
+ },
+ {
+  "text": "implementation in the future and replace",
+  "start": 300.32,
+  "duration": 4.96
+ },
+ {
+  "text": "this array with a different data",
+  "start": 303.199,
+  "duration": 3.121
+ },
+ {
+  "text": "structure",
+  "start": 305.28,
+  "duration": 2.72
+ },
+ {
+  "text": "all the code that is dependent on this",
+  "start": 306.32,
+  "duration": 3.92
+ },
+ {
+  "text": "field will have to be changed as a",
+  "start": 308.0,
+  "duration": 4.4
+ },
+ {
+  "text": "metaphor think of the remote control of",
+  "start": 310.24,
+  "duration": 4.48
+ },
+ {
+  "text": "your tv this remote control has a few",
+  "start": 312.4,
+  "duration": 4.4
+ },
+ {
+  "text": "simple buttons for you to work with but",
+  "start": 314.72,
+  "duration": 4.319
+ },
+ {
+  "text": "on the inside it has a complex logic",
+  "start": 316.8,
+  "duration": 4.959
+ },
+ {
+  "text": "board that's the implementation detail",
+  "start": 319.039,
+  "duration": 4.481
+ },
+ {
+  "text": "now if tomorrow the manufacturing",
+  "start": 321.759,
+  "duration": 3.921
+ },
+ {
+  "text": "company decides to change this internal",
+  "start": 323.52,
+  "duration": 4.32
+ },
+ {
+  "text": "implementation you are not going to get",
+  "start": 325.68,
+  "duration": 4.64
+ },
+ {
+  "text": "affected if they replace a transistor",
+  "start": 327.84,
+  "duration": 4.48
+ },
+ {
+  "text": "with an advanced model you can still use",
+  "start": 330.32,
+  "duration": 4.24
+ },
+ {
+  "text": "the same buttons you're familiar with",
+  "start": 332.32,
+  "duration": 4.319
+ },
+ {
+  "text": "so changing the internal implementation",
+  "start": 334.56,
+  "duration": 4.56
+ },
+ {
+  "text": "of a remote control should not impact",
+  "start": 336.639,
+  "duration": 4.241
+ },
+ {
+  "text": "its public interface",
+  "start": 339.12,
+  "duration": 3.6
+ },
+ {
+  "text": "in object-oriented programming we should",
+  "start": 340.88,
+  "duration": 4.4
+ },
+ {
+  "text": "design our classes in the same way again",
+  "start": 342.72,
+  "duration": 4.4
+ },
+ {
+  "text": "i talked about this concept a lot in the",
+  "start": 345.28,
+  "duration": 3.52
+ },
+ {
+  "text": "second part of the series",
+  "start": 347.12,
+  "duration": 3.6
+ },
+ {
+  "text": "so back to our generic list we should",
+  "start": 348.8,
+  "duration": 3.52
+ },
+ {
+  "text": "not expose the items filled to the",
+  "start": 350.72,
+  "duration": 3.12
+ },
+ {
+  "text": "outside because this is the",
+  "start": 352.32,
+  "duration": 3.52
+ },
+ {
+  "text": "implementation detail let me show you",
+  "start": 353.84,
+  "duration": 3.6
+ },
+ {
+  "text": "the problem with this code",
+  "start": 355.84,
+  "duration": 3.68
+ },
+ {
+  "text": "with this implementation we can go back",
+  "start": 357.44,
+  "duration": 3.68
+ },
+ {
+  "text": "to our main method and write code like",
+  "start": 359.52,
+  "duration": 4.799
+ },
+ {
+  "text": "this list that items of zero",
+  "start": 361.12,
+  "duration": 5.84
+ },
+ {
+  "text": "we set this to a string like a",
+  "start": 364.319,
+  "duration": 4.681
+ },
+ {
+  "text": "and then we can print less than",
+  "start": 366.96,
+  "duration": 4.4
+ },
+ {
+  "text": "items.length now what is the problem",
+  "start": 369.0,
+  "duration": 4.759
+ },
+ {
+  "text": "here well there is no problem right now",
+  "start": 371.36,
+  "duration": 5.279
+ },
+ {
+  "text": "but if tomorrow we decide to replace",
+  "start": 373.759,
+  "duration": 5.681
+ },
+ {
+  "text": "this array with an arraylist object our",
+  "start": 376.639,
+  "duration": 4.961
+ },
+ {
+  "text": "code is going to break let me show you",
+  "start": 379.44,
+  "duration": 3.039
+ },
+ {
+  "text": "so",
+  "start": 381.6,
+  "duration": 2.64
+ },
+ {
+  "text": "we type arraylist",
+  "start": 382.479,
+  "duration": 4.321
+ },
+ {
+  "text": "of t this is a class declared in the",
+  "start": 384.24,
+  "duration": 4.32
+ },
+ {
+  "text": "collections framework and it's an",
+  "start": 386.8,
+  "duration": 3.76
+ },
+ {
+  "text": "implementation of a dynamic array we're",
+  "start": 388.56,
+  "duration": 3.44
+ },
+ {
+  "text": "going to look at it soon",
+  "start": 390.56,
+  "duration": 3.84
+ },
+ {
+  "text": "so let's create an arraylist object here",
+  "start": 392.0,
+  "duration": 4.56
+ },
+ {
+  "text": "new arraylist",
+  "start": 394.4,
+  "duration": 5.6
+ },
+ {
+  "text": "now back to the main method",
+  "start": 396.56,
+  "duration": 4.639
+ },
+ {
+  "text": "see what happened",
+  "start": 400.0,
+  "duration": 4.08
+ },
+ {
+  "text": "our code broke because the arraylist",
+  "start": 401.199,
+  "duration": 5.201
+ },
+ {
+  "text": "class does not support the square",
+  "start": 404.08,
+  "duration": 4.72
+ },
+ {
+  "text": "bracket syntax for accessing an object",
+  "start": 406.4,
+  "duration": 3.84
+ },
+ {
+  "text": "by its index",
+  "start": 408.8,
+  "duration": 2.48
+ },
+ {
+  "text": "also",
+  "start": 410.24,
+  "duration": 4.48
+ },
+ {
+  "text": "it doesn't have a field called length",
+  "start": 411.28,
+  "duration": 5.52
+ },
+ {
+  "text": "so a simple change in the implementation",
+  "start": 414.72,
+  "duration": 4.72
+ },
+ {
+  "text": "detail of our generic list resulted in",
+  "start": 416.8,
+  "duration": 4.72
+ },
+ {
+  "text": "two breaking changes",
+  "start": 419.44,
+  "duration": 3.84
+ },
+ {
+  "text": "in our main method now this is a very",
+  "start": 421.52,
+  "duration": 4.32
+ },
+ {
+  "text": "simple program but in a real application",
+  "start": 423.28,
+  "duration": 4.4
+ },
+ {
+  "text": "we could have hundreds of references to",
+  "start": 425.84,
+  "duration": 3.759
+ },
+ {
+  "text": "our generic list so if we change the",
+  "start": 427.68,
+  "duration": 3.84
+ },
+ {
+  "text": "implementation detail then we'll have to",
+  "start": 429.599,
+  "duration": 4.241
+ },
+ {
+  "text": "go back and fix all those hundreds of",
+  "start": 431.52,
+  "duration": 4.079
+ },
+ {
+  "text": "places that are broken",
+  "start": 433.84,
+  "duration": 3.359
+ },
+ {
+  "text": "so here's the question",
+  "start": 435.599,
+  "duration": 3.921
+ },
+ {
+  "text": "how can we iterate over a list without",
+  "start": 437.199,
+  "duration": 4.081
+ },
+ {
+  "text": "knowing anything about its internal",
+  "start": 439.52,
+  "duration": 3.84
+ },
+ {
+  "text": "implementation that is where the",
+  "start": 441.28,
+  "duration": 4.08
+ },
+ {
+  "text": "iterable interface comes to the rescue",
+  "start": 443.36,
+  "duration": 3.52
+ },
+ {
+  "text": "in the next video i'm going to show you",
+  "start": 445.36,
+  "duration": 3.2
+ },
+ {
+  "text": "how to solve this problem using the",
+  "start": 446.88,
+  "duration": 4.96
+ },
+ {
+  "text": "iterable interface",
+  "start": 448.56,
+  "duration": 3.28
+ },
+ {
+  "text": "[Music]",
+  "start": 453.1,
+  "duration": 5.86
+ },
+ {
+  "text": "the iterable interface represents an",
+  "start": 457.039,
+  "duration": 4.0
+ },
+ {
+  "text": "object that is iterable that means we",
+  "start": 458.96,
+  "duration": 4.799
+ },
+ {
+  "text": "can iterate or loop over it without",
+  "start": 461.039,
+  "duration": 3.921
+ },
+ {
+  "text": "knowing anything about this",
+  "start": 463.759,
+  "duration": 2.961
+ },
+ {
+  "text": "implementation detail",
+  "start": 464.96,
+  "duration": 3.679
+ },
+ {
+  "text": "so we are using an area here if we",
+  "start": 466.72,
+  "duration": 3.759
+ },
+ {
+  "text": "decide to replace this with an arraylist",
+  "start": 468.639,
+  "duration": 3.601
+ },
+ {
+  "text": "or a different data structure in the",
+  "start": 470.479,
+  "duration": 4.081
+ },
+ {
+  "text": "future the clients of this class are not",
+  "start": 472.24,
+  "duration": 3.92
+ },
+ {
+  "text": "going to get affected because they are",
+  "start": 474.56,
+  "duration": 3.28
+ },
+ {
+  "text": "going to code against the iterable",
+  "start": 476.16,
+  "duration": 2.719
+ },
+ {
+  "text": "interface",
+  "start": 477.84,
+  "duration": 2.72
+ },
+ {
+  "text": "back to our remote control metaphor",
+  "start": 478.879,
+  "duration": 3.281
+ },
+ {
+  "text": "think of the buttons for changing the",
+  "start": 480.56,
+  "duration": 4.079
+ },
+ {
+  "text": "volume if the internal implementation of",
+  "start": 482.16,
+  "duration": 4.56
+ },
+ {
+  "text": "this remote control changes you're not",
+  "start": 484.639,
+  "duration": 3.84
+ },
+ {
+  "text": "going to get affected you're still going",
+  "start": 486.72,
+  "duration": 4.24
+ },
+ {
+  "text": "to use the same buttons these buttons",
+  "start": 488.479,
+  "duration": 5.12
+ },
+ {
+  "text": "are the interfaces that you work with",
+  "start": 490.96,
+  "duration": 4.32
+ },
+ {
+  "text": "so we want to implement the iterable",
+  "start": 493.599,
+  "duration": 3.6
+ },
+ {
+  "text": "interface in this class and then have",
+  "start": 495.28,
+  "duration": 4.16
+ },
+ {
+  "text": "other classes that use our generic list",
+  "start": 497.199,
+  "duration": 4.72
+ },
+ {
+  "text": "program against the iterable interface",
+  "start": 499.44,
+  "duration": 3.759
+ },
+ {
+  "text": "it's like saying that they use the",
+  "start": 501.919,
+  "duration": 2.881
+ },
+ {
+  "text": "volume control buttons on a remote",
+  "start": 503.199,
+  "duration": 4.081
+ },
+ {
+  "text": "control okay now",
+  "start": 504.8,
+  "duration": 3.92
+ },
+ {
+  "text": "here is the documentation for the",
+  "start": 507.28,
+  "duration": 3.84
+ },
+ {
+  "text": "interval interface as you can see this",
+  "start": 508.72,
+  "duration": 4.879
+ },
+ {
+  "text": "interface declares three methods the",
+  "start": 511.12,
+  "duration": 4.56
+ },
+ {
+  "text": "first and last methods have a default",
+  "start": 513.599,
+  "duration": 3.761
+ },
+ {
+  "text": "implementation so we don't have to",
+  "start": 515.68,
+  "duration": 3.839
+ },
+ {
+  "text": "implement them the only method that we",
+  "start": 517.36,
+  "duration": 3.679
+ },
+ {
+  "text": "have to implement",
+  "start": 519.519,
+  "duration": 4.0
+ },
+ {
+  "text": "is this method over here iterator it",
+  "start": 521.039,
+  "duration": 4.641
+ },
+ {
+  "text": "returns an iterator object we're going",
+  "start": 523.519,
+  "duration": 3.76
+ },
+ {
+  "text": "to talk about iterators in the next",
+  "start": 525.68,
+  "duration": 4.4
+ },
+ {
+  "text": "video but very briefly an iterator is an",
+  "start": 527.279,
+  "duration": 5.361
+ },
+ {
+  "text": "object that we use to iterate over an",
+  "start": 530.08,
+  "duration": 4.319
+ },
+ {
+  "text": "iterable now i know the name is",
+  "start": 532.64,
+  "duration": 3.44
+ },
+ {
+  "text": "confusing but don't worry i'm going to",
+  "start": 534.399,
+  "duration": 4.401
+ },
+ {
+  "text": "make it super simple for you so back to",
+  "start": 536.08,
+  "duration": 4.879
+ },
+ {
+  "text": "our generic list class",
+  "start": 538.8,
+  "duration": 3.52
+ },
+ {
+  "text": "here we type",
+  "start": 540.959,
+  "duration": 3.681
+ },
+ {
+  "text": "implements iterable",
+  "start": 542.32,
+  "duration": 7.04
+ },
+ {
+  "text": "of t so this is also a generic interface",
+  "start": 544.64,
+  "duration": 7.36
+ },
+ {
+  "text": "now we press alt and enter",
+  "start": 549.36,
+  "duration": 6.24
+ },
+ {
+  "text": "and have intellij implement the method",
+  "start": 552.0,
+  "duration": 5.279
+ },
+ {
+  "text": "so here you can see the same three",
+  "start": 555.6,
+  "duration": 3.679
+ },
+ {
+  "text": "methods that i showed you the iterator",
+  "start": 557.279,
+  "duration": 3.841
+ },
+ {
+  "text": "method is highlighted because it's a",
+  "start": 559.279,
+  "duration": 4.081
+ },
+ {
+  "text": "required method so",
+  "start": 561.12,
+  "duration": 4.64
+ },
+ {
+  "text": "let's press ok and here you can see the",
+  "start": 563.36,
+  "duration": 4.4
+ },
+ {
+  "text": "iterator method for now don't worry",
+  "start": 565.76,
+  "duration": 3.12
+ },
+ {
+  "text": "about the code we're going to write in",
+  "start": 567.76,
+  "duration": 2.96
+ },
+ {
+  "text": "this method we're going to come back and",
+  "start": 568.88,
+  "duration": 3.84
+ },
+ {
+  "text": "complete this in the next video all i",
+  "start": 570.72,
+  "duration": 3.679
+ },
+ {
+  "text": "want you to pay attention to is the",
+  "start": 572.72,
+  "duration": 3.84
+ },
+ {
+  "text": "return type of this method",
+  "start": 574.399,
+  "duration": 4.721
+ },
+ {
+  "text": "it returns an iterator object",
+  "start": 576.56,
+  "duration": 3.36
+ },
+ {
+  "text": "so",
+  "start": 579.12,
+  "duration": 3.36
+ },
+ {
+  "text": "back to our main method",
+  "start": 579.92,
+  "duration": 3.84
+ },
+ {
+  "text": "now that our list implements the",
+  "start": 582.48,
+  "duration": 4.08
+ },
+ {
+  "text": "iterable interface we know that it has",
+  "start": 583.76,
+  "duration": 6.16
+ },
+ {
+  "text": "the iterator method so we call it to get",
+  "start": 586.56,
+  "duration": 5.2
+ },
+ {
+  "text": "an iterator",
+  "start": 589.92,
+  "duration": 4.0
+ },
+ {
+  "text": "and with this we can iterate or loop",
+  "start": 591.76,
+  "duration": 4.24
+ },
+ {
+  "text": "over our list without knowing anything",
+  "start": 593.92,
+  "duration": 4.479
+ },
+ {
+  "text": "about its internal implementation",
+  "start": 596.0,
+  "duration": 4.8
+ },
+ {
+  "text": "so we can write code like this while",
+  "start": 598.399,
+  "duration": 3.921
+ },
+ {
+  "text": "iterator",
+  "start": 600.8,
+  "duration": 5.36
+ },
+ {
+  "text": "has next we're going to call iterator",
+  "start": 602.32,
+  "duration": 6.0
+ },
+ {
+  "text": "dot next this will return the current",
+  "start": 606.16,
+  "duration": 5.359
+ },
+ {
+  "text": "object so we store it over here",
+  "start": 608.32,
+  "duration": 5.84
+ },
+ {
+  "text": "and then print it on the console what's",
+  "start": 611.519,
+  "duration": 6.081
+ },
+ {
+  "text": "going on here well imagine",
+  "start": 614.16,
+  "duration": 6.0
+ },
+ {
+  "text": "our list looks like this so we have a b",
+  "start": 617.6,
+  "duration": 3.6
+ },
+ {
+  "text": "and c",
+  "start": 620.16,
+  "duration": 3.359
+ },
+ {
+  "text": "this iterator is like a pointer that is",
+  "start": 621.2,
+  "duration": 4.16
+ },
+ {
+  "text": "pointing at one object",
+  "start": 623.519,
+  "duration": 4.0
+ },
+ {
+  "text": "so initially it's pointing at the first",
+  "start": 625.36,
+  "duration": 3.28
+ },
+ {
+  "text": "object",
+  "start": 627.519,
+  "duration": 3.041
+ },
+ {
+  "text": "at the beginning of our loop we ask do",
+  "start": 628.64,
+  "duration": 5.04
+ },
+ {
+  "text": "you have more items it says yes so here",
+  "start": 630.56,
+  "duration": 5.6
+ },
+ {
+  "text": "we call the next method this will return",
+  "start": 633.68,
+  "duration": 4.48
+ },
+ {
+  "text": "the current item which is the a",
+  "start": 636.16,
+  "duration": 3.679
+ },
+ {
+  "text": "and then it will advance",
+  "start": 638.16,
+  "duration": 3.84
+ },
+ {
+  "text": "the pointer to point to b",
+  "start": 639.839,
+  "duration": 3.68
+ },
+ {
+  "text": "in the next iteration we ask the",
+  "start": 642.0,
+  "duration": 4.24
+ },
+ {
+  "text": "iterator do you have more items we still",
+  "start": 643.519,
+  "duration": 5.521
+ },
+ {
+  "text": "do so this method will return true",
+  "start": 646.24,
+  "duration": 5.2
+ },
+ {
+  "text": "then we read the current item and",
+  "start": 649.04,
+  "duration": 3.919
+ },
+ {
+  "text": "advance the pointer",
+  "start": 651.44,
+  "duration": 3.2
+ },
+ {
+  "text": "one more time we read the c",
+  "start": 652.959,
+  "duration": 3.761
+ },
+ {
+  "text": "and then the iterator ends up here so in",
+  "start": 654.64,
+  "duration": 4.0
+ },
+ {
+  "text": "the next iteration when we call the",
+  "start": 656.72,
+  "duration": 4.88
+ },
+ {
+  "text": "hasnext method we'll get false",
+  "start": 658.64,
+  "duration": 4.72
+ },
+ {
+  "text": "so this iterator",
+  "start": 661.6,
+  "duration": 3.76
+ },
+ {
+  "text": "is simply an object that we use to",
+  "start": 663.36,
+  "duration": 4.88
+ },
+ {
+  "text": "iterate over a list or more accurately",
+  "start": 665.36,
+  "duration": 5.36
+ },
+ {
+  "text": "an object that is iterable",
+  "start": 668.24,
+  "duration": 3.599
+ },
+ {
+  "text": "now let me show you something really",
+  "start": 670.72,
+  "duration": 2.239
+ },
+ {
+  "text": "interesting",
+  "start": 671.839,
+  "duration": 3.201
+ },
+ {
+  "text": "let's compile the code",
+  "start": 672.959,
+  "duration": 2.961
+ },
+ {
+  "text": "then",
+  "start": 675.04,
+  "duration": 2.56
+ },
+ {
+  "text": "from the project window",
+  "start": 675.92,
+  "duration": 3.44
+ },
+ {
+  "text": "let's select the main class and look at",
+  "start": 677.6,
+  "duration": 5.6
+ },
+ {
+  "text": "its byte code representation",
+  "start": 679.36,
+  "duration": 5.039
+ },
+ {
+  "text": "take a look",
+  "start": 683.2,
+  "duration": 3.68
+ },
+ {
+  "text": "so over here we have a reference to",
+  "start": 684.399,
+  "duration": 7.721
+ },
+ {
+  "text": "iterator that has next and iterator.next",
+  "start": 686.88,
+  "duration": 5.24
+ },
+ {
+  "text": "now i'm going to delete all the code for",
+  "start": 692.399,
+  "duration": 4.961
+ },
+ {
+  "text": "using this iterator object and instead",
+  "start": 694.959,
+  "duration": 5.921
+ },
+ {
+  "text": "use a for each loop so for each item",
+  "start": 697.36,
+  "duration": 6.64
+ },
+ {
+  "text": "and list we're going to print each item",
+  "start": 700.88,
+  "duration": 4.48
+ },
+ {
+  "text": "one more time we're going to compile the",
+  "start": 704.0,
+  "duration": 3.6
+ },
+ {
+  "text": "code",
+  "start": 705.36,
+  "duration": 4.32
+ },
+ {
+  "text": "and look at the bytecode representation",
+  "start": 707.6,
+  "duration": 5.039
+ },
+ {
+  "text": "of the main class",
+  "start": 709.68,
+  "duration": 2.959
+ },
+ {
+  "text": "take a look we still have a reference to",
+  "start": 713.519,
+  "duration": 4.32
+ },
+ {
+  "text": "the iterator object",
+  "start": 715.6,
+  "duration": 4.56
+ },
+ {
+  "text": "so the for each loop is actually a",
+  "start": 717.839,
+  "duration": 4.8
+ },
+ {
+  "text": "syntactical sugar over the iterator",
+  "start": 720.16,
+  "duration": 4.799
+ },
+ {
+  "text": "object when we use the for each loop the",
+  "start": 722.639,
+  "duration": 4.64
+ },
+ {
+  "text": "java compiler will convert our code to",
+  "start": 724.959,
+  "duration": 4.721
+ },
+ {
+  "text": "use an iterator object",
+  "start": 727.279,
+  "duration": 4.481
+ },
+ {
+  "text": "this is the reason why we can iterate",
+  "start": 729.68,
+  "duration": 6.719
+ },
+ {
+  "text": "over this list using a forage loop now",
+  "start": 731.76,
+  "duration": 4.639
+ },
+ {
+  "text": "if i remove this bit of code over here",
+  "start": 736.8,
+  "duration": 4.0
+ },
+ {
+  "text": "implements iterable and go back to the",
+  "start": 738.8,
+  "duration": 3.279
+ },
+ {
+  "text": "main class",
+  "start": 740.8,
+  "duration": 2.88
+ },
+ {
+  "text": "you can see we have a compilation error",
+  "start": 742.079,
+  "duration": 4.32
+ },
+ {
+  "text": "saying for each not applicable to type",
+  "start": 743.68,
+  "duration": 4.08
+ },
+ {
+  "text": "generic list",
+  "start": 746.399,
+  "duration": 3.68
+ },
+ {
+  "text": "so this is the benefit of implementing",
+  "start": 747.76,
+  "duration": 4.8
+ },
+ {
+  "text": "the iterable interface it allows us to",
+  "start": 750.079,
+  "duration": 4.641
+ },
+ {
+  "text": "iterate over an object without knowing",
+  "start": 752.56,
+  "duration": 3.6
+ },
+ {
+  "text": "anything about its internal",
+  "start": 754.72,
+  "duration": 2.96
+ },
+ {
+  "text": "implementation",
+  "start": 756.16,
+  "duration": 2.479
+ },
+ {
+  "text": "so",
+  "start": 757.68,
+  "duration": 2.88
+ },
+ {
+  "text": "i'm going to bring this back",
+  "start": 758.639,
+  "duration": 3.44
+ },
+ {
+  "text": "now if tomorrow we decide to replace",
+  "start": 760.56,
+  "duration": 3.92
+ },
+ {
+  "text": "this array with let's say an arraylist",
+  "start": 762.079,
+  "duration": 4.0
+ },
+ {
+  "text": "our foreign loop",
+  "start": 764.48,
+  "duration": 3.599
+ },
+ {
+  "text": "is not going to get affected",
+  "start": 766.079,
+  "duration": 4.081
+ },
+ {
+  "text": "now our implementation is not complete",
+  "start": 768.079,
+  "duration": 4.56
+ },
+ {
+  "text": "we still have to implement the iterator",
+  "start": 770.16,
+  "duration": 4.32
+ },
+ {
+  "text": "method and that's what we're going to do",
+  "start": 772.639,
+  "duration": 4.161
+ },
+ {
+  "text": "next",
+  "start": 774.48,
+  "duration": 2.32
+ },
+ {
+  "text": "[Music]",
+  "start": 778.42,
+  "duration": 5.18
+ },
+ {
+  "text": "in this video we're going to complete",
+  "start": 782.399,
+  "duration": 2.961
+ },
+ {
+  "text": "our implementation of the iterator",
+  "start": 783.6,
+  "duration": 2.799
+ },
+ {
+  "text": "method",
+  "start": 785.36,
+  "duration": 3.36
+ },
+ {
+  "text": "so as you can see this method returns",
+  "start": 786.399,
+  "duration": 5.12
+ },
+ {
+  "text": "an iterator object this iterator is",
+  "start": 788.72,
+  "duration": 4.72
+ },
+ {
+  "text": "actually an interface declared in the",
+  "start": 791.519,
+  "duration": 4.081
+ },
+ {
+  "text": "java.util package",
+  "start": 793.44,
+  "duration": 4.639
+ },
+ {
+  "text": "so here on the documentation you can see",
+  "start": 795.6,
+  "duration": 4.0
+ },
+ {
+  "text": "the four methods declared in this",
+  "start": 798.079,
+  "duration": 2.32
+ },
+ {
+  "text": "interface",
+  "start": 799.6,
+  "duration": 2.16
+ },
+ {
+  "text": "these two methods over here have a",
+  "start": 800.399,
+  "duration": 3.281
+ },
+ {
+  "text": "default implementation so we don't have",
+  "start": 801.76,
+  "duration": 3.92
+ },
+ {
+  "text": "to worry about them the only two methods",
+  "start": 803.68,
+  "duration": 4.64
+ },
+ {
+  "text": "that we have to implement are has next",
+  "start": 805.68,
+  "duration": 5.279
+ },
+ {
+  "text": "and next which you saw in the last video",
+  "start": 808.32,
+  "duration": 4.72
+ },
+ {
+  "text": "so now we should declare a new class",
+  "start": 810.959,
+  "duration": 5.201
+ },
+ {
+  "text": "that implements the iterator interface",
+  "start": 813.04,
+  "duration": 4.96
+ },
+ {
+  "text": "so back to our generic list we're going",
+  "start": 816.16,
+  "duration": 4.32
+ },
+ {
+  "text": "to implement this iterator as a private",
+  "start": 818.0,
+  "duration": 5.199
+ },
+ {
+  "text": "nested class inside this generator list",
+  "start": 820.48,
+  "duration": 4.96
+ },
+ {
+  "text": "class you will see why in a second",
+  "start": 823.199,
+  "duration": 5.281
+ },
+ {
+  "text": "so after the iterator method we declare",
+  "start": 825.44,
+  "duration": 6.16
+ },
+ {
+  "text": "a private class called list",
+  "start": 828.48,
+  "duration": 5.039
+ },
+ {
+  "text": "iterator",
+  "start": 831.6,
+  "duration": 3.76
+ },
+ {
+  "text": "this class should implement the iterator",
+  "start": 833.519,
+  "duration": 4.801
+ },
+ {
+  "text": "interface which is generic so iterator",
+  "start": 835.36,
+  "duration": 4.479
+ },
+ {
+  "text": "of t",
+  "start": 838.32,
+  "duration": 3.44
+ },
+ {
+  "text": "now this t that we have here is the same",
+  "start": 839.839,
+  "duration": 2.881
+ },
+ {
+  "text": "t",
+  "start": 841.76,
+  "duration": 3.6
+ },
+ {
+  "text": "that we used when declaring our generic",
+  "start": 842.72,
+  "duration": 3.52
+ },
+ {
+  "text": "list",
+  "start": 845.36,
+  "duration": 2.96
+ },
+ {
+  "text": "so if the client of this class let's say",
+  "start": 846.24,
+  "duration": 4.08
+ },
+ {
+  "text": "in our main method we create a new",
+  "start": 848.32,
+  "duration": 4.16
+ },
+ {
+  "text": "generic list of string this type",
+  "start": 850.32,
+  "duration": 4.56
+ },
+ {
+  "text": "parameter is going to be a string and",
+  "start": 852.48,
+  "duration": 3.52
+ },
+ {
+  "text": "we're going to use the same type",
+  "start": 854.88,
+  "duration": 2.8
+ },
+ {
+  "text": "parameter over here",
+  "start": 856.0,
+  "duration": 3.279
+ },
+ {
+  "text": "because we're going to iterate over a",
+  "start": 857.68,
+  "duration": 4.32
+ },
+ {
+  "text": "list of strings so that is why i don't",
+  "start": 859.279,
+  "duration": 5.041
+ },
+ {
+  "text": "want to hard code a type over here like",
+  "start": 862.0,
+  "duration": 5.04
+ },
+ {
+  "text": "string or integer i want to use the same",
+  "start": 864.32,
+  "duration": 4.639
+ },
+ {
+  "text": "type parameter that we have on the top",
+  "start": 867.04,
+  "duration": 4.56
+ },
+ {
+  "text": "okay so here's our",
+  "start": 868.959,
+  "duration": 5.44
+ },
+ {
+  "text": "private class now let's implement the",
+  "start": 871.6,
+  "duration": 5.76
+ },
+ {
+  "text": "iterator interface so we press alt enter",
+  "start": 874.399,
+  "duration": 6.0
+ },
+ {
+  "text": "and select implement methods",
+  "start": 877.36,
+  "duration": 4.719
+ },
+ {
+  "text": "so the two required methods are",
+  "start": 880.399,
+  "duration": 4.721
+ },
+ {
+  "text": "highlighted let's click ok",
+  "start": 882.079,
+  "duration": 5.041
+ },
+ {
+  "text": "now in this class we want to iterate",
+  "start": 885.12,
+  "duration": 4.24
+ },
+ {
+  "text": "over a generic list so we should pass",
+  "start": 887.12,
+  "duration": 4.399
+ },
+ {
+  "text": "that generic list over here via a",
+  "start": 889.36,
+  "duration": 5.36
+ },
+ {
+  "text": "constructor so let's add a constructor",
+  "start": 891.519,
+  "duration": 4.161
+ },
+ {
+  "text": "public",
+  "start": 894.72,
+  "duration": 2.119
+ },
+ {
+  "text": "list",
+  "start": 895.68,
+  "duration": 3.36
+ },
+ {
+  "text": "iterator here we need a parameter of",
+  "start": 896.839,
+  "duration": 5.24
+ },
+ {
+  "text": "type generic list of t",
+  "start": 899.04,
+  "duration": 4.96
+ },
+ {
+  "text": "the same type parameter",
+  "start": 902.079,
+  "duration": 3.601
+ },
+ {
+  "text": "we call it list",
+  "start": 904.0,
+  "duration": 3.6
+ },
+ {
+  "text": "now we should store this in a private",
+  "start": 905.68,
+  "duration": 4.959
+ },
+ {
+  "text": "field in this class so private",
+  "start": 907.6,
+  "duration": 6.239
+ },
+ {
+  "text": "generate list of t recorded list",
+  "start": 910.639,
+  "duration": 6.401
+ },
+ {
+  "text": "and here we set this that list",
+  "start": 913.839,
+  "duration": 4.8
+ },
+ {
+  "text": "to list",
+  "start": 917.04,
+  "duration": 2.4
+ },
+ {
+  "text": "now",
+  "start": 918.639,
+  "duration": 2.961
+ },
+ {
+  "text": "because we have declared this list",
+  "start": 919.44,
+  "duration": 4.959
+ },
+ {
+  "text": "iterator inside our generic list",
+  "start": 921.6,
+  "duration": 5.039
+ },
+ {
+  "text": "here we have access",
+  "start": 924.399,
+  "duration": 4.88
+ },
+ {
+  "text": "to list that items so we can see the",
+  "start": 926.639,
+  "duration": 5.041
+ },
+ {
+  "text": "items array and this is perfectly fine",
+  "start": 929.279,
+  "duration": 4.321
+ },
+ {
+  "text": "because this class is part of the",
+  "start": 931.68,
+  "duration": 4.32
+ },
+ {
+  "text": "implementation of our generic list",
+  "start": 933.6,
+  "duration": 4.239
+ },
+ {
+  "text": "so if tomorrow we decide to replace this",
+  "start": 936.0,
+  "duration": 4.079
+ },
+ {
+  "text": "array with let's say an arraylist this",
+  "start": 937.839,
+  "duration": 4.161
+ },
+ {
+  "text": "class is the only place where we have to",
+  "start": 940.079,
+  "duration": 4.081
+ },
+ {
+  "text": "make changes because this class knows",
+  "start": 942.0,
+  "duration": 5.199
+ },
+ {
+  "text": "how to iterate over a generic list",
+  "start": 944.16,
+  "duration": 5.119
+ },
+ {
+  "text": "so if we replace the items array with an",
+  "start": 947.199,
+  "duration": 4.241
+ },
+ {
+  "text": "arraylist nowhere else in the code",
+  "start": 949.279,
+  "duration": 3.92
+ },
+ {
+  "text": "nowhere inside the main method or",
+  "start": 951.44,
+  "duration": 3.36
+ },
+ {
+  "text": "anywhere else where we have used a",
+  "start": 953.199,
+  "duration": 3.681
+ },
+ {
+  "text": "generic list we have to make changes",
+  "start": 954.8,
+  "duration": 4.8
+ },
+ {
+  "text": "okay now here's a question how can we",
+  "start": 956.88,
+  "duration": 5.44
+ },
+ {
+  "text": "iterate over an array well we need an",
+  "start": 959.6,
+  "duration": 4.56
+ },
+ {
+  "text": "index variable initially we set it to",
+  "start": 962.32,
+  "duration": 4.16
+ },
+ {
+  "text": "zero as long as the index is less than",
+  "start": 964.16,
+  "duration": 4.16
+ },
+ {
+  "text": "the number of items in the array we",
+  "start": 966.48,
+  "duration": 4.24
+ },
+ {
+  "text": "increment it right so",
+  "start": 968.32,
+  "duration": 3.92
+ },
+ {
+  "text": "let's declare",
+  "start": 970.72,
+  "duration": 4.16
+ },
+ {
+  "text": "a private field of type integer called",
+  "start": 972.24,
+  "duration": 3.76
+ },
+ {
+  "text": "index",
+  "start": 974.88,
+  "duration": 3.44
+ },
+ {
+  "text": "now in our has next method instead of",
+  "start": 976.0,
+  "duration": 4.48
+ },
+ {
+  "text": "returning false we're going to return a",
+  "start": 978.32,
+  "duration": 4.319
+ },
+ {
+  "text": "boolean expression like this",
+  "start": 980.48,
+  "duration": 7.2
+ },
+ {
+  "text": "if index is less than list that count",
+  "start": 982.639,
+  "duration": 5.921
+ },
+ {
+  "text": "then",
+  "start": 987.68,
+  "duration": 2.959
+ },
+ {
+  "text": "in our next method instead of returning",
+  "start": 988.56,
+  "duration": 2.88
+ },
+ {
+  "text": "null",
+  "start": 990.639,
+  "duration": 4.081
+ },
+ {
+  "text": "we're going to return list that items",
+  "start": 991.44,
+  "duration": 4.959
+ },
+ {
+  "text": "of index",
+  "start": 994.72,
+  "duration": 3.44
+ },
+ {
+  "text": "and then we'll increment",
+  "start": 996.399,
+  "duration": 4.721
+ },
+ {
+  "text": "the index so initially index is zero",
+  "start": 998.16,
+  "duration": 4.799
+ },
+ {
+  "text": "when we call the next method this will",
+  "start": 1001.12,
+  "duration": 4.8
+ },
+ {
+  "text": "return list that items of zero",
+  "start": 1002.959,
+  "duration": 4.641
+ },
+ {
+  "text": "now next time we call this method index",
+  "start": 1005.92,
+  "duration": 3.839
+ },
+ {
+  "text": "is going to be one so we'll return the",
+  "start": 1007.6,
+  "duration": 3.919
+ },
+ {
+  "text": "second item in this array and we're",
+  "start": 1009.759,
+  "duration": 3.921
+ },
+ {
+  "text": "going to do this as long as index is",
+  "start": 1011.519,
+  "duration": 3.841
+ },
+ {
+  "text": "less than the number of items in our",
+  "start": 1013.68,
+  "duration": 3.279
+ },
+ {
+  "text": "list okay",
+  "start": 1015.36,
+  "duration": 2.479
+ },
+ {
+  "text": "so",
+  "start": 1016.959,
+  "duration": 2.961
+ },
+ {
+  "text": "pretty simple we're done implementing",
+  "start": 1017.839,
+  "duration": 4.081
+ },
+ {
+  "text": "our list iterator",
+  "start": 1019.92,
+  "duration": 2.88
+ },
+ {
+  "text": "now",
+  "start": 1021.92,
+  "duration": 3.279
+ },
+ {
+  "text": "back to our iterator method instead of",
+  "start": 1022.8,
+  "duration": 4.239
+ },
+ {
+  "text": "returning null we're going to return a",
+  "start": 1025.199,
+  "duration": 5.041
+ },
+ {
+  "text": "new list iterator",
+  "start": 1027.039,
+  "duration": 6.16
+ },
+ {
+  "text": "now note that here we have another list",
+  "start": 1030.24,
+  "duration": 5.12
+ },
+ {
+  "text": "iterator which is an interface declared",
+  "start": 1033.199,
+  "duration": 4.401
+ },
+ {
+  "text": "in the java.util package we don't want",
+  "start": 1035.36,
+  "duration": 4.16
+ },
+ {
+  "text": "this one we want the list iterator that",
+  "start": 1037.6,
+  "duration": 3.28
+ },
+ {
+  "text": "we declared here",
+  "start": 1039.52,
+  "duration": 2.96
+ },
+ {
+  "text": "so",
+  "start": 1040.88,
+  "duration": 3.679
+ },
+ {
+  "text": "let's create a new object and here we",
+  "start": 1042.48,
+  "duration": 4.079
+ },
+ {
+  "text": "should pass our generic list to the",
+  "start": 1044.559,
+  "duration": 5.601
+ },
+ {
+  "text": "constructor of this class what is that",
+  "start": 1046.559,
+  "duration": 6.24
+ },
+ {
+  "text": "that is the current object this",
+  "start": 1050.16,
+  "duration": 5.6
+ },
+ {
+  "text": "so let's quickly recap",
+  "start": 1052.799,
+  "duration": 5.76
+ },
+ {
+  "text": "we made our generic list iterable by",
+  "start": 1055.76,
+  "duration": 5.2
+ },
+ {
+  "text": "implementing the iterable interface",
+  "start": 1058.559,
+  "duration": 5.841
+ },
+ {
+  "text": "and here we return a list iterator this",
+  "start": 1060.96,
+  "duration": 5.76
+ },
+ {
+  "text": "is an object that knows how to iterate",
+  "start": 1064.4,
+  "duration": 4.96
+ },
+ {
+  "text": "over a generic list so it has intimate",
+  "start": 1066.72,
+  "duration": 5.199
+ },
+ {
+  "text": "knowledge of the implementation detail",
+  "start": 1069.36,
+  "duration": 4.64
+ },
+ {
+  "text": "of our generic list if tomorrow we",
+  "start": 1071.919,
+  "duration": 4.88
+ },
+ {
+  "text": "decide to replace this array with an",
+  "start": 1074.0,
+  "duration": 5.6
+ },
+ {
+  "text": "arraylist or a different data structure",
+  "start": 1076.799,
+  "duration": 5.201
+ },
+ {
+  "text": "this iterator is the only place where we",
+  "start": 1079.6,
+  "duration": 4.079
+ },
+ {
+  "text": "have to modify our code",
+  "start": 1082.0,
+  "duration": 2.559
+ },
+ {
+  "text": "now",
+  "start": 1083.679,
+  "duration": 2.721
+ },
+ {
+  "text": "back to our main class",
+  "start": 1084.559,
+  "duration": 4.721
+ },
+ {
+  "text": "let's add a couple of items in this list",
+  "start": 1086.4,
+  "duration": 4.24
+ },
+ {
+  "text": "let's add a",
+  "start": 1089.28,
+  "duration": 2.399
+ },
+ {
+  "text": "and then b",
+  "start": 1090.64,
+  "duration": 2.96
+ },
+ {
+  "text": "here we can iterate over this list using",
+  "start": 1091.679,
+  "duration": 4.161
+ },
+ {
+  "text": "a 4-h loop",
+  "start": 1093.6,
+  "duration": 3.28
+ },
+ {
+  "text": "take a look",
+  "start": 1095.84,
+  "duration": 3.839
+ },
+ {
+  "text": "we get a and b",
+  "start": 1096.88,
+  "duration": 3.919
+ },
+ {
+  "text": "next we're going to talk about the",
+  "start": 1099.679,
+  "duration": 4.681
+ },
+ {
+  "text": "collection interface",
+  "start": 1100.799,
+  "duration": 3.561
+ },
+ {
+  "text": "[Music]",
+  "start": 1105.52,
+  "duration": 5.279
+ },
+ {
+  "text": "the next interface we're going to talk",
+  "start": 1109.44,
+  "duration": 3.28
+ },
+ {
+  "text": "about is the collection interface which",
+  "start": 1110.799,
+  "duration": 4.321
+ },
+ {
+  "text": "represents an object that acts as a",
+  "start": 1112.72,
+  "duration": 4.88
+ },
+ {
+  "text": "collection or a container for other",
+  "start": 1115.12,
+  "duration": 4.64
+ },
+ {
+  "text": "objects what are the operations that we",
+  "start": 1117.6,
+  "duration": 4.0
+ },
+ {
+  "text": "need to work with the collection we",
+  "start": 1119.76,
+  "duration": 3.68
+ },
+ {
+  "text": "should be able to add an object to this",
+  "start": 1121.6,
+  "duration": 3.6
+ },
+ {
+  "text": "collection we should be able to remove",
+  "start": 1123.44,
+  "duration": 3.68
+ },
+ {
+  "text": "an existing object we should be able to",
+  "start": 1125.2,
+  "duration": 3.76
+ },
+ {
+  "text": "check for the existence of an object and",
+  "start": 1127.12,
+  "duration": 4.0
+ },
+ {
+  "text": "so on these are the operations that the",
+  "start": 1128.96,
+  "duration": 4.32
+ },
+ {
+  "text": "collection interface declares",
+  "start": 1131.12,
+  "duration": 3.679
+ },
+ {
+  "text": "here on the documentation you can see",
+  "start": 1133.28,
+  "duration": 3.759
+ },
+ {
+  "text": "that the collection interface is also a",
+  "start": 1134.799,
+  "duration": 4.321
+ },
+ {
+  "text": "generic interface because here we have a",
+  "start": 1137.039,
+  "duration": 4.561
+ },
+ {
+  "text": "generic type parameter but instead of t",
+  "start": 1139.12,
+  "duration": 5.12
+ },
+ {
+  "text": "we have e which is short for element",
+  "start": 1141.6,
+  "duration": 4.079
+ },
+ {
+  "text": "that is a common convention for",
+  "start": 1144.24,
+  "duration": 3.76
+ },
+ {
+  "text": "declaring interfaces or classes that",
+  "start": 1145.679,
+  "duration": 4.561
+ },
+ {
+  "text": "have a collection semantic because a",
+  "start": 1148.0,
+  "duration": 4.4
+ },
+ {
+  "text": "collection can have multiple elements",
+  "start": 1150.24,
+  "duration": 3.28
+ },
+ {
+  "text": "okay",
+  "start": 1152.4,
+  "duration": 3.2
+ },
+ {
+  "text": "now over here you can see that this",
+  "start": 1153.52,
+  "duration": 4.64
+ },
+ {
+  "text": "interface extends the iterable interface",
+  "start": 1155.6,
+  "duration": 5.28
+ },
+ {
+  "text": "so every collection is also iterable and",
+  "start": 1158.16,
+  "duration": 4.879
+ },
+ {
+  "text": "that means we can use a for each loop to",
+  "start": 1160.88,
+  "duration": 5.12
+ },
+ {
+  "text": "iterate over all collections in java",
+  "start": 1163.039,
+  "duration": 4.64
+ },
+ {
+  "text": "now over here you can see various",
+  "start": 1166.0,
+  "duration": 3.76
+ },
+ {
+  "text": "classes that implement this interface as",
+  "start": 1167.679,
+  "duration": 3.521
+ },
+ {
+  "text": "you can see there are over 20",
+  "start": 1169.76,
+  "duration": 3.6
+ },
+ {
+  "text": "implementations of this interface most",
+  "start": 1171.2,
+  "duration": 4.8
+ },
+ {
+  "text": "of the time like 90 of the time you only",
+  "start": 1173.36,
+  "duration": 5.12
+ },
+ {
+  "text": "need to use the arraylist class these",
+  "start": 1176.0,
+  "duration": 4.48
+ },
+ {
+  "text": "other implementations are for special",
+  "start": 1178.48,
+  "duration": 3.6
+ },
+ {
+  "text": "purposes and we're not going to cover",
+  "start": 1180.48,
+  "duration": 3.439
+ },
+ {
+  "text": "them in this course you can learn about",
+  "start": 1182.08,
+  "duration": 3.44
+ },
+ {
+  "text": "them on your own i just want to give you",
+  "start": 1183.919,
+  "duration": 4.0
+ },
+ {
+  "text": "a strong foundation",
+  "start": 1185.52,
+  "duration": 4.24
+ },
+ {
+  "text": "so back to our project i'm going to add",
+  "start": 1187.919,
+  "duration": 3.841
+ },
+ {
+  "text": "a new package",
+  "start": 1189.76,
+  "duration": 4.24
+ },
+ {
+  "text": "a new package called collections we're",
+  "start": 1191.76,
+  "duration": 3.68
+ },
+ {
+  "text": "going to write all the code in this",
+  "start": 1194.0,
+  "duration": 2.64
+ },
+ {
+  "text": "section",
+  "start": 1195.44,
+  "duration": 2.72
+ },
+ {
+  "text": "in this package",
+  "start": 1196.64,
+  "duration": 3.36
+ },
+ {
+  "text": "i'm going to add a new class",
+  "start": 1198.16,
+  "duration": 4.72
+ },
+ {
+  "text": "called collections demo",
+  "start": 1200.0,
+  "duration": 4.48
+ },
+ {
+  "text": "in this class we're going to have a",
+  "start": 1202.88,
+  "duration": 5.36
+ },
+ {
+  "text": "public static method called show",
+  "start": 1204.48,
+  "duration": 4.88
+ },
+ {
+  "text": "this is where i'm going to show you",
+  "start": 1208.24,
+  "duration": 2.88
+ },
+ {
+  "text": "various operations in the collection",
+  "start": 1209.36,
+  "duration": 3.84
+ },
+ {
+  "text": "interface if you download the source",
+  "start": 1211.12,
+  "duration": 3.76
+ },
+ {
+  "text": "code that i've included at the beginning",
+  "start": 1213.2,
+  "duration": 4.64
+ },
+ {
+  "text": "of this course you can see all examples",
+  "start": 1214.88,
+  "duration": 4.799
+ },
+ {
+  "text": "in this class but while i'm recording",
+  "start": 1217.84,
+  "duration": 3.6
+ },
+ {
+  "text": "this video i'm going to delete some of",
+  "start": 1219.679,
+  "duration": 3.841
+ },
+ {
+  "text": "these examples to keep the screen clean",
+  "start": 1221.44,
+  "duration": 3.599
+ },
+ {
+  "text": "and easy to read",
+  "start": 1223.52,
+  "duration": 3.039
+ },
+ {
+  "text": "now back in the main class we're going",
+  "start": 1225.039,
+  "duration": 3.601
+ },
+ {
+  "text": "to call",
+  "start": 1226.559,
+  "duration": 4.321
+ },
+ {
+  "text": "collectionsdemo",
+  "start": 1228.64,
+  "duration": 4.8
+ },
+ {
+  "text": "dot show",
+  "start": 1230.88,
+  "duration": 4.24
+ },
+ {
+  "text": "now here i'm going to declare a variable",
+  "start": 1233.44,
+  "duration": 5.52
+ },
+ {
+  "text": "of type collection of string",
+  "start": 1235.12,
+  "duration": 5.52
+ },
+ {
+  "text": "let's import this type",
+  "start": 1238.96,
+  "duration": 3.92
+ },
+ {
+  "text": "so that is an interface we call this",
+  "start": 1240.64,
+  "duration": 4.48
+ },
+ {
+  "text": "variable collection",
+  "start": 1242.88,
+  "duration": 3.84
+ },
+ {
+  "text": "now here we should set this to a new",
+  "start": 1245.12,
+  "duration": 5.039
+ },
+ {
+  "text": "instance of arraylist",
+  "start": 1246.72,
+  "duration": 5.04
+ },
+ {
+  "text": "because this is one of the classes that",
+  "start": 1250.159,
+  "duration": 3.841
+ },
+ {
+  "text": "implements this interface",
+  "start": 1251.76,
+  "duration": 3.52
+ },
+ {
+  "text": "now let's add a few items to this",
+  "start": 1254.0,
+  "duration": 4.0
+ },
+ {
+  "text": "collection so collection.add",
+  "start": 1255.28,
+  "duration": 5.2
+ },
+ {
+  "text": "we can add a string like a",
+  "start": 1258.0,
+  "duration": 3.679
+ },
+ {
+  "text": "then b",
+  "start": 1260.48,
+  "duration": 2.8
+ },
+ {
+  "text": "and then c",
+  "start": 1261.679,
+  "duration": 3.441
+ },
+ {
+  "text": "because this collection is iterable we",
+  "start": 1263.28,
+  "duration": 4.639
+ },
+ {
+  "text": "can use a forage loop here so for item",
+  "start": 1265.12,
+  "duration": 7.84
+ },
+ {
+  "text": "in collection we can print each item",
+  "start": 1267.919,
+  "duration": 5.041
+ },
+ {
+  "text": "so we get abc we can also print the",
+  "start": 1273.2,
+  "duration": 5.12
+ },
+ {
+  "text": "collection as a whole so print",
+  "start": 1276.08,
+  "duration": 4.8
+ },
+ {
+  "text": "collection",
+  "start": 1278.32,
+  "duration": 2.56
+ },
+ {
+  "text": "now what if you want to add multiple",
+  "start": 1281.919,
+  "duration": 3.441
+ },
+ {
+  "text": "items in one go instead of calling the",
+  "start": 1283.28,
+  "duration": 5.04
+ },
+ {
+  "text": "add method three times well here we have",
+  "start": 1285.36,
+  "duration": 5.92
+ },
+ {
+  "text": "another class called collections that is",
+  "start": 1288.32,
+  "duration": 4.8
+ },
+ {
+  "text": "a utility class declared in the",
+  "start": 1291.28,
+  "duration": 4.879
+ },
+ {
+  "text": "java.util package",
+  "start": 1293.12,
+  "duration": 5.6
+ },
+ {
+  "text": "this class has a method called add all",
+  "start": 1296.159,
+  "duration": 4.161
+ },
+ {
+  "text": "the first parameter of this method is",
+  "start": 1298.72,
+  "duration": 3.439
+ },
+ {
+  "text": "the collection that we want to modify so",
+  "start": 1300.32,
+  "duration": 4.16
+ },
+ {
+  "text": "we pass our collection over here now",
+  "start": 1302.159,
+  "duration": 4.081
+ },
+ {
+  "text": "look at the second argument",
+  "start": 1304.48,
+  "duration": 3.36
+ },
+ {
+  "text": "here we can see the list of parameters",
+  "start": 1306.24,
+  "duration": 5.28
+ },
+ {
+  "text": "by pressing command and p on mac or ctrl",
+  "start": 1307.84,
+  "duration": 5.839
+ },
+ {
+  "text": "p on windows if the shortcut doesn't",
+  "start": 1311.52,
+  "duration": 5.519
+ },
+ {
+  "text": "work for you you can find it under view",
+  "start": 1313.679,
+  "duration": 5.201
+ },
+ {
+  "text": "parameter info okay",
+  "start": 1317.039,
+  "duration": 4.241
+ },
+ {
+  "text": "so look at the second parameter a string",
+  "start": 1318.88,
+  "duration": 4.88
+ },
+ {
+  "text": "dot dot dot when you see dot dot dot",
+  "start": 1321.28,
+  "duration": 4.48
+ },
+ {
+  "text": "that means you can pass a variable",
+  "start": 1323.76,
+  "duration": 4.399
+ },
+ {
+  "text": "number of arguments you can pass zero or",
+  "start": 1325.76,
+  "duration": 4.96
+ },
+ {
+  "text": "more strings so",
+  "start": 1328.159,
+  "duration": 4.241
+ },
+ {
+  "text": "here we can pass a",
+  "start": 1330.72,
+  "duration": 2.88
+ },
+ {
+  "text": "and then b",
+  "start": 1332.4,
+  "duration": 2.48
+ },
+ {
+  "text": "and then c",
+  "start": 1333.6,
+  "duration": 2.8
+ },
+ {
+  "text": "so instead of calling the add method",
+  "start": 1334.88,
+  "duration": 3.84
+ },
+ {
+  "text": "three times we're passing multiple",
+  "start": 1336.4,
+  "duration": 4.08
+ },
+ {
+  "text": "arguments to this method",
+  "start": 1338.72,
+  "duration": 3.839
+ },
+ {
+  "text": "now if we run our program",
+  "start": 1340.48,
+  "duration": 4.88
+ },
+ {
+  "text": "we get the same result as before",
+  "start": 1342.559,
+  "duration": 4.721
+ },
+ {
+  "text": "another useful method is the size method",
+  "start": 1345.36,
+  "duration": 6.0
+ },
+ {
+  "text": "that returns the size of a collection",
+  "start": 1347.28,
+  "duration": 7.92
+ },
+ {
+  "text": "so here we have three items",
+  "start": 1351.36,
+  "duration": 5.6
+ },
+ {
+  "text": "we also have a method for removing an",
+  "start": 1355.2,
+  "duration": 4.76
+ },
+ {
+  "text": "object from a collection so we can call",
+  "start": 1356.96,
+  "duration": 5.839
+ },
+ {
+  "text": "collection.remove a",
+  "start": 1359.96,
+  "duration": 6.199
+ },
+ {
+  "text": "and then we can print the collection",
+  "start": 1362.799,
+  "duration": 3.36
+ },
+ {
+  "text": "so a is gone",
+  "start": 1367.039,
+  "duration": 5.441
+ },
+ {
+  "text": "we can also remove all items by calling",
+  "start": 1369.76,
+  "duration": 5.919
+ },
+ {
+  "text": "the clear method",
+  "start": 1372.48,
+  "duration": 5.76
+ },
+ {
+  "text": "now the collection is empty",
+  "start": 1375.679,
+  "duration": 4.961
+ },
+ {
+  "text": "we can verify that by calling the is",
+  "start": 1378.24,
+  "duration": 3.679
+ },
+ {
+  "text": "empty method",
+  "start": 1380.64,
+  "duration": 2.24
+ },
+ {
+  "text": "so",
+  "start": 1381.919,
+  "duration": 3.281
+ },
+ {
+  "text": "it returns true",
+  "start": 1382.88,
+  "duration": 3.76
+ },
+ {
+  "text": "if you want to check for the existence",
+  "start": 1385.2,
+  "duration": 3.76
+ },
+ {
+  "text": "of an item you can call",
+  "start": 1386.64,
+  "duration": 5.6
+ },
+ {
+  "text": "the contains method so we want to see if",
+  "start": 1388.96,
+  "duration": 6.4
+ },
+ {
+  "text": "this collection contains",
+  "start": 1392.24,
+  "duration": 5.76
+ },
+ {
+  "text": "an a so it contains a",
+  "start": 1395.36,
+  "duration": 5.48
+ },
+ {
+  "text": "and then we can print contains",
+  "start": 1398.0,
+  "duration": 6.32
+ },
+ {
+  "text": "a you get true",
+  "start": 1400.84,
+  "duration": 5.0
+ },
+ {
+  "text": "there are times you want to convert a",
+  "start": 1404.32,
+  "duration": 3.76
+ },
+ {
+  "text": "collection to a regular array",
+  "start": 1405.84,
+  "duration": 5.6
+ },
+ {
+  "text": "so here we call collection.2",
+  "start": 1408.08,
+  "duration": 4.479
+ },
+ {
+  "text": "array",
+  "start": 1411.44,
+  "duration": 3.359
+ },
+ {
+  "text": "as you can see this method has three",
+  "start": 1412.559,
+  "duration": 4.24
+ },
+ {
+  "text": "forms or three overloads",
+  "start": 1414.799,
+  "duration": 3.681
+ },
+ {
+  "text": "if we don't pass any arguments here this",
+  "start": 1416.799,
+  "duration": 4.801
+ },
+ {
+  "text": "will return an object array so",
+  "start": 1418.48,
+  "duration": 7.28
+ },
+ {
+  "text": "we can store it in an object array",
+  "start": 1421.6,
+  "duration": 5.84
+ },
+ {
+  "text": "so every item in this array is going to",
+  "start": 1425.76,
+  "duration": 4.24
+ },
+ {
+  "text": "be an instance of the object class that",
+  "start": 1427.44,
+  "duration": 3.52
+ },
+ {
+  "text": "means",
+  "start": 1430.0,
+  "duration": 4.159
+ },
+ {
+  "text": "if we get the first item and use the dot",
+  "start": 1430.96,
+  "duration": 5.199
+ },
+ {
+  "text": "operator we don't see any of the string",
+  "start": 1434.159,
+  "duration": 4.081
+ },
+ {
+  "text": "methods if that's what you need then you",
+  "start": 1436.159,
+  "duration": 3.601
+ },
+ {
+  "text": "need to convert this collection to a",
+  "start": 1438.24,
+  "duration": 4.16
+ },
+ {
+  "text": "string array instead of an object array",
+  "start": 1439.76,
+  "duration": 4.0
+ },
+ {
+  "text": "that's very easy",
+  "start": 1442.4,
+  "duration": 4.399
+ },
+ {
+  "text": "we call collection.2 array we're going",
+  "start": 1443.76,
+  "duration": 4.96
+ },
+ {
+  "text": "to use this form this overload that",
+  "start": 1446.799,
+  "duration": 5.601
+ },
+ {
+  "text": "takes a t array so",
+  "start": 1448.72,
+  "duration": 7.12
+ },
+ {
+  "text": "if we pass a new string array here now",
+  "start": 1452.4,
+  "duration": 4.72
+ },
+ {
+  "text": "how many items do we have in this",
+  "start": 1455.84,
+  "duration": 4.8
+ },
+ {
+  "text": "collection one two three so we pass a",
+  "start": 1457.12,
+  "duration": 5.52
+ },
+ {
+  "text": "string array over here",
+  "start": 1460.64,
+  "duration": 3.6
+ },
+ {
+  "text": "and this will return",
+  "start": 1462.64,
+  "duration": 2.96
+ },
+ {
+  "text": "a string",
+  "start": 1464.24,
+  "duration": 2.96
+ },
+ {
+  "text": "array",
+  "start": 1465.6,
+  "duration": 3.439
+ },
+ {
+  "text": "also we don't really have to specify the",
+  "start": 1467.2,
+  "duration": 4.719
+ },
+ {
+  "text": "size here we could simply pass zero and",
+  "start": 1469.039,
+  "duration": 4.721
+ },
+ {
+  "text": "that is a common convention because you",
+  "start": 1471.919,
+  "duration": 3.201
+ },
+ {
+  "text": "don't want to worry about counting the",
+  "start": 1473.76,
+  "duration": 3.36
+ },
+ {
+  "text": "number of items in your collection",
+  "start": 1475.12,
+  "duration": 4.159
+ },
+ {
+  "text": "you can simply pass an empty array and",
+  "start": 1477.12,
+  "duration": 4.08
+ },
+ {
+  "text": "this method would automatically create",
+  "start": 1479.279,
+  "duration": 4.721
+ },
+ {
+  "text": "an array with enough capacity to hold",
+  "start": 1481.2,
+  "duration": 6.16
+ },
+ {
+  "text": "all these items okay now",
+  "start": 1484.0,
+  "duration": 5.36
+ },
+ {
+  "text": "if we get the first item",
+  "start": 1487.36,
+  "duration": 4.64
+ },
+ {
+  "text": "we can access all the string methods for",
+  "start": 1489.36,
+  "duration": 4.24
+ },
+ {
+  "text": "example we can convert this string to",
+  "start": 1492.0,
+  "duration": 5.2
+ },
+ {
+  "text": "the lowercase or uppercase and so on",
+  "start": 1493.6,
+  "duration": 5.92
+ },
+ {
+  "text": "and by the way we can use var here just",
+  "start": 1497.2,
+  "duration": 3.52
+ },
+ {
+  "text": "as usual",
+  "start": 1499.52,
+  "duration": 3.12
+ },
+ {
+  "text": "now some people don't like var they",
+  "start": 1500.72,
+  "duration": 3.6
+ },
+ {
+  "text": "argue that we cannot see the type of",
+  "start": 1502.64,
+  "duration": 4.48
+ },
+ {
+  "text": "this object but that is not right so if",
+  "start": 1504.32,
+  "duration": 4.959
+ },
+ {
+  "text": "you put the carrot over here and then go",
+  "start": 1507.12,
+  "duration": 3.919
+ },
+ {
+  "text": "to view",
+  "start": 1509.279,
+  "duration": 5.28
+ },
+ {
+  "text": "quick documentation the shortcut is f1",
+  "start": 1511.039,
+  "duration": 5.201
+ },
+ {
+  "text": "you can easily see that this is an",
+  "start": 1514.559,
+  "duration": 4.081
+ },
+ {
+  "text": "object array or if you put the caret",
+  "start": 1516.24,
+  "duration": 5.679
+ },
+ {
+  "text": "over here and one more time press f1",
+  "start": 1518.64,
+  "duration": 5.279
+ },
+ {
+  "text": "we can see that this is a string array",
+  "start": 1521.919,
+  "duration": 4.24
+ },
+ {
+  "text": "so i personally prefer var because it",
+  "start": 1523.919,
+  "duration": 4.88
+ },
+ {
+  "text": "makes our code cleaner so this is how we",
+  "start": 1526.159,
+  "duration": 4.961
+ },
+ {
+  "text": "can use the two array methods",
+  "start": 1528.799,
+  "duration": 3.921
+ },
+ {
+  "text": "now there are times you want to compare",
+  "start": 1531.12,
+  "duration": 4.24
+ },
+ {
+  "text": "to collections for equality",
+  "start": 1532.72,
+  "duration": 4.16
+ },
+ {
+  "text": "so i'm going to create another",
+  "start": 1535.36,
+  "duration": 2.88
+ },
+ {
+  "text": "collection",
+  "start": 1536.88,
+  "duration": 3.6
+ },
+ {
+  "text": "of type string",
+  "start": 1538.24,
+  "duration": 5.039
+ },
+ {
+  "text": "let's call it other and set it to a new",
+  "start": 1540.48,
+  "duration": 5.36
+ },
+ {
+  "text": "arraylist",
+  "start": 1543.279,
+  "duration": 2.561
+ },
+ {
+  "text": "now what would happen if we use",
+  "start": 1545.919,
+  "duration": 3.441
+ },
+ {
+  "text": "var over here",
+  "start": 1547.919,
+  "duration": 3.201
+ },
+ {
+  "text": "then the type of this variable is going",
+  "start": 1549.36,
+  "duration": 3.84
+ },
+ {
+  "text": "to be the arraylist class not the",
+  "start": 1551.12,
+  "duration": 3.76
+ },
+ {
+  "text": "collection interface so it's going to",
+  "start": 1553.2,
+  "duration": 3.359
+ },
+ {
+  "text": "include the additional methods that are",
+  "start": 1554.88,
+  "duration": 4.159
+ },
+ {
+  "text": "declared in the arraylist class",
+  "start": 1556.559,
+  "duration": 4.401
+ },
+ {
+  "text": "now as i explained in the second part of",
+  "start": 1559.039,
+  "duration": 3.76
+ },
+ {
+  "text": "this series we should program against",
+  "start": 1560.96,
+  "duration": 3.52
+ },
+ {
+  "text": "interfaces this will make our",
+  "start": 1562.799,
+  "duration": 3.921
+ },
+ {
+  "text": "applications more flexible and loosely",
+  "start": 1564.48,
+  "duration": 4.799
+ },
+ {
+  "text": "coupled so i'm going to revert this back",
+  "start": 1566.72,
+  "duration": 5.199
+ },
+ {
+  "text": "to collection of string",
+  "start": 1569.279,
+  "duration": 4.961
+ },
+ {
+  "text": "now i want to add every object that we",
+  "start": 1571.919,
+  "duration": 4.081
+ },
+ {
+  "text": "have in this collection",
+  "start": 1574.24,
+  "duration": 3.919
+ },
+ {
+  "text": "in our second collection so",
+  "start": 1576.0,
+  "duration": 6.4
+ },
+ {
+  "text": "we type other that add all",
+  "start": 1578.159,
+  "duration": 4.241
+ },
+ {
+  "text": "now look at the type of this parameter",
+  "start": 1582.48,
+  "duration": 5.04
+ },
+ {
+  "text": "it's collection of unknown extends",
+  "start": 1584.48,
+  "duration": 5.679
+ },
+ {
+  "text": "string so we have a wildcard again that",
+  "start": 1587.52,
+  "duration": 5.2
+ },
+ {
+  "text": "means we can pass a collection of string",
+  "start": 1590.159,
+  "duration": 4.801
+ },
+ {
+  "text": "or any type that extends the collection",
+  "start": 1592.72,
+  "duration": 3.36
+ },
+ {
+  "text": "of string",
+  "start": 1594.96,
+  "duration": 1.92
+ },
+ {
+  "text": "so",
+  "start": 1596.08,
+  "duration": 4.0
+ },
+ {
+  "text": "i'm going to pass our first collection",
+  "start": 1596.88,
+  "duration": 5.12
+ },
+ {
+  "text": "now you want to check to see if these",
+  "start": 1600.08,
+  "duration": 3.839
+ },
+ {
+  "text": "two collections are equal",
+  "start": 1602.0,
+  "duration": 3.2
+ },
+ {
+  "text": "so i'm going to do a print statement",
+  "start": 1603.919,
+  "duration": 2.481
+ },
+ {
+  "text": "here",
+  "start": 1605.2,
+  "duration": 2.88
+ },
+ {
+  "text": "what do you think is the result of this",
+  "start": 1606.4,
+  "duration": 4.879
+ },
+ {
+  "text": "expression collection equals other",
+  "start": 1608.08,
+  "duration": 5.199
+ },
+ {
+  "text": "are we going to get true or false",
+  "start": 1611.279,
+  "duration": 3.921
+ },
+ {
+  "text": "we're going to get false because these",
+  "start": 1613.279,
+  "duration": 4.721
+ },
+ {
+  "text": "are two different objects in memory look",
+  "start": 1615.2,
+  "duration": 3.92
+ },
+ {
+  "text": "here we have",
+  "start": 1618.0,
+  "duration": 3.44
+ },
+ {
+  "text": "two new operations",
+  "start": 1619.12,
+  "duration": 3.52
+ },
+ {
+  "text": "so these are going to be different",
+  "start": 1621.44,
+  "duration": 3.52
+ },
+ {
+  "text": "objects in memory and this equality",
+  "start": 1622.64,
+  "duration": 4.8
+ },
+ {
+  "text": "operator compares these objects by their",
+  "start": 1624.96,
+  "duration": 5.599
+ },
+ {
+  "text": "references or their addresses in memory",
+  "start": 1627.44,
+  "duration": 4.56
+ },
+ {
+  "text": "now if you want to check to see if two",
+  "start": 1630.559,
+  "duration": 3.841
+ },
+ {
+  "text": "collections have the exact same content",
+  "start": 1632.0,
+  "duration": 4.799
+ },
+ {
+  "text": "you should use the equals method so",
+  "start": 1634.4,
+  "duration": 3.36
+ },
+ {
+  "text": "print",
+  "start": 1636.799,
+  "duration": 2.081
+ },
+ {
+  "text": "collection",
+  "start": 1637.76,
+  "duration": 3.519
+ },
+ {
+  "text": "equals other",
+  "start": 1638.88,
+  "duration": 4.72
+ },
+ {
+  "text": "take a look",
+  "start": 1641.279,
+  "duration": 4.161
+ },
+ {
+  "text": "so we get false as a result of",
+  "start": 1643.6,
+  "duration": 4.0
+ },
+ {
+  "text": "evaluating this expression because these",
+  "start": 1645.44,
+  "duration": 4.16
+ },
+ {
+  "text": "are two different objects in memory but",
+  "start": 1647.6,
+  "duration": 3.679
+ },
+ {
+  "text": "we get true because these two",
+  "start": 1649.6,
+  "duration": 6.24
+ },
+ {
+  "text": "collections have the exact same content",
+  "start": 1651.279,
+  "duration": 4.561
+ },
+ {
+  "text": "so this was all about the collection",
+  "start": 1656.24,
+  "duration": 3.679
+ },
+ {
+  "text": "interface once again don't worry about",
+  "start": 1658.0,
+  "duration": 3.84
+ },
+ {
+  "text": "memorizing any of these all you need to",
+  "start": 1659.919,
+  "duration": 4.081
+ },
+ {
+  "text": "take away from this video is the kind of",
+  "start": 1661.84,
+  "duration": 4.16
+ },
+ {
+  "text": "operations that are provided by the",
+  "start": 1664.0,
+  "duration": 3.84
+ },
+ {
+  "text": "collection interface we can add an",
+  "start": 1666.0,
+  "duration": 3.919
+ },
+ {
+  "text": "object we can remove an object we can",
+  "start": 1667.84,
+  "duration": 3.92
+ },
+ {
+  "text": "check to see if an object exists and so",
+  "start": 1669.919,
+  "duration": 3.76
+ },
+ {
+  "text": "on don't worry about memorizing you can",
+  "start": 1671.76,
+  "duration": 3.6
+ },
+ {
+  "text": "always look at these operations on the",
+  "start": 1673.679,
+  "duration": 3.12
+ },
+ {
+  "text": "documentation",
+  "start": 1675.36,
+  "duration": 2.88
+ },
+ {
+  "text": "next we're going to look at the list",
+  "start": 1676.799,
+  "duration": 4.441
+ },
+ {
+  "text": "interface",
+  "start": 1678.24,
+  "duration": 3.0
+ },
+ {
+  "text": "[Music]",
+  "start": 1682.05,
+  "duration": 5.869
+ },
+ {
+  "text": "the list interface represents an ordered",
+  "start": 1686.0,
+  "duration": 4.72
+ },
+ {
+  "text": "collection also called a sequence so",
+  "start": 1687.919,
+  "duration": 5.041
+ },
+ {
+  "text": "with lists we can access objects by",
+  "start": 1690.72,
+  "duration": 3.439
+ },
+ {
+  "text": "their index",
+  "start": 1692.96,
+  "duration": 2.88
+ },
+ {
+  "text": "in collections we don't care about the",
+  "start": 1694.159,
+  "duration": 3.841
+ },
+ {
+  "text": "index of objects we just care about",
+  "start": 1695.84,
+  "duration": 3.76
+ },
+ {
+  "text": "adding or removing them from a",
+  "start": 1698.0,
+  "duration": 2.559
+ },
+ {
+  "text": "collection",
+  "start": 1699.6,
+  "duration": 2.72
+ },
+ {
+  "text": "so in your applications if you want to",
+  "start": 1700.559,
+  "duration": 3.6
+ },
+ {
+  "text": "work with an ordered collection if you",
+  "start": 1702.32,
+  "duration": 4.079
+ },
+ {
+  "text": "care about the index of objects on a",
+  "start": 1704.159,
+  "duration": 4.681
+ },
+ {
+  "text": "collection you should use the list",
+  "start": 1706.399,
+  "duration": 5.28
+ },
+ {
+  "text": "interface so let's declare a variable of",
+  "start": 1708.84,
+  "duration": 5.0
+ },
+ {
+  "text": "type list of string",
+  "start": 1711.679,
+  "duration": 4.0
+ },
+ {
+  "text": "we're going to import this",
+  "start": 1713.84,
+  "duration": 3.52
+ },
+ {
+  "text": "and set it to a new",
+  "start": 1715.679,
+  "duration": 3.281
+ },
+ {
+  "text": "array list",
+  "start": 1717.36,
+  "duration": 3.439
+ },
+ {
+  "text": "now because the list interface extends",
+  "start": 1718.96,
+  "duration": 3.92
+ },
+ {
+  "text": "the collection interface here we have",
+  "start": 1720.799,
+  "duration": 3.921
+ },
+ {
+  "text": "all the methods you learned about in the",
+  "start": 1722.88,
+  "duration": 5.279
+ },
+ {
+  "text": "last video so we can call list.add",
+  "start": 1724.72,
+  "duration": 5.12
+ },
+ {
+  "text": "to add a few items",
+  "start": 1728.159,
+  "duration": 4.0
+ },
+ {
+  "text": "a b and c",
+  "start": 1729.84,
+  "duration": 5.36
+ },
+ {
+  "text": "but we also have an overload of the ad",
+  "start": 1732.159,
+  "duration": 4.801
+ },
+ {
+  "text": "that takes an integer",
+  "start": 1735.2,
+  "duration": 3.28
+ },
+ {
+  "text": "so if you want to insert",
+  "start": 1736.96,
+  "duration": 3.36
+ },
+ {
+  "text": "a value or an object at a particular",
+  "start": 1738.48,
+  "duration": 4.319
+ },
+ {
+  "text": "index we use this overload let's say i",
+  "start": 1740.32,
+  "duration": 3.839
+ },
+ {
+  "text": "want to add",
+  "start": 1742.799,
+  "duration": 4.0
+ },
+ {
+  "text": "an exclamation mark at the beginning so",
+  "start": 1744.159,
+  "duration": 5.12
+ },
+ {
+  "text": "you pass zero as the index of the first",
+  "start": 1746.799,
+  "duration": 7.041
+ },
+ {
+  "text": "item now we can print the list",
+  "start": 1749.279,
+  "duration": 4.561
+ },
+ {
+  "text": "and here's the result we couldn't do",
+  "start": 1754.559,
+  "duration": 3.761
+ },
+ {
+  "text": "this with the collection interface",
+  "start": 1756.72,
+  "duration": 3.36
+ },
+ {
+  "text": "because collections don't support",
+  "start": 1758.32,
+  "duration": 3.76
+ },
+ {
+  "text": "indexing",
+  "start": 1760.08,
+  "duration": 3.839
+ },
+ {
+  "text": "now we can also add multiple items in",
+  "start": 1762.08,
+  "duration": 2.88
+ },
+ {
+  "text": "one go",
+  "start": 1763.919,
+  "duration": 1.841
+ },
+ {
+  "text": "so",
+  "start": 1764.96,
+  "duration": 3.599
+ },
+ {
+  "text": "here we call collections",
+  "start": 1765.76,
+  "duration": 4.399
+ },
+ {
+  "text": "that add all",
+  "start": 1768.559,
+  "duration": 3.441
+ },
+ {
+  "text": "now look at the first parameter it's a",
+  "start": 1770.159,
+  "duration": 4.161
+ },
+ {
+  "text": "collection so because every list is a",
+  "start": 1772.0,
+  "duration": 3.679
+ },
+ {
+  "text": "collection",
+  "start": 1774.32,
+  "duration": 4.079
+ },
+ {
+  "text": "here we can pass our list object",
+  "start": 1775.679,
+  "duration": 7.6
+ },
+ {
+  "text": "along with a few values like a b and c",
+  "start": 1778.399,
+  "duration": 6.64
+ },
+ {
+  "text": "now here we can get an object by its",
+  "start": 1783.279,
+  "duration": 2.721
+ },
+ {
+  "text": "index",
+  "start": 1785.039,
+  "duration": 2.88
+ },
+ {
+  "text": "using the get method",
+  "start": 1786.0,
+  "duration": 3.6
+ },
+ {
+  "text": "so we can get the first item and print",
+  "start": 1787.919,
+  "duration": 2.48
+ },
+ {
+  "text": "it",
+  "start": 1789.6,
+  "duration": 2.48
+ },
+ {
+  "text": "and we get a",
+  "start": 1790.399,
+  "duration": 3.441
+ },
+ {
+  "text": "we also have a method for replacing an",
+  "start": 1792.08,
+  "duration": 3.839
+ },
+ {
+  "text": "object at the given index",
+  "start": 1793.84,
+  "duration": 4.319
+ },
+ {
+  "text": "so list.set",
+  "start": 1795.919,
+  "duration": 4.721
+ },
+ {
+  "text": "let's set the first object to",
+  "start": 1798.159,
+  "duration": 4.161
+ },
+ {
+  "text": "a plus",
+  "start": 1800.64,
+  "duration": 5.6
+ },
+ {
+  "text": "now we print plain turn list",
+  "start": 1802.32,
+  "duration": 3.92
+ },
+ {
+  "text": "and here's the result",
+  "start": 1806.96,
+  "duration": 3.439
+ },
+ {
+  "text": "we can also remove an object by its",
+  "start": 1808.72,
+  "duration": 2.88
+ },
+ {
+  "text": "index",
+  "start": 1810.399,
+  "duration": 2.28
+ },
+ {
+  "text": "here we call",
+  "start": 1811.6,
+  "duration": 3.6
+ },
+ {
+  "text": "list.remove zero",
+  "start": 1812.679,
+  "duration": 4.041
+ },
+ {
+  "text": "again we didn't have this method in the",
+  "start": 1815.2,
+  "duration": 3.44
+ },
+ {
+  "text": "collection interface because collections",
+  "start": 1816.72,
+  "duration": 3.76
+ },
+ {
+  "text": "don't support indexing",
+  "start": 1818.64,
+  "duration": 4.159
+ },
+ {
+  "text": "now take a look",
+  "start": 1820.48,
+  "duration": 6.48
+ },
+ {
+  "text": "a is gone and we only have b and c",
+  "start": 1822.799,
+  "duration": 4.161
+ },
+ {
+  "text": "another useful method is the index of",
+  "start": 1827.52,
+  "duration": 5.2
+ },
+ {
+  "text": "method so we can call the index of",
+  "start": 1830.0,
+  "duration": 4.48
+ },
+ {
+  "text": "method and pass a",
+  "start": 1832.72,
+  "duration": 3.839
+ },
+ {
+  "text": "and this will return the index of the",
+  "start": 1834.48,
+  "duration": 4.0
+ },
+ {
+  "text": "first occurrence of a",
+  "start": 1836.559,
+  "duration": 5.281
+ },
+ {
+  "text": "in this case it's going to be 0.",
+  "start": 1838.48,
+  "duration": 5.6
+ },
+ {
+  "text": "now if we search for a value or an",
+  "start": 1841.84,
+  "duration": 4.4
+ },
+ {
+  "text": "object that doesn't exist here",
+  "start": 1844.08,
+  "duration": 4.719
+ },
+ {
+  "text": "you're going to get negative 1.",
+  "start": 1846.24,
+  "duration": 5.28
+ },
+ {
+  "text": "there you go",
+  "start": 1848.799,
+  "duration": 6.48
+ },
+ {
+  "text": "another useful method is last index of",
+  "start": 1851.52,
+  "duration": 5.6
+ },
+ {
+  "text": "and this will return the index of the",
+  "start": 1855.279,
+  "duration": 4.161
+ },
+ {
+  "text": "last occurrence of this object so if we",
+  "start": 1857.12,
+  "duration": 5.279
+ },
+ {
+  "text": "add another a here",
+  "start": 1859.44,
+  "duration": 4.8
+ },
+ {
+  "text": "the index of the second a is going to be",
+  "start": 1862.399,
+  "duration": 2.801
+ },
+ {
+  "text": "three",
+  "start": 1864.24,
+  "duration": 3.2
+ },
+ {
+  "text": "so",
+  "start": 1865.2,
+  "duration": 2.24
+ },
+ {
+  "text": "there you go",
+  "start": 1868.08,
+  "duration": 2.56
+ },
+ {
+  "text": "now i'm going to remove this",
+  "start": 1871.039,
+  "duration": 4.48
+ },
+ {
+  "text": "another useful method is the sublist",
+  "start": 1873.12,
+  "duration": 3.919
+ },
+ {
+  "text": "method so",
+  "start": 1875.519,
+  "duration": 4.721
+ },
+ {
+  "text": "we can call list.sublist",
+  "start": 1877.039,
+  "duration": 6.401
+ },
+ {
+  "text": "here we pass two indexes from and two",
+  "start": 1880.24,
+  "duration": 6.159
+ },
+ {
+  "text": "from is inclusive but two is exclusive",
+  "start": 1883.44,
+  "duration": 5.68
+ },
+ {
+  "text": "so we can start from index zero and get",
+  "start": 1886.399,
+  "duration": 5.201
+ },
+ {
+  "text": "all the items up to index two",
+  "start": 1889.12,
+  "duration": 4.399
+ },
+ {
+  "text": "and this will return the objects at",
+  "start": 1891.6,
+  "duration": 6.079
+ },
+ {
+  "text": "index zero and one take a look",
+  "start": 1893.519,
+  "duration": 4.16
+ },
+ {
+  "text": "there you go",
+  "start": 1898.32,
+  "duration": 2.959
+ },
+ {
+  "text": "just realize that the original list is",
+  "start": 1899.36,
+  "duration": 4.72
+ },
+ {
+  "text": "not affected because this method returns",
+  "start": 1901.279,
+  "duration": 5.52
+ },
+ {
+  "text": "a new list okay",
+  "start": 1904.08,
+  "duration": 4.88
+ },
+ {
+  "text": "so this is all about the list interface",
+  "start": 1906.799,
+  "duration": 3.681
+ },
+ {
+  "text": "next we're going to talk about sorting",
+  "start": 1908.96,
+  "duration": 3.92
+ },
+ {
+  "text": "data",
+  "start": 1910.48,
+  "duration": 2.4
+ },
+ {
+  "text": "thank you so much for watching this",
+  "start": 1913.6,
+  "duration": 4.16
+ },
+ {
+  "text": "video as i said this video is part of my",
+  "start": 1915.12,
+  "duration": 4.48
+ },
+ {
+  "text": "ultimate java mastery course that",
+  "start": 1917.76,
+  "duration": 3.36
+ },
+ {
+  "text": "teaches you everything you need to know",
+  "start": 1919.6,
+  "duration": 3.52
+ },
+ {
+  "text": "about java from the basics to more",
+  "start": 1921.12,
+  "duration": 3.76
+ },
+ {
+  "text": "advanced concepts so if you want to",
+  "start": 1923.12,
+  "duration": 3.52
+ },
+ {
+  "text": "learn more i highly encourage you to",
+  "start": 1924.88,
+  "duration": 4.0
+ },
+ {
+  "text": "take a full course it's much faster than",
+  "start": 1926.64,
+  "duration": 4.48
+ },
+ {
+  "text": "jumping from one tutorial to another if",
+  "start": 1928.88,
+  "duration": 4.0
+ },
+ {
+  "text": "you're interested the link is below this",
+  "start": 1931.12,
+  "duration": 6.6
+ },
+ {
+  "text": "video thank you and have a great day",
+  "start": 1932.88,
+  "duration": 4.84
+ },
+ {
+  "text": "[Music]",
+  "start": 1939.23,
+  "duration": 4.049
+ }
+]

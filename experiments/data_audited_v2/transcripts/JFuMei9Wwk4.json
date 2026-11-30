@@ -1,0 +1,2147 @@
+[
+ {
+  "text": "in this video you're going to learn",
+  "start": 1.04,
+  "duration": 3.04
+ },
+ {
+  "text": "everything you need to know about java",
+  "start": 2.639,
+  "duration": 4.081
+ },
+ {
+  "text": "interfaces so by the end of this video",
+  "start": 4.08,
+  "duration": 4.32
+ },
+ {
+  "text": "you'll be able to write java code with",
+  "start": 6.72,
+  "duration": 2.879
+ },
+ {
+  "text": "confidence",
+  "start": 8.4,
+  "duration": 3.359
+ },
+ {
+  "text": "hi i'm mash hamadani and i've taught",
+  "start": 9.599,
+  "duration": 3.92
+ },
+ {
+  "text": "millions of people how to code through",
+  "start": 11.759,
+  "duration": 3.801
+ },
+ {
+  "text": "this channel and my online school",
+  "start": 13.519,
+  "duration": 4.561
+ },
+ {
+  "text": "codewoodmash.com this video is part of",
+  "start": 15.56,
+  "duration": 5.0
+ },
+ {
+  "text": "my ultimate java mastery course so once",
+  "start": 18.08,
+  "duration": 4.08
+ },
+ {
+  "text": "you finish this video if you want to",
+  "start": 20.56,
+  "duration": 3.04
+ },
+ {
+  "text": "learn more you may want to look at the",
+  "start": 22.16,
+  "duration": 3.76
+ },
+ {
+  "text": "complete course now let's jump in and",
+  "start": 23.6,
+  "duration": 5.56
+ },
+ {
+  "text": "get started",
+  "start": 25.92,
+  "duration": 3.24
+ },
+ {
+  "text": "let's start this section by defining",
+  "start": 32.239,
+  "duration": 4.0
+ },
+ {
+  "text": "functional interfaces a functional",
+  "start": 33.84,
+  "duration": 4.719
+ },
+ {
+  "text": "interface is an interface with only a",
+  "start": 36.239,
+  "duration": 4.881
+ },
+ {
+  "text": "single abstract method so earlier we",
+  "start": 38.559,
+  "duration": 4.881
+ },
+ {
+  "text": "talked about the comparable interface",
+  "start": 41.12,
+  "duration": 4.8
+ },
+ {
+  "text": "this interface has a single abstract",
+  "start": 43.44,
+  "duration": 3.76
+ },
+ {
+  "text": "method called",
+  "start": 45.92,
+  "duration": 3.52
+ },
+ {
+  "text": "compare2 so this is a functional",
+  "start": 47.2,
+  "duration": 4.4
+ },
+ {
+  "text": "interface we also talked about the",
+  "start": 49.44,
+  "duration": 3.92
+ },
+ {
+  "text": "comparator interface that is a",
+  "start": 51.6,
+  "duration": 3.52
+ },
+ {
+  "text": "functional interface as well",
+  "start": 53.36,
+  "duration": 3.44
+ },
+ {
+  "text": "now in this video i'm going to create a",
+  "start": 55.12,
+  "duration": 3.68
+ },
+ {
+  "text": "functional interface from scratch we're",
+  "start": 56.8,
+  "duration": 3.439
+ },
+ {
+  "text": "going to use this functional interface",
+  "start": 58.8,
+  "duration": 3.12
+ },
+ {
+  "text": "throughout this section",
+  "start": 60.239,
+  "duration": 2.401
+ },
+ {
+  "text": "so",
+  "start": 61.92,
+  "duration": 3.44
+ },
+ {
+  "text": "in this package lambdas i'm going to add",
+  "start": 62.64,
+  "duration": 4.08
+ },
+ {
+  "text": "a new class",
+  "start": 65.36,
+  "duration": 3.439
+ },
+ {
+  "text": "let's call this printer",
+  "start": 66.72,
+  "duration": 6.84
+ },
+ {
+  "text": "and change the kind to interface",
+  "start": 68.799,
+  "duration": 4.761
+ },
+ {
+  "text": "so this is the interface of a printer in",
+  "start": 74.159,
+  "duration": 4.161
+ },
+ {
+  "text": "one implementation we may want to print",
+  "start": 76.56,
+  "duration": 3.599
+ },
+ {
+  "text": "on the terminal in another",
+  "start": 78.32,
+  "duration": 4.08
+ },
+ {
+  "text": "implementation we may want to talk to an",
+  "start": 80.159,
+  "duration": 4.081
+ },
+ {
+  "text": "actual printer so we could have",
+  "start": 82.4,
+  "duration": 3.6
+ },
+ {
+  "text": "different implementations of this",
+  "start": 84.24,
+  "duration": 2.8
+ },
+ {
+  "text": "interface",
+  "start": 86.0,
+  "duration": 3.36
+ },
+ {
+  "text": "now what operations do we need here we",
+  "start": 87.04,
+  "duration": 4.48
+ },
+ {
+  "text": "need a single method for printing a",
+  "start": 89.36,
+  "duration": 3.68
+ },
+ {
+  "text": "message so",
+  "start": 91.52,
+  "duration": 3.76
+ },
+ {
+  "text": "void print",
+  "start": 93.04,
+  "duration": 3.84
+ },
+ {
+  "text": "message",
+  "start": 95.28,
+  "duration": 4.08
+ },
+ {
+  "text": "now we have an interface with a single",
+  "start": 96.88,
+  "duration": 4.64
+ },
+ {
+  "text": "abstract method so this is a functional",
+  "start": 99.36,
+  "duration": 3.119
+ },
+ {
+  "text": "interface",
+  "start": 101.52,
+  "duration": 2.879
+ },
+ {
+  "text": "now in the second part of this series i",
+  "start": 102.479,
+  "duration": 4.0
+ },
+ {
+  "text": "told you that in the recent years java",
+  "start": 104.399,
+  "duration": 3.921
+ },
+ {
+  "text": "introduced the concept of default",
+  "start": 106.479,
+  "duration": 4.161
+ },
+ {
+  "text": "methods in interfaces these default",
+  "start": 108.32,
+  "duration": 4.799
+ },
+ {
+  "text": "methods can have implementation so we",
+  "start": 110.64,
+  "duration": 4.96
+ },
+ {
+  "text": "can have a default method like this",
+  "start": 113.119,
+  "duration": 5.441
+ },
+ {
+  "text": "default void print twice which takes a",
+  "start": 115.6,
+  "duration": 4.64
+ },
+ {
+  "text": "message and",
+  "start": 118.56,
+  "duration": 3.04
+ },
+ {
+  "text": "prints it",
+  "start": 120.24,
+  "duration": 2.64
+ },
+ {
+  "text": "twice",
+  "start": 121.6,
+  "duration": 2.64
+ },
+ {
+  "text": "so we can have code we can have",
+  "start": 122.88,
+  "duration": 4.0
+ },
+ {
+  "text": "implementation in an interface i told",
+  "start": 124.24,
+  "duration": 4.96
+ },
+ {
+  "text": "you that in my opinion this is a bad",
+  "start": 126.88,
+  "duration": 4.56
+ },
+ {
+  "text": "approach that the java team has taken",
+  "start": 129.2,
+  "duration": 3.92
+ },
+ {
+  "text": "because interfaces should not have",
+  "start": 131.44,
+  "duration": 3.76
+ },
+ {
+  "text": "implementation they should only be used",
+  "start": 133.12,
+  "duration": 4.72
+ },
+ {
+  "text": "as contracts but that aside what i want",
+  "start": 135.2,
+  "duration": 4.56
+ },
+ {
+  "text": "to point out here is that this interface",
+  "start": 137.84,
+  "duration": 4.399
+ },
+ {
+  "text": "has two methods one of them is a default",
+  "start": 139.76,
+  "duration": 4.72
+ },
+ {
+  "text": "method with implementation the other is",
+  "start": 142.239,
+  "duration": 4.64
+ },
+ {
+  "text": "an abstract method this interface is",
+  "start": 144.48,
+  "duration": 4.72
+ },
+ {
+  "text": "still a functional interface because it",
+  "start": 146.879,
+  "duration": 4.961
+ },
+ {
+  "text": "has a single abstract method so it",
+  "start": 149.2,
+  "duration": 4.72
+ },
+ {
+  "text": "doesn't matter if we have many default",
+  "start": 151.84,
+  "duration": 4.399
+ },
+ {
+  "text": "or even static methods in our interfaces",
+  "start": 153.92,
+  "duration": 4.319
+ },
+ {
+  "text": "as long as we have a single abstract",
+  "start": 156.239,
+  "duration": 4.321
+ },
+ {
+  "text": "method we refer to that interface as a",
+  "start": 158.239,
+  "duration": 3.761
+ },
+ {
+  "text": "functional interface",
+  "start": 160.56,
+  "duration": 4.08
+ },
+ {
+  "text": "now let me delete this ugly default",
+  "start": 162.0,
+  "duration": 3.92
+ },
+ {
+  "text": "method",
+  "start": 164.64,
+  "duration": 2.319
+ },
+ {
+  "text": "all right",
+  "start": 165.92,
+  "duration": 2.959
+ },
+ {
+  "text": "so let's go ahead and implement this",
+  "start": 166.959,
+  "duration": 4.081
+ },
+ {
+  "text": "interface in a class",
+  "start": 168.879,
+  "duration": 4.801
+ },
+ {
+  "text": "i'm going to add a new class",
+  "start": 171.04,
+  "duration": 6.559
+ },
+ {
+  "text": "called console printer",
+  "start": 173.68,
+  "duration": 5.199
+ },
+ {
+  "text": "in this implementation we're going to",
+  "start": 177.599,
+  "duration": 4.161
+ },
+ {
+  "text": "print on the console or terminal so",
+  "start": 178.879,
+  "duration": 5.041
+ },
+ {
+  "text": "let's have this class implement the",
+  "start": 181.76,
+  "duration": 5.04
+ },
+ {
+  "text": "printer interface",
+  "start": 183.92,
+  "duration": 2.88
+ },
+ {
+  "text": "here we're going to add a print",
+  "start": 187.36,
+  "duration": 3.76
+ },
+ {
+  "text": "statement and print this message",
+  "start": 188.48,
+  "duration": 4.56
+ },
+ {
+  "text": "pretty straightforward right",
+  "start": 191.12,
+  "duration": 4.72
+ },
+ {
+  "text": "now back to our demo class",
+  "start": 193.04,
+  "duration": 4.24
+ },
+ {
+  "text": "here i'm going to create",
+  "start": 195.84,
+  "duration": 3.28
+ },
+ {
+  "text": "a static method",
+  "start": 197.28,
+  "duration": 4.319
+ },
+ {
+  "text": "public static i'm using static so i can",
+  "start": 199.12,
+  "duration": 4.479
+ },
+ {
+  "text": "easily call it from this other static",
+  "start": 201.599,
+  "duration": 4.481
+ },
+ {
+  "text": "method it doesn't have to be static so",
+  "start": 203.599,
+  "duration": 5.841
+ },
+ {
+  "text": "public static void grid",
+  "start": 206.08,
+  "duration": 5.68
+ },
+ {
+  "text": "this method needs a printer so here",
+  "start": 209.44,
+  "duration": 3.76
+ },
+ {
+  "text": "we're going to talk to the printer",
+  "start": 211.76,
+  "duration": 2.96
+ },
+ {
+  "text": "interface we don't care about the",
+  "start": 213.2,
+  "duration": 3.44
+ },
+ {
+  "text": "implementation we are programming to an",
+  "start": 214.72,
+  "duration": 5.2
+ },
+ {
+  "text": "interface okay so printer",
+  "start": 216.64,
+  "duration": 5.12
+ },
+ {
+  "text": "then we call printer",
+  "start": 219.92,
+  "duration": 3.599
+ },
+ {
+  "text": "dot print",
+  "start": 221.76,
+  "duration": 5.199
+ },
+ {
+  "text": "and here we can say hello world now in",
+  "start": 223.519,
+  "duration": 5.44
+ },
+ {
+  "text": "our show method i'm going to call",
+  "start": 226.959,
+  "duration": 3.521
+ },
+ {
+  "text": "the greet method",
+  "start": 228.959,
+  "duration": 3.2
+ },
+ {
+  "text": "here we need to pass an object that",
+  "start": 230.48,
+  "duration": 3.679
+ },
+ {
+  "text": "implements the printer interface so we",
+  "start": 232.159,
+  "duration": 5.841
+ },
+ {
+  "text": "can use our console printer object",
+  "start": 234.159,
+  "duration": 6.64
+ },
+ {
+  "text": "now when we run this program",
+  "start": 238.0,
+  "duration": 4.56
+ },
+ {
+  "text": "we see the hello world message so pretty",
+  "start": 240.799,
+  "duration": 3.841
+ },
+ {
+  "text": "straightforward now sometimes we don't",
+  "start": 242.56,
+  "duration": 4.16
+ },
+ {
+  "text": "want to explicitly create a class to",
+  "start": 244.64,
+  "duration": 3.679
+ },
+ {
+  "text": "implement an interface because this",
+  "start": 246.72,
+  "duration": 3.92
+ },
+ {
+  "text": "requires writing a bit of code sometimes",
+  "start": 248.319,
+  "duration": 4.56
+ },
+ {
+  "text": "we may not want to reuse this class",
+  "start": 250.64,
+  "duration": 3.76
+ },
+ {
+  "text": "in the next video i'm going to show you",
+  "start": 252.879,
+  "duration": 3.92
+ },
+ {
+  "text": "how to use anonymous inner classes for",
+  "start": 254.4,
+  "duration": 5.04
+ },
+ {
+  "text": "this purpose",
+  "start": 256.799,
+  "duration": 2.641
+ },
+ {
+  "text": "[Music]",
+  "start": 260.92,
+  "duration": 6.12
+ },
+ {
+  "text": "so in the last video we passed a new",
+  "start": 264.88,
+  "duration": 4.56
+ },
+ {
+  "text": "instance of our console printer class to",
+  "start": 267.04,
+  "duration": 3.599
+ },
+ {
+  "text": "agree method",
+  "start": 269.44,
+  "duration": 2.72
+ },
+ {
+  "text": "now as i told you sometimes we don't",
+  "start": 270.639,
+  "duration": 3.361
+ },
+ {
+  "text": "want to explicitly create a class to",
+  "start": 272.16,
+  "duration": 4.0
+ },
+ {
+  "text": "implement an interface perhaps we want",
+  "start": 274.0,
+  "duration": 4.4
+ },
+ {
+  "text": "to implement an interface only once and",
+  "start": 276.16,
+  "duration": 4.08
+ },
+ {
+  "text": "use it for a single purpose we don't",
+  "start": 278.4,
+  "duration": 4.64
+ },
+ {
+  "text": "want to reuse that class so that's where",
+  "start": 280.24,
+  "duration": 5.6
+ },
+ {
+  "text": "we use anonymous inner classes",
+  "start": 283.04,
+  "duration": 5.28
+ },
+ {
+  "text": "so instead of creating a new instance of",
+  "start": 285.84,
+  "duration": 4.4
+ },
+ {
+  "text": "the console printer class",
+  "start": 288.32,
+  "duration": 3.92
+ },
+ {
+  "text": "here we can type new",
+  "start": 290.24,
+  "duration": 3.76
+ },
+ {
+  "text": "printer so we type the name of the",
+  "start": 292.24,
+  "duration": 4.56
+ },
+ {
+  "text": "interface and press enter",
+  "start": 294.0,
+  "duration": 5.6
+ },
+ {
+  "text": "what we have here is called an anonymous",
+  "start": 296.8,
+  "duration": 5.119
+ },
+ {
+  "text": "inner class it's anonymous because this",
+  "start": 299.6,
+  "duration": 4.319
+ },
+ {
+  "text": "class doesn't have a name it's just an",
+  "start": 301.919,
+  "duration": 4.241
+ },
+ {
+  "text": "implementation and we call it an inner",
+  "start": 303.919,
+  "duration": 4.801
+ },
+ {
+  "text": "class because we're using this inside a",
+  "start": 306.16,
+  "duration": 6.16
+ },
+ {
+  "text": "method okay so",
+  "start": 308.72,
+  "duration": 5.44
+ },
+ {
+  "text": "in this class we're implementing the",
+  "start": 312.32,
+  "duration": 3.599
+ },
+ {
+  "text": "print method",
+  "start": 314.16,
+  "duration": 4.0
+ },
+ {
+  "text": "here we can use a print statement to",
+  "start": 315.919,
+  "duration": 4.401
+ },
+ {
+  "text": "print this message",
+  "start": 318.16,
+  "duration": 5.2
+ },
+ {
+  "text": "now when we run this program",
+  "start": 320.32,
+  "duration": 5.599
+ },
+ {
+  "text": "we get the exact same result so this is",
+  "start": 323.36,
+  "duration": 5.679
+ },
+ {
+  "text": "how we can use an anonymous inner class",
+  "start": 325.919,
+  "duration": 5.201
+ },
+ {
+  "text": "with anonymous inner classes we can",
+  "start": 329.039,
+  "duration": 4.081
+ },
+ {
+  "text": "achieve the same result by writing less",
+  "start": 331.12,
+  "duration": 5.12
+ },
+ {
+  "text": "code but java 8 introduced a better and",
+  "start": 333.12,
+  "duration": 5.04
+ },
+ {
+  "text": "more concise way to achieve the same",
+  "start": 336.24,
+  "duration": 4.08
+ },
+ {
+  "text": "result that's called a lambda expression",
+  "start": 338.16,
+  "duration": 5.52
+ },
+ {
+  "text": "and we're going to look at that next",
+  "start": 340.32,
+  "duration": 3.36
+ },
+ {
+  "text": "[Music]",
+  "start": 345.09,
+  "duration": 5.75
+ },
+ {
+  "text": "so our greet method talks to the printer",
+  "start": 349.039,
+  "duration": 4.16
+ },
+ {
+  "text": "interface and this is a functional",
+  "start": 350.84,
+  "duration": 4.76
+ },
+ {
+  "text": "interface because it has a single",
+  "start": 353.199,
+  "duration": 4.0
+ },
+ {
+  "text": "abstract method",
+  "start": 355.6,
+  "duration": 3.52
+ },
+ {
+  "text": "now wouldn't it be nice if we could",
+  "start": 357.199,
+  "duration": 3.84
+ },
+ {
+  "text": "implement this method in a standalone",
+  "start": 359.12,
+  "duration": 4.0
+ },
+ {
+  "text": "function like a function that exists on",
+  "start": 361.039,
+  "duration": 4.801
+ },
+ {
+  "text": "its own without belonging to a class",
+  "start": 363.12,
+  "duration": 5.44
+ },
+ {
+  "text": "that is what lambda expressions are for",
+  "start": 365.84,
+  "duration": 4.4
+ },
+ {
+  "text": "so a lambda expression is like an",
+  "start": 368.56,
+  "duration": 3.28
+ },
+ {
+  "text": "anonymous function that we can pass",
+  "start": 370.24,
+  "duration": 3.92
+ },
+ {
+  "text": "around let me show you so i'm going to",
+  "start": 371.84,
+  "duration": 4.32
+ },
+ {
+  "text": "rewrite this code using a lambda",
+  "start": 374.16,
+  "duration": 3.44
+ },
+ {
+  "text": "expression",
+  "start": 376.16,
+  "duration": 2.72
+ },
+ {
+  "text": "first recall",
+  "start": 377.6,
+  "duration": 2.8
+ },
+ {
+  "text": "the grid method",
+  "start": 378.88,
+  "duration": 3.12
+ },
+ {
+  "text": "now here we want to pass an",
+  "start": 380.4,
+  "duration": 3.76
+ },
+ {
+  "text": "implementation of the print method as an",
+  "start": 382.0,
+  "duration": 3.759
+ },
+ {
+  "text": "anonymous function",
+  "start": 384.16,
+  "duration": 3.599
+ },
+ {
+  "text": "so",
+  "start": 385.759,
+  "duration": 3.601
+ },
+ {
+  "text": "this print method has",
+  "start": 387.759,
+  "duration": 3.841
+ },
+ {
+  "text": "a single parameter of type string let's",
+  "start": 389.36,
+  "duration": 3.76
+ },
+ {
+  "text": "add that over here",
+  "start": 391.6,
+  "duration": 4.08
+ },
+ {
+  "text": "this is where we list our parameters so",
+  "start": 393.12,
+  "duration": 4.72
+ },
+ {
+  "text": "string message",
+  "start": 395.68,
+  "duration": 4.959
+ },
+ {
+  "text": "after parenthesis we add an arrow this",
+  "start": 397.84,
+  "duration": 5.28
+ },
+ {
+  "text": "is called the lambda operator",
+  "start": 400.639,
+  "duration": 5.28
+ },
+ {
+  "text": "and then we add braces to represent the",
+  "start": 403.12,
+  "duration": 4.96
+ },
+ {
+  "text": "body of this function",
+  "start": 405.919,
+  "duration": 4.4
+ },
+ {
+  "text": "now what should we do here we should add",
+  "start": 408.08,
+  "duration": 3.679
+ },
+ {
+  "text": "a print statement",
+  "start": 410.319,
+  "duration": 4.72
+ },
+ {
+  "text": "and print this message on the console",
+  "start": 411.759,
+  "duration": 5.28
+ },
+ {
+  "text": "what we have over here is called a",
+  "start": 415.039,
+  "duration": 4.641
+ },
+ {
+  "text": "lambda expression so if we have a",
+  "start": 417.039,
+  "duration": 4.801
+ },
+ {
+  "text": "functional interface we can represent",
+  "start": 419.68,
+  "duration": 4.16
+ },
+ {
+  "text": "this functional interface using a lambda",
+  "start": 421.84,
+  "duration": 4.4
+ },
+ {
+  "text": "expression that is why these interfaces",
+  "start": 423.84,
+  "duration": 4.0
+ },
+ {
+  "text": "are called functional because they",
+  "start": 426.24,
+  "duration": 3.6
+ },
+ {
+  "text": "represent a function",
+  "start": 427.84,
+  "duration": 3.6
+ },
+ {
+  "text": "so",
+  "start": 429.84,
+  "duration": 3.359
+ },
+ {
+  "text": "here we have a lambda expression as you",
+  "start": 431.44,
+  "duration": 3.68
+ },
+ {
+  "text": "can see this code is very clean and",
+  "start": 433.199,
+  "duration": 4.481
+ },
+ {
+  "text": "concise but we can make it better first",
+  "start": 435.12,
+  "duration": 4.639
+ },
+ {
+  "text": "of all we can remove the type of this",
+  "start": 437.68,
+  "duration": 3.519
+ },
+ {
+  "text": "parameter",
+  "start": 439.759,
+  "duration": 3.921
+ },
+ {
+  "text": "now the java compiler knows that this",
+  "start": 441.199,
+  "duration": 4.72
+ },
+ {
+  "text": "parameter is a string object because the",
+  "start": 443.68,
+  "duration": 4.4
+ },
+ {
+  "text": "lambda expression that we pass over here",
+  "start": 445.919,
+  "duration": 4.801
+ },
+ {
+  "text": "will be checked against the signature of",
+  "start": 448.08,
+  "duration": 4.88
+ },
+ {
+  "text": "the print method so the java compiler",
+  "start": 450.72,
+  "duration": 3.84
+ },
+ {
+  "text": "knows that this method has a single",
+  "start": 452.96,
+  "duration": 3.6
+ },
+ {
+  "text": "parameter and the type of this parameter",
+  "start": 454.56,
+  "duration": 4.16
+ },
+ {
+  "text": "is string so we don't have to repeat",
+  "start": 456.56,
+  "duration": 3.919
+ },
+ {
+  "text": "that type over here",
+  "start": 458.72,
+  "duration": 4.64
+ },
+ {
+  "text": "if i type message dot now we can see all",
+  "start": 460.479,
+  "duration": 5.201
+ },
+ {
+  "text": "the string methods",
+  "start": 463.36,
+  "duration": 4.399
+ },
+ {
+  "text": "by the same token if i add another",
+  "start": 465.68,
+  "duration": 3.68
+ },
+ {
+  "text": "parameter here",
+  "start": 467.759,
+  "duration": 3.921
+ },
+ {
+  "text": "the java compiler complains because it",
+  "start": 469.36,
+  "duration": 4.48
+ },
+ {
+  "text": "knows that our print method has a single",
+  "start": 471.68,
+  "duration": 4.079
+ },
+ {
+  "text": "parameter but here we're passing two",
+  "start": 473.84,
+  "duration": 3.6
+ },
+ {
+  "text": "parameters okay",
+  "start": 475.759,
+  "duration": 3.761
+ },
+ {
+  "text": "so for the most part we can exclude the",
+  "start": 477.44,
+  "duration": 4.159
+ },
+ {
+  "text": "type of parameters and let the java",
+  "start": 479.52,
+  "duration": 4.0
+ },
+ {
+  "text": "compiler infer them",
+  "start": 481.599,
+  "duration": 4.081
+ },
+ {
+  "text": "now if we have a single parameter we can",
+  "start": 483.52,
+  "duration": 4.799
+ },
+ {
+  "text": "also remove this parenthesis",
+  "start": 485.68,
+  "duration": 4.4
+ },
+ {
+  "text": "that makes our code cleaner and more",
+  "start": 488.319,
+  "duration": 4.401
+ },
+ {
+  "text": "concise we use parentheses only if we",
+  "start": 490.08,
+  "duration": 5.36
+ },
+ {
+  "text": "have no parameters or if we have a",
+  "start": 492.72,
+  "duration": 5.44
+ },
+ {
+  "text": "method with multiple parameters so we",
+  "start": 495.44,
+  "duration": 5.199
+ },
+ {
+  "text": "separate these parameters using a comma",
+  "start": 498.16,
+  "duration": 4.4
+ },
+ {
+  "text": "just like how we declare the parameters",
+  "start": 500.639,
+  "duration": 3.361
+ },
+ {
+  "text": "of a method okay",
+  "start": 502.56,
+  "duration": 2.72
+ },
+ {
+  "text": "so here we have",
+  "start": 504.0,
+  "duration": 3.199
+ },
+ {
+  "text": "a single parameter and we don't need",
+  "start": 505.28,
+  "duration": 3.28
+ },
+ {
+  "text": "parenthesis",
+  "start": 507.199,
+  "duration": 3.521
+ },
+ {
+  "text": "also if the body of this function has a",
+  "start": 508.56,
+  "duration": 4.64
+ },
+ {
+  "text": "single line of code we don't need these",
+  "start": 510.72,
+  "duration": 3.84
+ },
+ {
+  "text": "braces either",
+  "start": 513.2,
+  "duration": 3.68
+ },
+ {
+  "text": "so i can clean up this code by pressing",
+  "start": 514.56,
+  "duration": 5.359
+ },
+ {
+  "text": "alt on enter and selecting replace with",
+  "start": 516.88,
+  "duration": 5.44
+ },
+ {
+  "text": "expression lambda",
+  "start": 519.919,
+  "duration": 3.441
+ },
+ {
+  "text": "there you go",
+  "start": 522.32,
+  "duration": 2.72
+ },
+ {
+  "text": "so this download expression looks really",
+  "start": 523.36,
+  "duration": 4.88
+ },
+ {
+  "text": "clean and concise compare this with an",
+  "start": 525.04,
+  "duration": 5.76
+ },
+ {
+  "text": "anonymous inner class this is really",
+  "start": 528.24,
+  "duration": 3.52
+ },
+ {
+  "text": "ugly",
+  "start": 530.8,
+  "duration": 4.08
+ },
+ {
+  "text": "so let me remove this",
+  "start": 531.76,
+  "duration": 4.72
+ },
+ {
+  "text": "all right now here we're passing a",
+  "start": 534.88,
+  "duration": 3.76
+ },
+ {
+  "text": "lambda expression as an argument to a",
+  "start": 536.48,
+  "duration": 4.32
+ },
+ {
+  "text": "method but we can also store a lambda",
+  "start": 538.64,
+  "duration": 4.319
+ },
+ {
+  "text": "expression in a variable",
+  "start": 540.8,
+  "duration": 4.24
+ },
+ {
+  "text": "for example we can declare a variable of",
+  "start": 542.959,
+  "duration": 3.841
+ },
+ {
+  "text": "type printer",
+  "start": 545.04,
+  "duration": 2.799
+ },
+ {
+  "text": "and",
+  "start": 546.8,
+  "duration": 3.92
+ },
+ {
+  "text": "set it to a new console printer",
+  "start": 547.839,
+  "duration": 5.601
+ },
+ {
+  "text": "so this is the concrete implementation",
+  "start": 550.72,
+  "duration": 4.32
+ },
+ {
+  "text": "or we can set this to a lambda",
+  "start": 553.44,
+  "duration": 4.64
+ },
+ {
+  "text": "expression so here we say message goes",
+  "start": 555.04,
+  "duration": 5.84
+ },
+ {
+  "text": "to print message",
+  "start": 558.08,
+  "duration": 4.64
+ },
+ {
+  "text": "so lambda expressions are essentially",
+  "start": 560.88,
+  "duration": 4.32
+ },
+ {
+  "text": "objects but we can use them to represent",
+  "start": 562.72,
+  "duration": 5.52
+ },
+ {
+  "text": "anonymous functions",
+  "start": 565.2,
+  "duration": 3.04
+ },
+ {
+  "text": "[Music]",
+  "start": 569.5,
+  "duration": 6.019
+ },
+ {
+  "text": "in the body of this lambda we're using",
+  "start": 573.519,
+  "duration": 3.521
+ },
+ {
+  "text": "the message parameter that we have",
+  "start": 575.519,
+  "duration": 3.601
+ },
+ {
+  "text": "declared over here but we can also",
+  "start": 577.04,
+  "duration": 3.919
+ },
+ {
+  "text": "access the local variables in the",
+  "start": 579.12,
+  "duration": 4.64
+ },
+ {
+  "text": "enclosing method so i'm going to declare",
+  "start": 580.959,
+  "duration": 5.521
+ },
+ {
+  "text": "a variable called prefix and set it to",
+  "start": 583.76,
+  "duration": 3.759
+ },
+ {
+  "text": "hyphen",
+  "start": 586.48,
+  "duration": 1.919
+ },
+ {
+  "text": "now",
+  "start": 587.519,
+  "duration": 3.201
+ },
+ {
+  "text": "here we can reference prefix and then",
+  "start": 588.399,
+  "duration": 4.801
+ },
+ {
+  "text": "append the message so when we run",
+  "start": 590.72,
+  "duration": 5.2
+ },
+ {
+  "text": "we get hyphen hello world",
+  "start": 593.2,
+  "duration": 5.199
+ },
+ {
+  "text": "we can also access the static fields and",
+  "start": 595.92,
+  "duration": 4.8
+ },
+ {
+  "text": "the enclosing class so i'm going to move",
+  "start": 598.399,
+  "duration": 4.801
+ },
+ {
+  "text": "this from here and declare it as a",
+  "start": 600.72,
+  "duration": 5.359
+ },
+ {
+  "text": "static field in this class public static",
+  "start": 603.2,
+  "duration": 4.639
+ },
+ {
+  "text": "string prefix",
+  "start": 606.079,
+  "duration": 4.161
+ },
+ {
+  "text": "we set it to hyphen",
+  "start": 607.839,
+  "duration": 4.161
+ },
+ {
+  "text": "now we can access it in our lambda",
+  "start": 610.24,
+  "duration": 4.08
+ },
+ {
+  "text": "expression so when we run",
+  "start": 612.0,
+  "duration": 4.8
+ },
+ {
+  "text": "we get the same result as before",
+  "start": 614.32,
+  "duration": 5.199
+ },
+ {
+  "text": "we can also access the instance fields",
+  "start": 616.8,
+  "duration": 4.56
+ },
+ {
+  "text": "so i'm going to make this an instance",
+  "start": 619.519,
+  "duration": 2.88
+ },
+ {
+  "text": "field",
+  "start": 621.36,
+  "duration": 3.36
+ },
+ {
+  "text": "and also make the show method an",
+  "start": 622.399,
+  "duration": 4.481
+ },
+ {
+  "text": "instance method so as you can see we can",
+  "start": 624.72,
+  "duration": 5.679
+ },
+ {
+  "text": "access the prefix field now what about",
+  "start": 626.88,
+  "duration": 4.48
+ },
+ {
+  "text": "this",
+  "start": 630.399,
+  "duration": 2.0
+ },
+ {
+  "text": "what do you think",
+  "start": 631.36,
+  "duration": 4.08
+ },
+ {
+  "text": "this represents here it represents the",
+  "start": 632.399,
+  "duration": 5.361
+ },
+ {
+  "text": "current instance of the lambda's demo",
+  "start": 635.44,
+  "duration": 5.44
+ },
+ {
+  "text": "class so if we type dot you can see the",
+  "start": 637.76,
+  "duration": 6.0
+ },
+ {
+  "text": "prefix field and the show method so this",
+  "start": 640.88,
+  "duration": 4.88
+ },
+ {
+  "text": "is one of the differences between lambda",
+  "start": 643.76,
+  "duration": 4.96
+ },
+ {
+  "text": "expressions and anonymous inner classes",
+  "start": 645.76,
+  "duration": 5.44
+ },
+ {
+  "text": "in lambda expressions this references",
+  "start": 648.72,
+  "duration": 4.48
+ },
+ {
+  "text": "the enclosing object whereas in",
+  "start": 651.2,
+  "duration": 4.879
+ },
+ {
+  "text": "anonymous inner classes this references",
+  "start": 653.2,
+  "duration": 4.8
+ },
+ {
+  "text": "the current instance of the anonymous",
+  "start": 656.079,
+  "duration": 3.921
+ },
+ {
+  "text": "inner class another difference between",
+  "start": 658.0,
+  "duration": 4.079
+ },
+ {
+  "text": "these two types is that anonymous inner",
+  "start": 660.0,
+  "duration": 3.839
+ },
+ {
+  "text": "classes can have state so they can have",
+  "start": 662.079,
+  "duration": 3.681
+ },
+ {
+  "text": "fields to store some data",
+  "start": 663.839,
+  "duration": 3.521
+ },
+ {
+  "text": "in lambda expressions we cannot have",
+  "start": 665.76,
+  "duration": 4.079
+ },
+ {
+  "text": "fields because this lambda expression",
+  "start": 667.36,
+  "duration": 4.64
+ },
+ {
+  "text": "is just representing an anonymous",
+  "start": 669.839,
+  "duration": 4.24
+ },
+ {
+  "text": "function so we cannot have instance",
+  "start": 672.0,
+  "duration": 4.32
+ },
+ {
+  "text": "fields here we cannot have state we can",
+  "start": 674.079,
+  "duration": 4.641
+ },
+ {
+  "text": "only access the local variables declared",
+  "start": 676.32,
+  "duration": 4.4
+ },
+ {
+  "text": "in the enclosing object as well as the",
+  "start": 678.72,
+  "duration": 3.92
+ },
+ {
+  "text": "static and instance fields in the",
+  "start": 680.72,
+  "duration": 5.4
+ },
+ {
+  "text": "enclosing class",
+  "start": 682.64,
+  "duration": 3.48
+ },
+ {
+  "text": "[Music]",
+  "start": 686.62,
+  "duration": 5.459
+ },
+ {
+  "text": "sometimes all we do in a lambda",
+  "start": 690.64,
+  "duration": 3.84
+ },
+ {
+  "text": "expression is passing the parameter or",
+  "start": 692.079,
+  "duration": 4.961
+ },
+ {
+  "text": "parameters to an existing method for",
+  "start": 694.48,
+  "duration": 4.56
+ },
+ {
+  "text": "example over here we're simply passing",
+  "start": 697.04,
+  "duration": 4.4
+ },
+ {
+  "text": "this message to the print line method of",
+  "start": 699.04,
+  "duration": 3.6
+ },
+ {
+  "text": "this object",
+  "start": 701.44,
+  "duration": 3.36
+ },
+ {
+  "text": "in these cases it's easier to reference",
+  "start": 702.64,
+  "duration": 5.6
+ },
+ {
+  "text": "this method directly let me show you so",
+  "start": 704.8,
+  "duration": 5.44
+ },
+ {
+  "text": "here's the syntax we type the name of",
+  "start": 708.24,
+  "duration": 4.48
+ },
+ {
+  "text": "the class or the object that contains",
+  "start": 710.24,
+  "duration": 3.68
+ },
+ {
+  "text": "this method",
+  "start": 712.72,
+  "duration": 3.6
+ },
+ {
+  "text": "then we type double colons followed by",
+  "start": 713.92,
+  "duration": 4.479
+ },
+ {
+  "text": "the name of the method without",
+  "start": 716.32,
+  "duration": 3.6
+ },
+ {
+  "text": "parenthesis because we don't want to",
+  "start": 718.399,
+  "duration": 3.281
+ },
+ {
+  "text": "call this method we just want to add a",
+  "start": 719.92,
+  "duration": 4.24
+ },
+ {
+  "text": "reference to it for example if i want to",
+  "start": 721.68,
+  "duration": 5.12
+ },
+ {
+  "text": "rewrite this lambda expression using a",
+  "start": 724.16,
+  "duration": 5.04
+ },
+ {
+  "text": "method reference i would type",
+  "start": 726.8,
+  "duration": 3.92
+ },
+ {
+  "text": "greet",
+  "start": 729.2,
+  "duration": 3.52
+ },
+ {
+  "text": "now what is the object that contains the",
+  "start": 730.72,
+  "duration": 3.84
+ },
+ {
+  "text": "print line method",
+  "start": 732.72,
+  "duration": 4.16
+ },
+ {
+  "text": "it's this object right so we type",
+  "start": 734.56,
+  "duration": 3.92
+ },
+ {
+  "text": "system.out",
+  "start": 736.88,
+  "duration": 3.68
+ },
+ {
+  "text": "then we add double colons followed by",
+  "start": 738.48,
+  "duration": 3.599
+ },
+ {
+  "text": "the name of the method",
+  "start": 740.56,
+  "duration": 4.16
+ },
+ {
+  "text": "without parenthesis so",
+  "start": 742.079,
+  "duration": 4.641
+ },
+ {
+  "text": "this is a method reference and this code",
+  "start": 744.72,
+  "duration": 5.119
+ },
+ {
+  "text": "is identical to what we have over here",
+  "start": 746.72,
+  "duration": 5.44
+ },
+ {
+  "text": "now with intellij we can always convert",
+  "start": 749.839,
+  "duration": 3.841
+ },
+ {
+  "text": "these kind of lambda expressions to a",
+  "start": 752.16,
+  "duration": 4.0
+ },
+ {
+  "text": "method reference very easily so we put",
+  "start": 753.68,
+  "duration": 5.04
+ },
+ {
+  "text": "the carrot on the body of the lambda",
+  "start": 756.16,
+  "duration": 5.359
+ },
+ {
+  "text": "press alt enter and then replace lambda",
+  "start": 758.72,
+  "duration": 5.52
+ },
+ {
+  "text": "with metal reference there you go",
+  "start": 761.519,
+  "duration": 4.641
+ },
+ {
+  "text": "now with these method references we can",
+  "start": 764.24,
+  "duration": 4.48
+ },
+ {
+  "text": "reference static or instance methods in",
+  "start": 766.16,
+  "duration": 5.04
+ },
+ {
+  "text": "the class as well as constructors let me",
+  "start": 768.72,
+  "duration": 3.76
+ },
+ {
+  "text": "show you a few examples",
+  "start": 771.2,
+  "duration": 4.079
+ },
+ {
+  "text": "so i'm going to delete these",
+  "start": 772.48,
+  "duration": 5.2
+ },
+ {
+  "text": "and add a static method in this class",
+  "start": 775.279,
+  "duration": 5.921
+ },
+ {
+  "text": "public static void print",
+  "start": 777.68,
+  "duration": 4.8
+ },
+ {
+  "text": "message",
+  "start": 781.2,
+  "duration": 3.92
+ },
+ {
+  "text": "now the signature of this method matches",
+  "start": 782.48,
+  "duration": 4.56
+ },
+ {
+  "text": "the print method of our printer",
+  "start": 785.12,
+  "duration": 3.279
+ },
+ {
+  "text": "interface okay",
+  "start": 787.04,
+  "duration": 2.72
+ },
+ {
+  "text": "so",
+  "start": 788.399,
+  "duration": 3.921
+ },
+ {
+  "text": "here we call the grid method",
+  "start": 789.76,
+  "duration": 4.639
+ },
+ {
+  "text": "we should pass a printer object so here",
+  "start": 792.32,
+  "duration": 4.4
+ },
+ {
+  "text": "we can use a lambda expression",
+  "start": 794.399,
+  "duration": 4.56
+ },
+ {
+  "text": "message we take it and pass it to this",
+  "start": 796.72,
+  "duration": 4.48
+ },
+ {
+  "text": "method",
+  "start": 798.959,
+  "duration": 4.56
+ },
+ {
+  "text": "right again all we're doing here is",
+  "start": 801.2,
+  "duration": 4.16
+ },
+ {
+  "text": "passing the parameter to an existing",
+  "start": 803.519,
+  "duration": 3.681
+ },
+ {
+  "text": "method so we can use a method reference",
+  "start": 805.36,
+  "duration": 2.719
+ },
+ {
+  "text": "here",
+  "start": 807.2,
+  "duration": 2.319
+ },
+ {
+  "text": "we type the name of the class that",
+  "start": 808.079,
+  "duration": 4.161
+ },
+ {
+  "text": "contains this method in this case lam",
+  "start": 809.519,
+  "duration": 5.44
+ },
+ {
+  "text": "does demo so",
+  "start": 812.24,
+  "duration": 4.24
+ },
+ {
+  "text": "lambda's demo",
+  "start": 814.959,
+  "duration": 3.521
+ },
+ {
+  "text": "then double colons followed by the name",
+  "start": 816.48,
+  "duration": 3.359
+ },
+ {
+  "text": "of the method",
+  "start": 818.48,
+  "duration": 2.4
+ },
+ {
+  "text": "there you go",
+  "start": 819.839,
+  "duration": 4.56
+ },
+ {
+  "text": "or you can convert this using intellij",
+  "start": 820.88,
+  "duration": 5.959
+ },
+ {
+  "text": "now what if this was an instance",
+  "start": 824.399,
+  "duration": 4.961
+ },
+ {
+  "text": "method let's see how it works",
+  "start": 826.839,
+  "duration": 5.481
+ },
+ {
+  "text": "so i'm going to create",
+  "start": 829.36,
+  "duration": 5.12
+ },
+ {
+  "text": "a lambdas demo object",
+  "start": 832.32,
+  "duration": 4.879
+ },
+ {
+  "text": "demo we set it to a new instance of the",
+  "start": 834.48,
+  "duration": 4.719
+ },
+ {
+  "text": "lambdas demo class",
+  "start": 837.199,
+  "duration": 4.0
+ },
+ {
+  "text": "now we want to call the grid method",
+  "start": 839.199,
+  "duration": 3.841
+ },
+ {
+  "text": "and pass a lambda expression like this",
+  "start": 841.199,
+  "duration": 2.88
+ },
+ {
+  "text": "message",
+  "start": 843.04,
+  "duration": 2.479
+ },
+ {
+  "text": "goes to demo",
+  "start": 844.079,
+  "duration": 3.76
+ },
+ {
+  "text": "dot here we want to call this instance",
+  "start": 845.519,
+  "duration": 5.44
+ },
+ {
+  "text": "method so print message",
+  "start": 847.839,
+  "duration": 5.921
+ },
+ {
+  "text": "now to use a method reference",
+  "start": 850.959,
+  "duration": 4.481
+ },
+ {
+  "text": "we type the name of the object that",
+  "start": 853.76,
+  "duration": 3.199
+ },
+ {
+  "text": "contains this method",
+  "start": 855.44,
+  "duration": 3.759
+ },
+ {
+  "text": "demo double colons",
+  "start": 856.959,
+  "duration": 4.56
+ },
+ {
+  "text": "and print",
+  "start": 859.199,
+  "duration": 5.121
+ },
+ {
+  "text": "if we use intellij we get the exact same",
+  "start": 861.519,
+  "duration": 3.841
+ },
+ {
+  "text": "result",
+  "start": 864.32,
+  "duration": 2.879
+ },
+ {
+  "text": "now what about passing a value to a",
+  "start": 865.36,
+  "duration": 5.44
+ },
+ {
+  "text": "constructor let's take a look so delete",
+  "start": 867.199,
+  "duration": 6.88
+ },
+ {
+  "text": "i'm going to add a constructor here",
+  "start": 870.8,
+  "duration": 3.279
+ },
+ {
+  "text": "in this constructor we want to add a",
+  "start": 874.32,
+  "duration": 4.0
+ },
+ {
+  "text": "string parameter",
+  "start": 876.0,
+  "duration": 4.32
+ },
+ {
+  "text": "now let's say",
+  "start": 878.32,
+  "duration": 4.4
+ },
+ {
+  "text": "we call the greet method",
+  "start": 880.32,
+  "duration": 5.519
+ },
+ {
+  "text": "and pass a message to the constructor of",
+  "start": 882.72,
+  "duration": 6.479
+ },
+ {
+  "text": "the lambda's demo class",
+  "start": 885.839,
+  "duration": 3.36
+ },
+ {
+  "text": "how can we use a method reference here",
+  "start": 889.36,
+  "duration": 3.76
+ },
+ {
+  "text": "well",
+  "start": 892.16,
+  "duration": 2.72
+ },
+ {
+  "text": "we type the name of the class",
+  "start": 893.12,
+  "duration": 3.519
+ },
+ {
+  "text": "that is lambda's demo",
+  "start": 894.88,
+  "duration": 4.8
+ },
+ {
+  "text": "double colon and here we type new to",
+  "start": 896.639,
+  "duration": 5.44
+ },
+ {
+  "text": "represent the constructor",
+  "start": 899.68,
+  "duration": 5.2
+ },
+ {
+  "text": "if we use intellij we get the exact same",
+  "start": 902.079,
+  "duration": 4.0
+ },
+ {
+  "text": "result",
+  "start": 904.88,
+  "duration": 3.28
+ },
+ {
+  "text": "so with method references we can write",
+  "start": 906.079,
+  "duration": 4.32
+ },
+ {
+  "text": "compact and easier to read lambda",
+  "start": 908.16,
+  "duration": 5.239
+ },
+ {
+  "text": "expressions",
+  "start": 910.399,
+  "duration": 3.0
+ },
+ {
+  "text": "thank you so much for watching this",
+  "start": 914.0,
+  "duration": 4.16
+ },
+ {
+  "text": "video as i said this video is part of my",
+  "start": 915.519,
+  "duration": 4.56
+ },
+ {
+  "text": "ultimate java mastery course that",
+  "start": 918.16,
+  "duration": 3.44
+ },
+ {
+  "text": "teaches you everything you need to know",
+  "start": 920.079,
+  "duration": 3.44
+ },
+ {
+  "text": "about java from the basics to more",
+  "start": 921.6,
+  "duration": 3.679
+ },
+ {
+  "text": "advanced concepts so if you want to",
+  "start": 923.519,
+  "duration": 3.601
+ },
+ {
+  "text": "learn more i highly encourage you to",
+  "start": 925.279,
+  "duration": 4.081
+ },
+ {
+  "text": "take a full course it's much faster than",
+  "start": 927.12,
+  "duration": 4.48
+ },
+ {
+  "text": "jumping from one tutorial to another if",
+  "start": 929.36,
+  "duration": 4.0
+ },
+ {
+  "text": "you're interested the link is below this",
+  "start": 931.6,
+  "duration": 6.599
+ },
+ {
+  "text": "video thank you and have a great day",
+  "start": 933.36,
+  "duration": 4.839
+ },
+ {
+  "text": "[Music]",
+  "start": 939.67,
+  "duration": 4.089
+ },
+ {
+  "text": "you",
+  "start": 941.68,
+  "duration": 2.079
+ }
+]

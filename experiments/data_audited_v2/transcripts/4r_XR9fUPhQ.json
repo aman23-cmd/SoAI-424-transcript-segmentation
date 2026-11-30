@@ -1,0 +1,2282 @@
+[
+ {
+  "text": "in today's video we are going to go over",
+  "start": 0.03,
+  "duration": 5.249
+ },
+ {
+  "text": "tree data structure and by three I mean",
+  "start": 2.1,
+  "duration": 5.489
+ },
+ {
+  "text": "a general trees that are binary trees",
+  "start": 5.279,
+  "duration": 4.561
+ },
+ {
+  "text": "and binary search trees which we'll",
+  "start": 7.589,
+  "duration": 5.311
+ },
+ {
+  "text": "cover in the future tutorials as usual",
+  "start": 9.84,
+  "duration": 5.429
+ },
+ {
+  "text": "we'll go or some theory first then we",
+  "start": 12.9,
+  "duration": 4.709
+ },
+ {
+  "text": "will do implementation of general tree",
+  "start": 15.269,
+  "duration": 5.281
+ },
+ {
+  "text": "in Python and in the end we will have an",
+  "start": 17.609,
+  "duration": 5.071
+ },
+ {
+  "text": "exercise and here is the list of topics",
+  "start": 20.55,
+  "duration": 4.26
+ },
+ {
+  "text": "just in case if you want to skip ahead",
+  "start": 22.68,
+  "duration": 4.5
+ },
+ {
+  "text": "let's get started let's say you are",
+  "start": 24.81,
+  "duration": 4.53
+ },
+ {
+  "text": "building an e-commerce website for",
+  "start": 27.18,
+  "duration": 4.499
+ },
+ {
+  "text": "electronic items here the item",
+  "start": 29.34,
+  "duration": 4.05
+ },
+ {
+  "text": "categories might look something like",
+  "start": 31.679,
+  "duration": 4.441
+ },
+ {
+  "text": "this where electronics items can have",
+  "start": 33.39,
+  "duration": 4.56
+ },
+ {
+  "text": "laptop cellphone and television has a",
+  "start": 36.12,
+  "duration": 4.259
+ },
+ {
+  "text": "category cell phone might have iPhone",
+  "start": 37.95,
+  "duration": 4.85
+ },
+ {
+  "text": "Google picture or vivo as subcategories",
+  "start": 40.379,
+  "duration": 4.95
+ },
+ {
+  "text": "you might have seen this kind of product",
+  "start": 42.8,
+  "duration": 6.34
+ },
+ {
+  "text": "hierarchy on amazon.com or EB or any",
+  "start": 45.329,
+  "duration": 7.62
+ },
+ {
+  "text": "other website which sells electronic",
+  "start": 49.14,
+  "duration": 6.66
+ },
+ {
+  "text": "items now to represent this in terms of",
+  "start": 52.949,
+  "duration": 5.551
+ },
+ {
+  "text": "a data structure until now we have",
+  "start": 55.8,
+  "duration": 5.669
+ },
+ {
+  "text": "studied linked lists erased a queue",
+  "start": 58.5,
+  "duration": 5.699
+ },
+ {
+  "text": "etcetera data structures pause for a",
+  "start": 61.469,
+  "duration": 6.061
+ },
+ {
+  "text": "moment and think if you can use any of",
+  "start": 64.199,
+  "duration": 6.001
+ },
+ {
+  "text": "those data structures to represent this",
+  "start": 67.53,
+  "duration": 6.24
+ },
+ {
+  "text": "information you will find that you",
+  "start": 70.2,
+  "duration": 7.89
+ },
+ {
+  "text": "cannot use stack use linked lists etc to",
+  "start": 73.77,
+  "duration": 7.02
+ },
+ {
+  "text": "represent this product hierarchy because",
+  "start": 78.09,
+  "duration": 5.25
+ },
+ {
+  "text": "those are linear data structure in",
+  "start": 80.79,
+  "duration": 6.2
+ },
+ {
+  "text": "sequence you store list of items here",
+  "start": 83.34,
+  "duration": 6.36
+ },
+ {
+  "text": "the information that we want to",
+  "start": 86.99,
+  "duration": 6.37
+ },
+ {
+  "text": "represent is in hierarchical form it is",
+  "start": 89.7,
+  "duration": 6.27
+ },
+ {
+  "text": "like a tree so just visualize that you",
+  "start": 93.36,
+  "duration": 5.46
+ },
+ {
+  "text": "have inverted a tree where the",
+  "start": 95.97,
+  "duration": 5.009
+ },
+ {
+  "text": "electronics is the root of the tree and",
+  "start": 98.82,
+  "duration": 5.009
+ },
+ {
+  "text": "then laptop cell phone televisions are",
+  "start": 100.979,
+  "duration": 6.691
+ },
+ {
+  "text": "the branches of the tree in the end you",
+  "start": 103.829,
+  "duration": 5.941
+ },
+ {
+  "text": "have all these entities which doesn't",
+  "start": 107.67,
+  "duration": 4.44
+ },
+ {
+  "text": "have any further children and those are",
+  "start": 109.77,
+  "duration": 4.95
+ },
+ {
+  "text": "called leaves you know on the tree we",
+  "start": 112.11,
+  "duration": 5.939
+ },
+ {
+  "text": "have branches root and leaves so this is",
+  "start": 114.72,
+  "duration": 3.929
+ },
+ {
+  "text": "similar",
+  "start": 118.049,
+  "duration": 4.651
+ },
+ {
+  "text": "hence we use this data structure called",
+  "start": 118.649,
+  "duration": 6.411
+ },
+ {
+  "text": "tree whenever we want to represent",
+  "start": 122.7,
+  "duration": 5.01
+ },
+ {
+  "text": "hierarchical information this could be",
+  "start": 125.06,
+  "duration": 6.06
+ },
+ {
+  "text": "an organization chart for a company or a",
+  "start": 127.71,
+  "duration": 5.81
+ },
+ {
+  "text": "folder structure on your",
+  "start": 131.12,
+  "duration": 5.61
+ },
+ {
+  "text": "pewter where c-drive will have ABC",
+  "start": 133.52,
+  "duration": 6.03
+ },
+ {
+  "text": "folders then a folder will have further",
+  "start": 136.73,
+  "duration": 5.4
+ },
+ {
+  "text": "subfolders B folder will similarly have",
+  "start": 139.55,
+  "duration": 6.29
+ },
+ {
+  "text": "few subfolders all of these use cases",
+  "start": 142.13,
+  "duration": 8.19
+ },
+ {
+  "text": "qualify for the use of tree data",
+  "start": 145.84,
+  "duration": 7.47
+ },
+ {
+  "text": "structure just to go over some terms",
+  "start": 150.32,
+  "duration": 6.3
+ },
+ {
+  "text": "each of these entities in the tree are",
+  "start": 153.31,
+  "duration": 7.0
+ },
+ {
+  "text": "called nodes and the top node is called",
+  "start": 156.62,
+  "duration": 6.75
+ },
+ {
+  "text": "the root node the intermediate nodes are",
+  "start": 160.31,
+  "duration": 7.47
+ },
+ {
+  "text": "just called nodes and the entities which",
+  "start": 163.37,
+  "duration": 6.2
+ },
+ {
+  "text": "doesn't have any children or",
+  "start": 167.78,
+  "duration": 4.83
+ },
+ {
+  "text": "subcategories they are called leaf nodes",
+  "start": 169.57,
+  "duration": 7.42
+ },
+ {
+  "text": "in general here in this diagram laptop",
+  "start": 172.61,
+  "duration": 7.08
+ },
+ {
+  "text": "category would have macbook Microsoft",
+  "start": 176.99,
+  "duration": 5.15
+ },
+ {
+  "text": "Surface and thing pair as children and",
+  "start": 179.69,
+  "duration": 5.58
+ },
+ {
+  "text": "laptop for these three is called parent",
+  "start": 182.14,
+  "duration": 5.95
+ },
+ {
+  "text": "also for iPhone cell phone and",
+  "start": 185.27,
+  "duration": 5.76
+ },
+ {
+  "text": "electronics will be called ancestors and",
+  "start": 188.09,
+  "duration": 6.54
+ },
+ {
+  "text": "for electronics cell phone and iPhone",
+  "start": 191.03,
+  "duration": 6.24
+ },
+ {
+  "text": "will be called descendants another term",
+  "start": 194.63,
+  "duration": 4.74
+ },
+ {
+  "text": "that we use in tree data structure is",
+  "start": 197.27,
+  "duration": 5.49
+ },
+ {
+  "text": "levels so here electronics is as level 0",
+  "start": 199.37,
+  "duration": 6.48
+ },
+ {
+  "text": "then level 1 level 2 you can have n",
+  "start": 202.76,
+  "duration": 5.73
+ },
+ {
+  "text": "number of levels and the tree that we",
+  "start": 205.85,
+  "duration": 4.89
+ },
+ {
+  "text": "are discussing here is called general",
+  "start": 208.49,
+  "duration": 5.82
+ },
+ {
+  "text": "tree there is a binary tree where each",
+  "start": 210.74,
+  "duration": 6.12
+ },
+ {
+  "text": "of the parent will have at max two",
+  "start": 214.31,
+  "duration": 5.1
+ },
+ {
+  "text": "children but we are going to cover",
+  "start": 216.86,
+  "duration": 4.95
+ },
+ {
+  "text": "binary tree in future tutorials so for",
+  "start": 219.41,
+  "duration": 4.26
+ },
+ {
+  "text": "this tutorial we are going to just focus",
+  "start": 221.81,
+  "duration": 4.53
+ },
+ {
+  "text": "on general tree now let's build this",
+  "start": 223.67,
+  "duration": 5.34
+ },
+ {
+  "text": "tree in Python I have opened pycharm",
+  "start": 226.34,
+  "duration": 5.7
+ },
+ {
+  "text": "here and created this class called tree",
+  "start": 229.01,
+  "duration": 5.52
+ },
+ {
+  "text": "node class to represent the tree this",
+  "start": 232.04,
+  "duration": 4.95
+ },
+ {
+  "text": "class has data as an element which will",
+  "start": 234.53,
+  "duration": 4.26
+ },
+ {
+  "text": "represent whatever data you want to",
+  "start": 236.99,
+  "duration": 3.47
+ },
+ {
+  "text": "represent it could be string number",
+  "start": 238.79,
+  "duration": 4.77
+ },
+ {
+  "text": "complex object it will also have",
+  "start": 240.46,
+  "duration": 5.83
+ },
+ {
+  "text": "children so this children will be a less",
+  "start": 243.56,
+  "duration": 5.7
+ },
+ {
+  "text": "each element in this list will be an",
+  "start": 246.29,
+  "duration": 5.82
+ },
+ {
+  "text": "instance of tree node class because",
+  "start": 249.26,
+  "duration": 5.49
+ },
+ {
+  "text": "remember tree is a recursive data",
+  "start": 252.11,
+  "duration": 6.39
+ },
+ {
+  "text": "structure where when you have a node the",
+  "start": 254.75,
+  "duration": 7.2
+ },
+ {
+  "text": "child node is another tree in itself",
+  "start": 258.5,
+  "duration": 7.14
+ },
+ {
+  "text": "hence each of these elements will be an",
+  "start": 261.95,
+  "duration": 4.98
+ },
+ {
+  "text": "instance of tree",
+  "start": 265.64,
+  "duration": 4.94
+ },
+ {
+  "text": "class you also have parent property",
+  "start": 266.93,
+  "duration": 6.93
+ },
+ {
+  "text": "which will store the parent of this",
+  "start": 270.58,
+  "duration": 6.58
+ },
+ {
+  "text": "particular node so this tree node is an",
+  "start": 273.86,
+  "duration": 6.45
+ },
+ {
+  "text": "individual node within the tree all",
+  "start": 277.16,
+  "duration": 6.599
+ },
+ {
+  "text": "right now let's add a method called add",
+  "start": 280.31,
+  "duration": 9.24
+ },
+ {
+  "text": "child so here what we are doing is we",
+  "start": 283.759,
+  "duration": 8.581
+ },
+ {
+  "text": "are adding a child node into our tree",
+  "start": 289.55,
+  "duration": 5.64
+ },
+ {
+  "text": "and it is very simple actually",
+  "start": 292.34,
+  "duration": 6.12
+ },
+ {
+  "text": "you can just do self lured children dot",
+  "start": 295.19,
+  "duration": 6.42
+ },
+ {
+  "text": "a pen now I'm keeping my data structure",
+  "start": 298.46,
+  "duration": 5.73
+ },
+ {
+  "text": "simple and not checking for duplicate",
+  "start": 301.61,
+  "duration": 4.71
+ },
+ {
+  "text": "etc if you want your elements to be",
+  "start": 304.19,
+  "duration": 4.68
+ },
+ {
+  "text": "unique then you can make that check now",
+  "start": 306.32,
+  "duration": 4.439
+ },
+ {
+  "text": "if you if you don't know how to create",
+  "start": 308.87,
+  "duration": 4.979
+ },
+ {
+  "text": "class and general Python programming I",
+  "start": 310.759,
+  "duration": 5.011
+ },
+ {
+  "text": "have a separate python tutorial list so",
+  "start": 313.849,
+  "duration": 3.6
+ },
+ {
+  "text": "you can go through that at this point I",
+  "start": 315.77,
+  "duration": 3.48
+ },
+ {
+  "text": "am just assuming you know about classes",
+  "start": 317.449,
+  "duration": 4.381
+ },
+ {
+  "text": "in Python now here we need to do one",
+  "start": 319.25,
+  "duration": 4.83
+ },
+ {
+  "text": "more thing which is whenever you are",
+  "start": 321.83,
+  "duration": 5.61
+ },
+ {
+  "text": "adding a child see you are adding a",
+  "start": 324.08,
+  "duration": 8.16
+ },
+ {
+  "text": "child to self object okay and that self",
+  "start": 327.44,
+  "duration": 7.71
+ },
+ {
+  "text": "will become a parent of this child",
+  "start": 332.24,
+  "duration": 9.109
+ },
+ {
+  "text": "hence child dot parent should be self",
+  "start": 335.15,
+  "duration": 9.36
+ },
+ {
+  "text": "what this means is child is an instance",
+  "start": 341.349,
+  "duration": 6.341
+ },
+ {
+  "text": "of tree node class it will have a parent",
+  "start": 344.51,
+  "duration": 5.31
+ },
+ {
+  "text": "property and that parent property I want",
+  "start": 347.69,
+  "duration": 4.229
+ },
+ {
+  "text": "to set it as itself okay",
+  "start": 349.82,
+  "duration": 5.939
+ },
+ {
+  "text": "so let me quickly demo this here I'm",
+  "start": 351.919,
+  "duration": 9.93
+ },
+ {
+  "text": "creating a main method and in main",
+  "start": 355.759,
+  "duration": 8.97
+ },
+ {
+  "text": "method what I'm going to do is write",
+  "start": 361.849,
+  "duration": 8.54
+ },
+ {
+  "text": "another matter called build product tree",
+  "start": 364.729,
+  "duration": 9.75
+ },
+ {
+  "text": "so in this function I will build the",
+  "start": 370.389,
+  "duration": 8.861
+ },
+ {
+  "text": "product tree for electronic items so",
+  "start": 374.479,
+  "duration": 9.991
+ },
+ {
+  "text": "here the first node the root node that",
+  "start": 379.25,
+  "duration": 8.49
+ },
+ {
+  "text": "we have is called electronic so root",
+  "start": 384.47,
+  "duration": 8.039
+ },
+ {
+  "text": "node will be tree node okay and it's",
+  "start": 387.74,
+  "duration": 8.75
+ },
+ {
+  "text": "called electronics",
+  "start": 392.509,
+  "duration": 3.981
+ },
+ {
+  "text": "so then this electronics will be stored",
+  "start": 398.689,
+  "duration": 5.921
+ },
+ {
+  "text": "in self dot data of that particular root",
+  "start": 401.46,
+  "duration": 8.519
+ },
+ {
+  "text": "node then for electronics laptop is one",
+  "start": 404.61,
+  "duration": 7.5
+ },
+ {
+  "text": "of the categories so what I will do is I",
+  "start": 409.979,
+  "duration": 7.71
+ },
+ {
+  "text": "will create a an object called laptop ok",
+  "start": 412.11,
+  "duration": 8.91
+ },
+ {
+  "text": "and store laptop as a string and then",
+  "start": 417.689,
+  "duration": 6.98
+ },
+ {
+  "text": "for laptop or let me just do this",
+  "start": 421.02,
+  "duration": 8.66
+ },
+ {
+  "text": "let me just add root dot add child",
+  "start": 424.669,
+  "duration": 10.03
+ },
+ {
+  "text": "laptop ok so I created electronics as a",
+  "start": 429.68,
+  "duration": 9.039
+ },
+ {
+  "text": "parent and then I am adding root as a",
+  "start": 434.699,
+  "duration": 9.06
+ },
+ {
+  "text": "child for laptop ok and let's run this",
+  "start": 438.719,
+  "duration": 7.801
+ },
+ {
+  "text": "code and let's see how it looks so I'm",
+  "start": 443.759,
+  "duration": 6.051
+ },
+ {
+  "text": "gonna set a breakpoint here right click",
+  "start": 446.52,
+  "duration": 10.979
+ },
+ {
+  "text": "debug and then hit next so this will",
+  "start": 449.81,
+  "duration": 14.65
+ },
+ {
+  "text": "take you to the next instruction okay so",
+  "start": 457.499,
+  "duration": 13.051
+ },
+ {
+  "text": "you will see that here my root has an",
+  "start": 464.46,
+  "duration": 8.639
+ },
+ {
+  "text": "empty children and the data is",
+  "start": 470.55,
+  "duration": 6.78
+ },
+ {
+  "text": "electronics and when I add child in my",
+  "start": 473.099,
+  "duration": 8.81
+ },
+ {
+  "text": "root what's going to happen so let's see",
+  "start": 477.33,
+  "duration": 4.579
+ },
+ {
+  "text": "ok I should have a return the root back",
+  "start": 484.339,
+  "duration": 8.401
+ },
+ {
+  "text": "so let me return the root back so return",
+  "start": 488.43,
+  "duration": 12.329
+ },
+ {
+  "text": "the root and that root will be stored",
+  "start": 492.74,
+  "duration": 13.57
+ },
+ {
+  "text": "here and I'm just doing pass just so",
+  "start": 500.759,
+  "duration": 6.93
+ },
+ {
+  "text": "that I can break here",
+  "start": 506.31,
+  "duration": 7.38
+ },
+ {
+  "text": "okay so again debug it and click next",
+  "start": 507.689,
+  "duration": 11.691
+ },
+ {
+  "text": "next next now at this point the root",
+  "start": 513.69,
+  "duration": 9.149
+ },
+ {
+  "text": "will have one child which is laptop so",
+  "start": 519.38,
+  "duration": 7.269
+ },
+ {
+  "text": "here you can see the children has one",
+  "start": 522.839,
+  "duration": 6.601
+ },
+ {
+  "text": "element and that element is also",
+  "start": 526.649,
+  "duration": 5.401
+ },
+ {
+  "text": "of class is an instance of class tree",
+  "start": 529.44,
+  "duration": 7.62
+ },
+ {
+  "text": "node and that one is laptop and the",
+  "start": 532.05,
+  "duration": 7.56
+ },
+ {
+  "text": "children of laptop is of course empty",
+  "start": 537.06,
+  "duration": 4.77
+ },
+ {
+  "text": "right now now what I'm going to do is",
+  "start": 539.61,
+  "duration": 5.37
+ },
+ {
+  "text": "just to save some time I'm going I'm",
+  "start": 541.83,
+  "duration": 6.21
+ },
+ {
+  "text": "going to copy/paste some code and all",
+  "start": 544.98,
+  "duration": 6.9
+ },
+ {
+  "text": "I'm doing here is see I create a laptop",
+  "start": 548.04,
+  "duration": 7.11
+ },
+ {
+  "text": "first and in the laptop I added Mac",
+  "start": 551.88,
+  "duration": 5.76
+ },
+ {
+  "text": "surface and things where as a child and",
+  "start": 555.15,
+  "duration": 5.58
+ },
+ {
+  "text": "each of the child is an instance of tree",
+  "start": 557.64,
+  "duration": 4.65
+ },
+ {
+  "text": "nodes that's why I'm just creating a",
+  "start": 560.73,
+  "duration": 5.52
+ },
+ {
+  "text": "tree node object here and appending that",
+  "start": 562.29,
+  "duration": 6.48
+ },
+ {
+  "text": "as a child similarly I am creating cell",
+  "start": 566.25,
+  "duration": 5.25
+ },
+ {
+  "text": "phone tree node object here then adding",
+  "start": 568.77,
+  "duration": 5.46
+ },
+ {
+  "text": "iPhone Google pixel and vivo a child of",
+  "start": 571.5,
+  "duration": 4.98
+ },
+ {
+  "text": "cell phone meaning these are the",
+  "start": 574.23,
+  "duration": 4.53
+ },
+ {
+  "text": "subcategories in cell phone category",
+  "start": 576.48,
+  "duration": 5.94
+ },
+ {
+  "text": "similarly Samsung and LG are the TVs",
+  "start": 578.76,
+  "duration": 6.38
+ },
+ {
+  "text": "which are subcategories of TV category",
+  "start": 582.42,
+  "duration": 6.78
+ },
+ {
+  "text": "once these three tree nodes are done we",
+  "start": 585.14,
+  "duration": 6.31
+ },
+ {
+  "text": "will add it to a root category so the",
+  "start": 589.2,
+  "duration": 4.56
+ },
+ {
+  "text": "electronics category will have laptop",
+  "start": 591.45,
+  "duration": 5.85
+ },
+ {
+  "text": "cell phone and TV as a subcategory okay",
+  "start": 593.76,
+  "duration": 7.32
+ },
+ {
+  "text": "so this will complete our tree and let's",
+  "start": 597.3,
+  "duration": 6.84
+ },
+ {
+  "text": "debug it to see how this looks so again",
+  "start": 601.08,
+  "duration": 5.37
+ },
+ {
+  "text": "I'm setting a breakpoint here doing",
+  "start": 604.14,
+  "duration": 6.57
+ },
+ {
+  "text": "right click debug just to see how my",
+  "start": 606.45,
+  "duration": 6.78
+ },
+ {
+  "text": "tree looks like all right so I am at",
+  "start": 610.71,
+  "duration": 6.42
+ },
+ {
+  "text": "this point here and my root should have",
+  "start": 613.23,
+  "duration": 5.76
+ },
+ {
+  "text": "all the children so if I look at root",
+  "start": 617.13,
+  "duration": 5.25
+ },
+ {
+  "text": "here it has three children you can see",
+  "start": 618.99,
+  "duration": 6.48
+ },
+ {
+  "text": "that tree node objects and the first one",
+  "start": 622.38,
+  "duration": 6.33
+ },
+ {
+  "text": "is laptop laptop has further children",
+  "start": 625.47,
+  "duration": 7.32
+ },
+ {
+  "text": "and those children's are you see Mac",
+  "start": 628.71,
+  "duration": 8.34
+ },
+ {
+  "text": "here then surface etc and for laptop the",
+  "start": 632.79,
+  "duration": 7.68
+ },
+ {
+  "text": "parent is electronics okay so if you",
+  "start": 637.05,
+  "duration": 6.09
+ },
+ {
+  "text": "analyze this variable in your debug",
+  "start": 640.47,
+  "duration": 5.99
+ },
+ {
+  "text": "panel you will realize that your tree is",
+  "start": 643.14,
+  "duration": 7.08
+ },
+ {
+  "text": "properly set now now that my tree is",
+  "start": 646.46,
+  "duration": 5.85
+ },
+ {
+  "text": "built I want to print it in a nice",
+  "start": 650.22,
+  "duration": 4.98
+ },
+ {
+  "text": "hierarchical format and for that I am",
+  "start": 652.31,
+  "duration": 6.76
+ },
+ {
+  "text": "going to add a print tree function in my",
+  "start": 655.2,
+  "duration": 6.79
+ },
+ {
+  "text": "tree node class okay",
+  "start": 659.07,
+  "duration": 5.8
+ },
+ {
+  "text": "so printer need tree function is here",
+  "start": 661.99,
+  "duration": 5.88
+ },
+ {
+  "text": "and in this function what we are doing",
+  "start": 664.87,
+  "duration": 6.06
+ },
+ {
+  "text": "is we are going through all the children",
+  "start": 667.87,
+  "duration": 6.42
+ },
+ {
+  "text": "one by one and we are printing data",
+  "start": 670.93,
+  "duration": 5.07
+ },
+ {
+  "text": "element in those children",
+  "start": 674.29,
+  "duration": 5.13
+ },
+ {
+  "text": "now since tree is a recursive data",
+  "start": 676.0,
+  "duration": 6.41
+ },
+ {
+  "text": "structure if you know about recursion",
+  "start": 679.42,
+  "duration": 8.67
+ },
+ {
+  "text": "it's like you have a child node and on",
+  "start": 682.41,
+  "duration": 7.93
+ },
+ {
+  "text": "child node you can again call the same",
+  "start": 688.09,
+  "duration": 4.83
+ },
+ {
+  "text": "printer e function and it will do the",
+  "start": 690.34,
+  "duration": 5.4
+ },
+ {
+  "text": "same thing so let us go over it real",
+  "start": 692.92,
+  "duration": 4.98
+ },
+ {
+  "text": "quick so here first thing I want to do",
+  "start": 695.74,
+  "duration": 6.3
+ },
+ {
+  "text": "is I want to print data part first okay",
+  "start": 697.9,
+  "duration": 8.55
+ },
+ {
+  "text": "so I first print data which is let's say",
+  "start": 702.04,
+  "duration": 6.87
+ },
+ {
+  "text": "if I am calling printer e on this",
+  "start": 706.45,
+  "duration": 4.59
+ },
+ {
+  "text": "particular tree node then it will print",
+  "start": 708.91,
+  "duration": 5.52
+ },
+ {
+  "text": "electronics now the second step is I",
+  "start": 711.04,
+  "duration": 5.75
+ },
+ {
+  "text": "want to go through all the children and",
+  "start": 714.43,
+  "duration": 5.28
+ },
+ {
+  "text": "print those children okay so I can say",
+  "start": 716.79,
+  "duration": 9.34
+ },
+ {
+  "text": "for child in cell floor children okay",
+  "start": 719.71,
+  "duration": 8.94
+ },
+ {
+  "text": "what do you want to do okay so one thing",
+  "start": 726.13,
+  "duration": 5.61
+ },
+ {
+  "text": "you can do is you can say okay child dot",
+  "start": 728.65,
+  "duration": 3.75
+ },
+ {
+  "text": "data",
+  "start": 731.74,
+  "duration": 4.14
+ },
+ {
+  "text": "print child or data all right and let's",
+  "start": 732.4,
+  "duration": 5.82
+ },
+ {
+  "text": "see how this function behaves now so",
+  "start": 735.88,
+  "duration": 7.5
+ },
+ {
+  "text": "here I can say a root dot printer E so",
+  "start": 738.22,
+  "duration": 8.25
+ },
+ {
+  "text": "on route I am calling printer e function",
+  "start": 743.38,
+  "duration": 6.57
+ },
+ {
+  "text": "and my route is electronics Electronics",
+  "start": 746.47,
+  "duration": 7.5
+ },
+ {
+  "text": "has three child laptop cell phone and",
+  "start": 749.95,
+  "duration": 6.48
+ },
+ {
+  "text": "Samsung and I am printing them here so",
+  "start": 753.97,
+  "duration": 6.78
+ },
+ {
+  "text": "when you right-click and run it see it",
+  "start": 756.43,
+  "duration": 7.32
+ },
+ {
+  "text": "printed them so electronics laptop cell",
+  "start": 760.75,
+  "duration": 6.87
+ },
+ {
+  "text": "phone and TV so it printed them okay but",
+  "start": 763.75,
+  "duration": 5.67
+ },
+ {
+  "text": "there are a couple of issues first of",
+  "start": 767.62,
+  "duration": 3.51
+ },
+ {
+  "text": "all I don't see a nice hierarchy they",
+  "start": 769.42,
+  "duration": 4.05
+ },
+ {
+  "text": "are at the same level okay so by looking",
+  "start": 771.13,
+  "duration": 3.96
+ },
+ {
+  "text": "at the output I really don't know that",
+  "start": 773.47,
+  "duration": 4.38
+ },
+ {
+  "text": "electronics is a parent of our other",
+  "start": 775.09,
+  "duration": 4.01
+ },
+ {
+  "text": "three subcategories",
+  "start": 777.85,
+  "duration": 4.19
+ },
+ {
+  "text": "another issue is I don't see the",
+  "start": 779.1,
+  "duration": 5.86
+ },
+ {
+  "text": "children of laptop cell phone and TV",
+  "start": 782.04,
+  "duration": 5.94
+ },
+ {
+  "text": "being printed so how do you print them",
+  "start": 784.96,
+  "duration": 5.67
+ },
+ {
+  "text": "so just think about it so again think",
+  "start": 787.98,
+  "duration": 5.77
+ },
+ {
+  "text": "about recursion here instead of doing",
+  "start": 790.63,
+  "duration": 5.1
+ },
+ {
+  "text": "print child or data",
+  "start": 793.75,
+  "duration": 8.73
+ },
+ {
+  "text": "what if I do this since child is also an",
+  "start": 795.73,
+  "duration": 9.419
+ },
+ {
+  "text": "object of tree nor class and tree nor",
+  "start": 802.48,
+  "duration": 5.969
+ },
+ {
+  "text": "class has a printer a method can I do",
+  "start": 805.149,
+  "duration": 10.261
+ },
+ {
+  "text": "this child dot print tree so I'm doing",
+  "start": 808.449,
+  "duration": 11.63
+ },
+ {
+  "text": "child dot printer II just think about it",
+  "start": 815.41,
+  "duration": 8.22
+ },
+ {
+  "text": "it will recursively call this function",
+  "start": 820.079,
+  "duration": 8.351
+ },
+ {
+  "text": "and print the subtrees now one issue",
+  "start": 823.63,
+  "duration": 7.139
+ },
+ {
+  "text": "that will happen is when you are at leaf",
+  "start": 828.43,
+  "duration": 6.029
+ },
+ {
+  "text": "node it will not have self dot children",
+  "start": 830.769,
+  "duration": 6.63
+ },
+ {
+  "text": "cellular children will be an empty array",
+  "start": 834.459,
+  "duration": 8.661
+ },
+ {
+  "text": "so you can put an if Jax say that if",
+  "start": 837.399,
+  "duration": 10.74
+ },
+ {
+  "text": "lanoff self dot children is greater than",
+  "start": 843.12,
+  "duration": 10.62
+ },
+ {
+  "text": "zero now this condition is same as",
+  "start": 848.139,
+  "duration": 11.461
+ },
+ {
+  "text": "saying this when you do if this it will",
+  "start": 853.74,
+  "duration": 10.87
+ },
+ {
+  "text": "check for that condition ok all right so",
+  "start": 859.6,
+  "duration": 7.5
+ },
+ {
+  "text": "this looks good now let's try to run",
+  "start": 864.61,
+  "duration": 5.51
+ },
+ {
+  "text": "this and see what happens",
+  "start": 867.1,
+  "duration": 3.02
+ },
+ {
+  "text": "all right great see I am seeing now all",
+  "start": 870.63,
+  "duration": 7.17
+ },
+ {
+  "text": "sub categories entire tree being printed",
+  "start": 874.42,
+  "duration": 7.409
+ },
+ {
+  "text": "the issue that still exists is I don't",
+  "start": 877.8,
+  "duration": 7.269
+ },
+ {
+  "text": "see the nice indentation which can tell",
+  "start": 881.829,
+  "duration": 6.211
+ },
+ {
+  "text": "me who is parented who is child to print",
+  "start": 885.069,
+  "duration": 5.46
+ },
+ {
+  "text": "the indentation we need to do a couple",
+  "start": 888.04,
+  "duration": 2.909
+ },
+ {
+  "text": "of things",
+  "start": 890.529,
+  "duration": 4.8
+ },
+ {
+  "text": "ok so let's think about it so here when",
+  "start": 890.949,
+  "duration": 9.861
+ },
+ {
+  "text": "I am printing my self dot data based on",
+  "start": 895.329,
+  "duration": 10.231
+ },
+ {
+  "text": "which level I am at in the tree I need",
+  "start": 900.81,
+  "duration": 8.5
+ },
+ {
+  "text": "to append some spaces in front of me I",
+  "start": 905.56,
+  "duration": 5.73
+ },
+ {
+  "text": "want to print a tree which looks",
+  "start": 909.31,
+  "duration": 3.66
+ },
+ {
+  "text": "something like this where there is",
+  "start": 911.29,
+  "duration": 3.989
+ },
+ {
+  "text": "electronics the laptop is one category",
+  "start": 912.97,
+  "duration": 4.71
+ },
+ {
+  "text": "then Mac and so on so this is my",
+  "start": 915.279,
+  "duration": 4.651
+ },
+ {
+  "text": "ultimate goal and what I am getting",
+  "start": 917.68,
+  "duration": 5.82
+ },
+ {
+  "text": "right now if I print this again is just",
+  "start": 919.93,
+  "duration": 7.469
+ },
+ {
+  "text": "a flat list ok so how do I get this kind",
+  "start": 923.5,
+  "duration": 5.77
+ },
+ {
+  "text": "of nice hierarchical tree being",
+  "start": 927.399,
+  "duration": 5.981
+ },
+ {
+  "text": "printed based on a level I need to",
+  "start": 929.27,
+  "duration": 7.83
+ },
+ {
+  "text": "append some prefixes here so here let me",
+  "start": 933.38,
+  "duration": 7.44
+ },
+ {
+  "text": "go or what is level so if my node is at",
+  "start": 937.1,
+  "duration": 6.51
+ },
+ {
+  "text": "level zero then I don't want to have any",
+  "start": 940.82,
+  "duration": 5.88
+ },
+ {
+  "text": "prefix but if my node is at level 1",
+  "start": 943.61,
+  "duration": 5.34
+ },
+ {
+  "text": "which is laptop cell phone in television",
+  "start": 946.7,
+  "duration": 4.95
+ },
+ {
+  "text": "you will notice that four laptops are",
+  "start": 948.95,
+  "duration": 4.77
+ },
+ {
+  "text": "phone television there are you know like",
+  "start": 951.65,
+  "duration": 5.01
+ },
+ {
+  "text": "here maybe two spaces here two spaces",
+  "start": 953.72,
+  "duration": 7.29
+ },
+ {
+  "text": "and if you are at level two maybe here",
+  "start": 956.66,
+  "duration": 6.96
+ },
+ {
+  "text": "there are four spaces you know so I want",
+  "start": 961.01,
+  "duration": 6.72
+ },
+ {
+  "text": "to append all those spaces in front of",
+  "start": 963.62,
+  "duration": 7.32
+ },
+ {
+  "text": "my node so first thing we need to do of",
+  "start": 967.73,
+  "duration": 7.5
+ },
+ {
+  "text": "course is we need to create a gate level",
+  "start": 970.94,
+  "duration": 6.81
+ },
+ {
+  "text": "function which will get me the level of",
+  "start": 975.23,
+  "duration": 5.52
+ },
+ {
+  "text": "my node so I will call it gate level",
+  "start": 977.75,
+  "duration": 6.24
+ },
+ {
+  "text": "here and what this gate level function",
+  "start": 980.75,
+  "duration": 7.11
+ },
+ {
+  "text": "is doing is it is just telling you if",
+  "start": 983.99,
+  "duration": 7.8
+ },
+ {
+  "text": "let's say you are a ThinkPad node it",
+  "start": 987.86,
+  "duration": 6.81
+ },
+ {
+  "text": "will tell you that your level is two so",
+  "start": 991.79,
+  "duration": 5.73
+ },
+ {
+  "text": "just see ThinkPad here is at level two",
+  "start": 994.67,
+  "duration": 5.94
+ },
+ {
+  "text": "laptop is a level one so it will just",
+  "start": 997.52,
+  "duration": 5.04
+ },
+ {
+  "text": "tell you that now how can you tell you",
+  "start": 1000.61,
+  "duration": 6.06
+ },
+ {
+  "text": "that so one idea is you can count number",
+  "start": 1002.56,
+  "duration": 4.92
+ },
+ {
+  "text": "of parents",
+  "start": 1006.67,
+  "duration": 5.07
+ },
+ {
+  "text": "so for thing pair laptop and electronics",
+  "start": 1007.48,
+  "duration": 6.93
+ },
+ {
+  "text": "these are the ancestors or parents that",
+  "start": 1011.74,
+  "duration": 6.96
+ },
+ {
+  "text": "you have so if you have if you can just",
+  "start": 1014.41,
+  "duration": 6.27
+ },
+ {
+  "text": "simply count number of your ancestors",
+  "start": 1018.7,
+  "duration": 3.81
+ },
+ {
+  "text": "then that will get your level so for",
+  "start": 1020.68,
+  "duration": 5.1
+ },
+ {
+  "text": "ThinkPad laptop an electronic - so",
+  "start": 1022.51,
+  "duration": 6.39
+ },
+ {
+  "text": "that's your level - for laptop there is",
+  "start": 1025.78,
+  "duration": 5.49
+ },
+ {
+  "text": "only one ancestor which is electronics",
+  "start": 1028.9,
+  "duration": 5.58
+ },
+ {
+  "text": "hence the Labour one and for electronics",
+  "start": 1031.27,
+  "duration": 5.04
+ },
+ {
+  "text": "there is no pair and hence the level",
+  "start": 1034.48,
+  "duration": 5.18
+ },
+ {
+  "text": "zero so all I need to do is count my",
+  "start": 1036.31,
+  "duration": 6.21
+ },
+ {
+  "text": "ancestors and how do I count that well",
+  "start": 1039.66,
+  "duration": 7.75
+ },
+ {
+  "text": "you have parent property here so we can",
+  "start": 1042.52,
+  "duration": 9.18
+ },
+ {
+  "text": "just we can do this we can initialize a",
+  "start": 1047.41,
+  "duration": 5.79
+ },
+ {
+  "text": "level variable to zero",
+  "start": 1051.7,
+  "duration": 4.98
+ },
+ {
+  "text": "and we can say okay might be is self dot",
+  "start": 1053.2,
+  "duration": 9.51
+ },
+ {
+  "text": "parent and while P P is equal to P",
+  "start": 1056.68,
+  "duration": 12.93
+ },
+ {
+  "text": "our parent so you keep on going through",
+  "start": 1062.71,
+  "duration": 9.54
+ },
+ {
+  "text": "your parents and you increase your level",
+  "start": 1069.61,
+  "duration": 7.14
+ },
+ {
+  "text": "and this will be your rebel so return",
+  "start": 1072.25,
+  "duration": 7.83
+ },
+ {
+  "text": "that lever so in this love I loop what",
+  "start": 1076.75,
+  "duration": 7.95
+ },
+ {
+  "text": "we did is we assign P to P dot pattern",
+  "start": 1080.08,
+  "duration": 8.16
+ },
+ {
+  "text": "so just going by this example first we",
+  "start": 1084.7,
+  "duration": 7.469
+ },
+ {
+  "text": "same for MacBook my P is P dot parent so",
+  "start": 1088.24,
+  "duration": 6.179
+ },
+ {
+  "text": "your P will come here then P comes here",
+  "start": 1092.169,
+  "duration": 4.801
+ },
+ {
+  "text": "then this guy doesn't have any parent so",
+  "start": 1094.419,
+  "duration": 5.25
+ },
+ {
+  "text": "it will stop and in that loop we can",
+  "start": 1096.97,
+  "duration": 5.79
+ },
+ {
+  "text": "increase this level counter Y so let's",
+  "start": 1099.669,
+  "duration": 8.061
+ },
+ {
+  "text": "try this out so I'm going to probably",
+  "start": 1102.76,
+  "duration": 4.97
+ },
+ {
+  "text": "instead of printing the tree I can print",
+  "start": 1108.179,
+  "duration": 10.651
+ },
+ {
+  "text": "root level so rude dot get level okay",
+  "start": 1112.299,
+  "duration": 11.431
+ },
+ {
+  "text": "let's print that and see what happens so",
+  "start": 1118.83,
+  "duration": 8.41
+ },
+ {
+  "text": "root level is 0 that's what you expected",
+  "start": 1123.73,
+  "duration": 8.16
+ },
+ {
+  "text": "okay so that part works fine how about I",
+  "start": 1127.24,
+  "duration": 12.03
+ },
+ {
+  "text": "print the level of my let's say TV okay",
+  "start": 1131.89,
+  "duration": 13.169
+ },
+ {
+  "text": "so here I can say print TV dot get level",
+  "start": 1139.27,
+  "duration": 10.05
+ },
+ {
+  "text": "and when I run it I get one so looks",
+  "start": 1145.059,
+  "duration": 7.081
+ },
+ {
+  "text": "like this level is working okay alright",
+  "start": 1149.32,
+  "duration": 5.969
+ },
+ {
+  "text": "so now how do we use level function or",
+  "start": 1152.14,
+  "duration": 7.2
+ },
+ {
+  "text": "to do a pretty printing of our tree in",
+  "start": 1155.289,
+  "duration": 7.02
+ },
+ {
+  "text": "print free function all we need is in",
+  "start": 1159.34,
+  "duration": 6.15
+ },
+ {
+  "text": "front of self dot data we need to print",
+  "start": 1162.309,
+  "duration": 6.691
+ },
+ {
+  "text": "some prefix okay and that prefix will be",
+  "start": 1165.49,
+  "duration": 7.11
+ },
+ {
+  "text": "number of spaces based on the level so",
+  "start": 1169.0,
+  "duration": 4.02
+ },
+ {
+  "text": "well",
+  "start": 1172.6,
+  "duration": 2.939
+ },
+ {
+  "text": "based on the level meaning I can get",
+  "start": 1173.02,
+  "duration": 7.889
+ },
+ {
+  "text": "this self dot level okay and for each",
+  "start": 1175.539,
+  "duration": 11.64
+ },
+ {
+  "text": "level let's say I give two spaces for",
+  "start": 1180.909,
+  "duration": 8.101
+ },
+ {
+  "text": "example now how do you get give two",
+  "start": 1187.179,
+  "duration": 5.6
+ },
+ {
+  "text": "spaces so if you do this",
+  "start": 1189.01,
+  "duration": 3.769
+ },
+ {
+  "text": "spaces okay so if you do this what's",
+  "start": 1193.16,
+  "duration": 7.26
+ },
+ {
+  "text": "gonna happen is if your level is too it",
+  "start": 1196.64,
+  "duration": 8.28
+ },
+ {
+  "text": "will initialize those two spaces like",
+  "start": 1200.42,
+  "duration": 7.05
+ },
+ {
+  "text": "but I mean I'm not using Excel to space",
+  "start": 1204.92,
+  "duration": 4.65
+ },
+ {
+  "text": "but for each space I am doing three okay",
+  "start": 1207.47,
+  "duration": 4.05
+ },
+ {
+  "text": "let me remove it just to avoid any",
+  "start": 1209.57,
+  "duration": 4.38
+ },
+ {
+  "text": "confusion okay so if my level is two two",
+  "start": 1211.52,
+  "duration": 5.4
+ },
+ {
+  "text": "spaces level is one one space pretty",
+  "start": 1213.95,
+  "duration": 5.61
+ },
+ {
+  "text": "simple okay let's just print this space",
+  "start": 1216.92,
+  "duration": 7.23
+ },
+ {
+  "text": "is first so I am doing printing spaces",
+  "start": 1219.56,
+  "duration": 8.73
+ },
+ {
+  "text": "and I forgot to uncomment this core of",
+  "start": 1224.15,
+  "duration": 10.92
+ },
+ {
+  "text": "course so see nice so now at least I am",
+  "start": 1228.29,
+  "duration": 10.32
+ },
+ {
+  "text": "seeing one space based on my category so",
+  "start": 1235.07,
+  "duration": 5.9
+ },
+ {
+  "text": "now this looks like a hierarchical tree",
+  "start": 1238.61,
+  "duration": 5.55
+ },
+ {
+  "text": "just to make visualization more better",
+  "start": 1240.97,
+  "duration": 7.56
+ },
+ {
+  "text": "maybe we can add more space okay so here",
+  "start": 1244.16,
+  "duration": 7.08
+ },
+ {
+  "text": "for each level I was adding one space",
+  "start": 1248.53,
+  "duration": 5.26
+ },
+ {
+  "text": "but what if for each level I add three",
+  "start": 1251.24,
+  "duration": 7.17
+ },
+ {
+  "text": "space so when you run this three see you",
+  "start": 1253.79,
+  "duration": 7.71
+ },
+ {
+  "text": "have more spacing okay if you add let's",
+  "start": 1258.41,
+  "duration": 6.72
+ },
+ {
+  "text": "say more space here it's gonna just",
+  "start": 1261.5,
+  "duration": 5.9
+ },
+ {
+  "text": "increase the indentation you see",
+  "start": 1265.13,
+  "duration": 7.02
+ },
+ {
+  "text": "so that's the goal here now we don't",
+  "start": 1267.4,
+  "duration": 7.51
+ },
+ {
+  "text": "want just pieces we want it to look a",
+  "start": 1272.15,
+  "duration": 5.28
+ },
+ {
+  "text": "little better so we can just create this",
+  "start": 1274.91,
+  "duration": 5.52
+ },
+ {
+  "text": "prefix variable and we can say that will",
+  "start": 1277.43,
+  "duration": 7.41
+ },
+ {
+  "text": "be space is plus you know use some",
+  "start": 1280.43,
+  "duration": 8.21
+ },
+ {
+  "text": "character to represent hierarchy and",
+  "start": 1284.84,
+  "duration": 7.29
+ },
+ {
+  "text": "that will do if self dot parent because",
+  "start": 1288.64,
+  "duration": 5.23
+ },
+ {
+  "text": "for the root node I don't want to do",
+  "start": 1292.13,
+  "duration": 2.94
+ },
+ {
+  "text": "anything okay",
+  "start": 1293.87,
+  "duration": 5.64
+ },
+ {
+  "text": "so if the node is root node then this is",
+  "start": 1295.07,
+  "duration": 5.52
+ },
+ {
+  "text": "a ternary operator",
+  "start": 1299.51,
+  "duration": 7.17
+ },
+ {
+  "text": "in Python so I'm having my prefix here",
+  "start": 1300.59,
+  "duration": 9.99
+ },
+ {
+  "text": "okay and when I run the code my tree is",
+  "start": 1306.68,
+  "duration": 7.56
+ },
+ {
+  "text": "printed so nicely excellent and good job",
+  "start": 1310.58,
+  "duration": 6.6
+ },
+ {
+  "text": "alright that's all I had for this video",
+  "start": 1314.24,
+  "duration": 5.25
+ },
+ {
+  "text": "as usual I have an interesting exercise",
+  "start": 1317.18,
+  "duration": 4.5
+ },
+ {
+  "text": "for you I'm going to provide a link of",
+  "start": 1319.49,
+  "duration": 3.57
+ },
+ {
+  "text": "this exercise in the video description",
+  "start": 1321.68,
+  "duration": 4.599
+ },
+ {
+  "text": "so don't forget to check it out",
+  "start": 1323.06,
+  "duration": 7.419
+ },
+ {
+  "text": "here I have given the hierarchy of",
+  "start": 1326.279,
+  "duration": 7.171
+ },
+ {
+  "text": "company's management and you want to",
+  "start": 1330.479,
+  "duration": 5.13
+ },
+ {
+  "text": "build a tree using the same class that",
+  "start": 1333.45,
+  "duration": 4.949
+ },
+ {
+  "text": "we use in this tutorial and I'm gonna",
+  "start": 1335.609,
+  "duration": 5.07
+ },
+ {
+  "text": "provide that class link in the video",
+  "start": 1338.399,
+  "duration": 3.99
+ },
+ {
+  "text": "description as well so you can just",
+  "start": 1340.679,
+  "duration": 5.521
+ },
+ {
+  "text": "extend that class and build this tree",
+  "start": 1342.389,
+  "duration": 5.431
+ },
+ {
+  "text": "now this tree is little different",
+  "start": 1346.2,
+  "duration": 4.5
+ },
+ {
+  "text": "because this tree has the name of the",
+  "start": 1347.82,
+  "duration": 4.829
+ },
+ {
+  "text": "person and the designation",
+  "start": 1350.7,
+  "duration": 5.339
+ },
+ {
+  "text": "okay so nillable here is CEO chin - CTO",
+  "start": 1352.649,
+  "duration": 8.19
+ },
+ {
+  "text": "and so on now your goal as part of this",
+  "start": 1356.039,
+  "duration": 8.791
+ },
+ {
+  "text": "exercise would be to write this kind of",
+  "start": 1360.839,
+  "duration": 6.51
+ },
+ {
+  "text": "code which can take what do you want to",
+  "start": 1364.83,
+  "duration": 4.319
+ },
+ {
+  "text": "print like what kind of tree you want to",
+  "start": 1367.349,
+  "duration": 3.57
+ },
+ {
+  "text": "print if you say I want to print only",
+  "start": 1369.149,
+  "duration": 4.921
+ },
+ {
+  "text": "names then it should print this this",
+  "start": 1370.919,
+  "duration": 5.85
+ },
+ {
+  "text": "middle tree if you say I want to print",
+  "start": 1374.07,
+  "duration": 5.059
+ },
+ {
+  "text": "only designation it should print this",
+  "start": 1376.769,
+  "duration": 6.54
+ },
+ {
+  "text": "where it's just organization chart for",
+  "start": 1379.129,
+  "duration": 6.61
+ },
+ {
+  "text": "designation if you say both it will",
+  "start": 1383.309,
+  "duration": 4.021
+ },
+ {
+  "text": "print name as well as the designation",
+  "start": 1385.739,
+  "duration": 4.89
+ },
+ {
+  "text": "okay now I have a solution link here but",
+  "start": 1387.33,
+  "duration": 6.029
+ },
+ {
+  "text": "I expect that you work on this on your",
+  "start": 1390.629,
+  "duration": 3.54
+ },
+ {
+  "text": "own first",
+  "start": 1393.359,
+  "duration": 3.57
+ },
+ {
+  "text": "if you directly look at solution then",
+  "start": 1394.169,
+  "duration": 5.67
+ },
+ {
+  "text": "I'm gonna inject coronavirus in your",
+  "start": 1396.929,
+  "duration": 4.92
+ },
+ {
+  "text": "computer and your computer will get a",
+  "start": 1399.839,
+  "duration": 4.44
+ },
+ {
+  "text": "high fever so if you want to prevent",
+  "start": 1401.849,
+  "duration": 6.26
+ },
+ {
+  "text": "that please work on it on your own first",
+  "start": 1404.279,
+  "duration": 7.89
+ },
+ {
+  "text": "before clicking on this sacred link the",
+  "start": 1408.109,
+  "duration": 6.4
+ },
+ {
+  "text": "second exercise I have is let's say you",
+  "start": 1412.169,
+  "duration": 5.161
+ },
+ {
+  "text": "have this location hierarchy for",
+  "start": 1414.509,
+  "duration": 4.74
+ },
+ {
+  "text": "different countries States cities and so",
+  "start": 1417.33,
+  "duration": 5.339
+ },
+ {
+  "text": "on for that you need to build again a",
+  "start": 1419.249,
+  "duration": 6.81
+ },
+ {
+  "text": "tree using the tree class but in this",
+  "start": 1422.669,
+  "duration": 5.64
+ },
+ {
+  "text": "tree class you are going to extend print",
+  "start": 1426.059,
+  "duration": 5.011
+ },
+ {
+  "text": "tree method to take level as an input so",
+  "start": 1428.309,
+  "duration": 5.79
+ },
+ {
+  "text": "when you when you say only print my tree",
+  "start": 1431.07,
+  "duration": 5.459
+ },
+ {
+  "text": "for level one it will print this but if",
+  "start": 1434.099,
+  "duration": 4.74
+ },
+ {
+  "text": "you say print mile ever print my tree",
+  "start": 1436.529,
+  "duration": 4.74
+ },
+ {
+  "text": "for level two it will print two levels",
+  "start": 1438.839,
+  "duration": 6.27
+ },
+ {
+  "text": "and three will print all three levels",
+  "start": 1441.269,
+  "duration": 6.27
+ },
+ {
+  "text": "all right so work on this exercise I'm",
+  "start": 1445.109,
+  "duration": 5.39
+ },
+ {
+  "text": "going to build few more tutorials on",
+  "start": 1447.539,
+  "duration": 5.7
+ },
+ {
+  "text": "binary tree binary search tree and all",
+  "start": 1450.499,
+  "duration": 5.441
+ },
+ {
+  "text": "of that this was just about general",
+  "start": 1453.239,
+  "duration": 5.52
+ },
+ {
+  "text": "trees alright thank you very much for",
+  "start": 1455.94,
+  "duration": 3.359
+ },
+ {
+  "text": "watching",
+  "start": 1458.759,
+  "duration": 1.111
+ },
+ {
+  "text": "if",
+  "start": 1459.299,
+  "duration": 2.251
+ },
+ {
+  "text": "if you liked this tutorial please give",
+  "start": 1459.87,
+  "duration": 4.14
+ },
+ {
+  "text": "it a thumbs up or leave a command so",
+  "start": 1461.55,
+  "duration": 4.74
+ },
+ {
+  "text": "that I know if I need to change anything",
+  "start": 1464.01,
+  "duration": 6.44
+ },
+ {
+  "text": "or not alright thank you",
+  "start": 1466.29,
+  "duration": 4.16
+ }
+]

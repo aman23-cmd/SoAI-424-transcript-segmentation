@@ -1,0 +1,2322 @@
+[
+ {
+  "text": "if you're struggling learning Java I",
+  "start": 0.0,
+  "duration": 2.879
+ },
+ {
+  "text": "understand how you're feeling it can",
+  "start": 1.839,
+  "duration": 2.561
+ },
+ {
+  "text": "feel like everyone around you is some",
+  "start": 2.879,
+  "duration": 3.4
+ },
+ {
+  "text": "kind of programming genius who just gets",
+  "start": 4.4,
+  "duration": 3.359
+ },
+ {
+  "text": "everything with no problem at all and",
+  "start": 6.279,
+  "duration": 2.961
+ },
+ {
+  "text": "you feel like you must be the only one",
+  "start": 7.759,
+  "duration": 2.641
+ },
+ {
+  "text": "having trouble with it you are",
+  "start": 9.24,
+  "duration": 2.96
+ },
+ {
+  "text": "absolutely not alone and you're in the",
+  "start": 10.4,
+  "duration": 3.84
+ },
+ {
+  "text": "right place I remember in my first Java",
+  "start": 12.2,
+  "duration": 4.12
+ },
+ {
+  "text": "class in college I really struggled to",
+  "start": 14.24,
+  "duration": 3.32
+ },
+ {
+  "text": "understand some of just the basic",
+  "start": 16.32,
+  "duration": 2.879
+ },
+ {
+  "text": "concepts and really just felt",
+  "start": 17.56,
+  "duration": 2.959
+ },
+ {
+  "text": "overwhelmed but now I've been",
+  "start": 19.199,
+  "duration": 3.041
+ },
+ {
+  "text": "programming in Java for a living for the",
+  "start": 20.519,
+  "duration": 3.201
+ },
+ {
+  "text": "past 10 years and I want to make sure",
+  "start": 22.24,
+  "duration": 2.84
+ },
+ {
+  "text": "you don't have to struggle the same way",
+  "start": 23.72,
+  "duration": 3.12
+ },
+ {
+  "text": "I did my name is John and I love sharing",
+  "start": 25.08,
+  "duration": 3.279
+ },
+ {
+  "text": "what I've learned about Java in a clear",
+  "start": 26.84,
+  "duration": 2.759
+ },
+ {
+  "text": "and understandable way so please",
+  "start": 28.359,
+  "duration": 2.521
+ },
+ {
+  "text": "consider subscribing if you'd like to",
+  "start": 29.599,
+  "duration": 3.201
+ },
+ {
+  "text": "see more helpful Java videos in this",
+  "start": 30.88,
+  "duration": 3.32
+ },
+ {
+  "text": "video we'll go over everything you need",
+  "start": 32.8,
+  "duration": 3.04
+ },
+ {
+  "text": "to know to get started writing great",
+  "start": 34.2,
+  "duration": 3.28
+ },
+ {
+  "text": "Java programs before you can code",
+  "start": 35.84,
+  "duration": 2.879
+ },
+ {
+  "text": "anything in Java there's a couple of",
+  "start": 37.48,
+  "duration": 2.36
+ },
+ {
+  "text": "things you have to have installed if",
+  "start": 38.719,
+  "duration": 2.52
+ },
+ {
+  "text": "you've already done that awesome and if",
+  "start": 39.84,
+  "duration": 2.92
+ },
+ {
+  "text": "not it's super easy it just takes a few",
+  "start": 41.239,
+  "duration": 2.84
+ },
+ {
+  "text": "minutes I have a video here going",
+  "start": 42.76,
+  "duration": 2.56
+ },
+ {
+  "text": "through the whole process one of the",
+  "start": 44.079,
+  "duration": 2.441
+ },
+ {
+  "text": "things you'll want to install is called",
+  "start": 45.32,
+  "duration": 3.079
+ },
+ {
+  "text": "an IDE an integrated development",
+  "start": 46.52,
+  "duration": 3.519
+ },
+ {
+  "text": "environment and that's what I have open",
+  "start": 48.399,
+  "duration": 3.281
+ },
+ {
+  "text": "here the name sounds really complicated",
+  "start": 50.039,
+  "duration": 3.0
+ },
+ {
+  "text": "but it's basically just a program that",
+  "start": 51.68,
+  "duration": 2.92
+ },
+ {
+  "text": "makes it easier to write code kind of",
+  "start": 53.039,
+  "duration": 3.16
+ },
+ {
+  "text": "like Microsoft Word makes it easier to",
+  "start": 54.6,
+  "duration": 3.439
+ },
+ {
+  "text": "write School papers here the IDE that",
+  "start": 56.199,
+  "duration": 3.441
+ },
+ {
+  "text": "I'm using is called Eclipse basically",
+  "start": 58.039,
+  "duration": 3.121
+ },
+ {
+  "text": "we're going to write our Java programs",
+  "start": 59.64,
+  "duration": 3.16
+ },
+ {
+  "text": "here in eclipse and then it is going to",
+  "start": 61.16,
+  "duration": 3.079
+ },
+ {
+  "text": "take our programs and automatically",
+  "start": 62.8,
+  "duration": 2.92
+ },
+ {
+  "text": "translate them into a format the",
+  "start": 64.239,
+  "duration": 3.121
+ },
+ {
+  "text": "computer can understand something called",
+  "start": 65.72,
+  "duration": 3.16
+ },
+ {
+  "text": "bite code you know essentially the ones",
+  "start": 67.36,
+  "duration": 3.439
+ },
+ {
+  "text": "and zeros that make the computer happy",
+  "start": 68.88,
+  "duration": 3.239
+ },
+ {
+  "text": "and it's going to run it when you open",
+  "start": 70.799,
+  "duration": 3.0
+ },
+ {
+  "text": "Eclipse to get started creating a Java",
+  "start": 72.119,
+  "duration": 3.121
+ },
+ {
+  "text": "program just right click here in this",
+  "start": 73.799,
+  "duration": 3.441
+ },
+ {
+  "text": "area called the package Explorer and go",
+  "start": 75.24,
+  "duration": 4.16
+ },
+ {
+  "text": "to new Java project you can give it",
+  "start": 77.24,
+  "duration": 3.519
+ },
+ {
+  "text": "whatever name you want we'll just call",
+  "start": 79.4,
+  "duration": 4.12
+ },
+ {
+  "text": "it a project pineapple you can uncheck",
+  "start": 80.759,
+  "duration": 4.241
+ },
+ {
+  "text": "this module thing down here we don't",
+  "start": 83.52,
+  "duration": 3.2
+ },
+ {
+  "text": "need that then click finish you can see",
+  "start": 85.0,
+  "duration": 3.079
+ },
+ {
+  "text": "it created our project for us here",
+  "start": 86.72,
+  "duration": 2.96
+ },
+ {
+  "text": "project pineapple then you can expand",
+  "start": 88.079,
+  "duration": 3.601
+ },
+ {
+  "text": "this drop down and right click this SRC",
+  "start": 89.68,
+  "duration": 3.799
+ },
+ {
+  "text": "folder here which stands for source and",
+  "start": 91.68,
+  "duration": 4.479
+ },
+ {
+  "text": "go to new class a class is basically",
+  "start": 93.479,
+  "duration": 4.561
+ },
+ {
+  "text": "just a fancy name for a Java file give",
+  "start": 96.159,
+  "duration": 3.32
+ },
+ {
+  "text": "that a name too whatever you want like",
+  "start": 98.04,
+  "duration": 3.68
+ },
+ {
+  "text": "awesome Java program and you want to",
+  "start": 99.479,
+  "duration": 3.441
+ },
+ {
+  "text": "check this box down here that says",
+  "start": 101.72,
+  "duration": 3.6
+ },
+ {
+  "text": "public static void main string args",
+  "start": 102.92,
+  "duration": 3.479
+ },
+ {
+  "text": "we'll talk a little more about what that",
+  "start": 105.32,
+  "duration": 2.6
+ },
+ {
+  "text": "means later then click finish and then",
+  "start": 106.399,
+  "duration": 3.121
+ },
+ {
+  "text": "Eclipse will automatically generate this",
+  "start": 107.92,
+  "duration": 3.239
+ },
+ {
+  "text": "kind of framework for a working Java",
+  "start": 109.52,
+  "duration": 3.239
+ },
+ {
+  "text": "program for you now all of these",
+  "start": 111.159,
+  "duration": 3.401
+ },
+ {
+  "text": "programming looking terms and keywords",
+  "start": 112.759,
+  "duration": 3.32
+ },
+ {
+  "text": "might feel really intimidating but",
+  "start": 114.56,
+  "duration": 3.12
+ },
+ {
+  "text": "really all this is saying is hey Java",
+  "start": 116.079,
+  "duration": 3.121
+ },
+ {
+  "text": "I've got this new program called awesome",
+  "start": 117.68,
+  "duration": 3.6
+ },
+ {
+  "text": "Java program and when I tell you to run",
+  "start": 119.2,
+  "duration": 3.4
+ },
+ {
+  "text": "here's all the stuff that I want you to",
+  "start": 121.28,
+  "duration": 2.759
+ },
+ {
+  "text": "do this whole section here is what we",
+  "start": 122.6,
+  "duration": 3.0
+ },
+ {
+  "text": "call the main method and all the",
+  "start": 124.039,
+  "duration": 3.321
+ },
+ {
+  "text": "commands we put in between these two",
+  "start": 125.6,
+  "duration": 3.4
+ },
+ {
+  "text": "curly brackets in the main method are",
+  "start": 127.36,
+  "duration": 3.0
+ },
+ {
+  "text": "what it's going to do when we tell it to",
+  "start": 129.0,
+  "duration": 2.44
+ },
+ {
+  "text": "run so that's where we're going to be",
+  "start": 130.36,
+  "duration": 2.64
+ },
+ {
+  "text": "writing most of our code this line here",
+  "start": 131.44,
+  "duration": 2.72
+ },
+ {
+  "text": "with the two slashes is just an",
+  "start": 133.0,
+  "duration": 2.44
+ },
+ {
+  "text": "automatically generated thing that we",
+  "start": 134.16,
+  "duration": 2.64
+ },
+ {
+  "text": "don't need so we can just get rid of it",
+  "start": 135.44,
+  "duration": 2.879
+ },
+ {
+  "text": "just about everything we'll do in Java",
+  "start": 136.8,
+  "duration": 3.4
+ },
+ {
+  "text": "revolves around creating and using",
+  "start": 138.319,
+  "duration": 3.92
+ },
+ {
+  "text": "things called variables variables are",
+  "start": 140.2,
+  "duration": 3.84
+ },
+ {
+  "text": "just used to store data so here's an",
+  "start": 142.239,
+  "duration": 5.28
+ },
+ {
+  "text": "example int my int equals 7 now",
+  "start": 144.04,
+  "duration": 6.279
+ },
+ {
+  "text": "variables have a name a type and a value",
+  "start": 147.519,
+  "duration": 4.641
+ },
+ {
+  "text": "for this variable int is the type it",
+  "start": 150.319,
+  "duration": 3.801
+ },
+ {
+  "text": "stands for integer int is basically just",
+  "start": 152.16,
+  "duration": 4.04
+ },
+ {
+  "text": "a number this my int is the name of the",
+  "start": 154.12,
+  "duration": 3.479
+ },
+ {
+  "text": "variable we can give it whatever name we",
+  "start": 156.2,
+  "duration": 3.759
+ },
+ {
+  "text": "want and this equals 7 here is giving",
+  "start": 157.599,
+  "duration": 4.521
+ },
+ {
+  "text": "this my int the value of seven so this",
+  "start": 159.959,
+  "duration": 4.041
+ },
+ {
+  "text": "just says Hey Java I have a number here",
+  "start": 162.12,
+  "duration": 4.08
+ },
+ {
+  "text": "I want to call it my int and please give",
+  "start": 164.0,
+  "duration": 4.159
+ },
+ {
+  "text": "it the value of seven to start out with",
+  "start": 166.2,
+  "duration": 3.72
+ },
+ {
+  "text": "and then we have this semicolon in Java",
+  "start": 168.159,
+  "duration": 3.281
+ },
+ {
+  "text": "most lines will end with a semicolon",
+  "start": 169.92,
+  "duration": 3.08
+ },
+ {
+  "text": "it's just telling Java that's the end of",
+  "start": 171.44,
+  "duration": 3.56
+ },
+ {
+  "text": "the statement now anywhere after that",
+  "start": 173.0,
+  "duration": 4.04
+ },
+ {
+  "text": "line in our program we can get the value",
+  "start": 175.0,
+  "duration": 3.72
+ },
+ {
+  "text": "stored in that variable just by using",
+  "start": 177.04,
+  "duration": 3.119
+ },
+ {
+  "text": "its name for example if we we want to",
+  "start": 178.72,
+  "duration": 3.239
+ },
+ {
+  "text": "just print it out the command to print",
+  "start": 180.159,
+  "duration": 4.601
+ },
+ {
+  "text": "something out in Java is",
+  "start": 181.959,
+  "duration": 5.64
+ },
+ {
+  "text": "system.out.println and in parenthesis we",
+  "start": 184.76,
+  "duration": 5.52
+ },
+ {
+  "text": "specify the name of that variable my int",
+  "start": 187.599,
+  "duration": 4.28
+ },
+ {
+  "text": "and we end with a semicolon and we can",
+  "start": 190.28,
+  "duration": 3.76
+ },
+ {
+  "text": "click save and then click run to run our",
+  "start": 191.879,
+  "duration": 3.601
+ },
+ {
+  "text": "program and we see our output of the",
+  "start": 194.04,
+  "duration": 3.08
+ },
+ {
+  "text": "program here in our console so it just",
+  "start": 195.48,
+  "duration": 3.56
+ },
+ {
+  "text": "prints out the value of this my int",
+  "start": 197.12,
+  "duration": 4.0
+ },
+ {
+  "text": "variable which is seven int isn't the",
+  "start": 199.04,
+  "duration": 4.0
+ },
+ {
+  "text": "only type of variable we can create for",
+  "start": 201.12,
+  "duration": 3.32
+ },
+ {
+  "text": "example if you want to create a decimal",
+  "start": 203.04,
+  "duration": 3.04
+ },
+ {
+  "text": "number you can use double let's say we",
+  "start": 204.44,
+  "duration": 3.4
+ },
+ {
+  "text": "want to make a shoe size double shoe",
+  "start": 206.08,
+  "duration": 4.159
+ },
+ {
+  "text": "size equals 9.5 if you want to store a",
+  "start": 207.84,
+  "duration": 5.119
+ },
+ {
+  "text": "character you can use the Char type Char",
+  "start": 210.239,
+  "duration": 6.08
+ },
+ {
+  "text": "my initial equals J that'll be in single",
+  "start": 212.959,
+  "duration": 5.161
+ },
+ {
+  "text": "quotes a lot of the magic and coding",
+  "start": 216.319,
+  "duration": 3.64
+ },
+ {
+  "text": "happens when we take these variables and",
+  "start": 218.12,
+  "duration": 3.36
+ },
+ {
+  "text": "have them interact with each other so we",
+  "start": 219.959,
+  "duration": 3.721
+ },
+ {
+  "text": "can take this myint variable and",
+  "start": 221.48,
+  "duration": 4.08
+ },
+ {
+  "text": "multiply it by the shoe size if we want",
+  "start": 223.68,
+  "duration": 3.72
+ },
+ {
+  "text": "and Java to multiply you just use star",
+  "start": 225.56,
+  "duration": 4.84
+ },
+ {
+  "text": "so my int times shoe size save and run",
+  "start": 227.4,
+  "duration": 4.479
+ },
+ {
+  "text": "it and we see that we get the result",
+  "start": 230.4,
+  "duration": 5.0
+ },
+ {
+  "text": "66.5 which is 7 * 9.5 and also instead",
+  "start": 231.879,
+  "duration": 5.36
+ },
+ {
+  "text": "of just printing out that result you can",
+  "start": 235.4,
+  "duration": 4.88
+ },
+ {
+  "text": "actually store the result of that calcul",
+  "start": 237.239,
+  "duration": 5.0
+ },
+ {
+  "text": "in another variable so we can say double",
+  "start": 240.28,
+  "duration": 5.48
+ },
+ {
+  "text": "result equals my int * shoe size all of",
+  "start": 242.239,
+  "duration": 5.881
+ },
+ {
+  "text": "these types so far int double and Char",
+  "start": 245.76,
+  "duration": 4.44
+ },
+ {
+  "text": "those are called primitive types in Java",
+  "start": 248.12,
+  "duration": 3.8
+ },
+ {
+  "text": "there are eight primitive types total in",
+  "start": 250.2,
+  "duration": 3.239
+ },
+ {
+  "text": "Java and I have a video going over all",
+  "start": 251.92,
+  "duration": 3.239
+ },
+ {
+  "text": "of them and how to use them in detail",
+  "start": 253.439,
+  "duration": 3.52
+ },
+ {
+  "text": "here Primitives are like the absolute",
+  "start": 255.159,
+  "duration": 3.721
+ },
+ {
+  "text": "basic types in Java like the Sticks and",
+  "start": 256.959,
+  "duration": 3.761
+ },
+ {
+  "text": "Stones you'll know it's a primitive type",
+  "start": 258.88,
+  "duration": 3.599
+ },
+ {
+  "text": "in Java if it starts with a lowercase",
+  "start": 260.72,
+  "duration": 3.44
+ },
+ {
+  "text": "letter every other type you'll use in",
+  "start": 262.479,
+  "duration": 3.841
+ },
+ {
+  "text": "Java is built on top of these primitive",
+  "start": 264.16,
+  "duration": 3.88
+ },
+ {
+  "text": "types but there are tons of other types",
+  "start": 266.32,
+  "duration": 3.159
+ },
+ {
+  "text": "you can use and you can even create your",
+  "start": 268.04,
+  "duration": 3.2
+ },
+ {
+  "text": "own pH like we'll see later probably the",
+  "start": 269.479,
+  "duration": 3.481
+ },
+ {
+  "text": "non-primitive type that you're going to",
+  "start": 271.24,
+  "duration": 4.08
+ },
+ {
+  "text": "use most is called string string",
+  "start": 272.96,
+  "duration": 4.959
+ },
+ {
+  "text": "variables are used to hold text string",
+  "start": 275.32,
+  "duration": 5.4
+ },
+ {
+  "text": "my name equals John for Strings you put",
+  "start": 277.919,
+  "duration": 4.241
+ },
+ {
+  "text": "them in double quotes instead of single",
+  "start": 280.72,
+  "duration": 3.0
+ },
+ {
+  "text": "quotes you can tell that string is not a",
+  "start": 282.16,
+  "duration": 2.96
+ },
+ {
+  "text": "primitive type because it starts with a",
+  "start": 283.72,
+  "duration": 3.039
+ },
+ {
+  "text": "capital S and also the Primitive types",
+  "start": 285.12,
+  "duration": 3.16
+ },
+ {
+  "text": "have a different coloring in Eclipse",
+  "start": 286.759,
+  "duration": 3.081
+ },
+ {
+  "text": "than other types do when you create a",
+  "start": 288.28,
+  "duration": 3.32
+ },
+ {
+  "text": "non-primitive variable like this there's",
+  "start": 289.84,
+  "duration": 3.32
+ },
+ {
+  "text": "also even more stuff you can do with it",
+  "start": 291.6,
+  "duration": 3.159
+ },
+ {
+  "text": "that can be different for each type to",
+  "start": 293.16,
+  "duration": 2.96
+ },
+ {
+  "text": "see what you can do with the variable if",
+  "start": 294.759,
+  "duration": 3.561
+ },
+ {
+  "text": "you're using a fancy IDE like Eclipse",
+  "start": 296.12,
+  "duration": 3.88
+ },
+ {
+  "text": "you can start out by just typing the",
+  "start": 298.32,
+  "duration": 3.64
+ },
+ {
+  "text": "variable name then type a period and",
+  "start": 300.0,
+  "duration": 3.56
+ },
+ {
+  "text": "you'll immediately see all the cool",
+  "start": 301.96,
+  "duration": 3.0
+ },
+ {
+  "text": "things you can do with this variable",
+  "start": 303.56,
+  "duration": 3.04
+ },
+ {
+  "text": "these are all called Methods and when we",
+  "start": 304.96,
+  "duration": 3.6
+ },
+ {
+  "text": "use any of them it's called calling a",
+  "start": 306.6,
+  "duration": 3.52
+ },
+ {
+  "text": "method as you're scrolling through these",
+  "start": 308.56,
+  "duration": 3.079
+ },
+ {
+  "text": "you can click one and you'll get a",
+  "start": 310.12,
+  "duration": 3.519
+ },
+ {
+  "text": "description of what that method does for",
+  "start": 311.639,
+  "duration": 3.761
+ },
+ {
+  "text": "example this length method says it",
+  "start": 313.639,
+  "duration": 3.361
+ },
+ {
+  "text": "Returns the length of the string and if",
+  "start": 315.4,
+  "duration": 3.12
+ },
+ {
+  "text": "we want to use it we just double click",
+  "start": 317.0,
+  "duration": 2.88
+ },
+ {
+  "text": "it or you can also just type it out if",
+  "start": 318.52,
+  "duration": 3.2
+ },
+ {
+  "text": "you want to so if we move this down here",
+  "start": 319.88,
+  "duration": 4.24
+ },
+ {
+  "text": "so we can print out the result of this",
+  "start": 321.72,
+  "duration": 4.479
+ },
+ {
+  "text": "method call it prints out four because",
+  "start": 324.12,
+  "duration": 4.48
+ },
+ {
+  "text": "John the value of the my name variable",
+  "start": 326.199,
+  "duration": 4.081
+ },
+ {
+  "text": "is four characters long but there are a",
+  "start": 328.6,
+  "duration": 3.36
+ },
+ {
+  "text": "ton of other methods available like for",
+  "start": 330.28,
+  "duration": 4.24
+ },
+ {
+  "text": "example there's one called two uppercase",
+  "start": 331.96,
+  "duration": 4.44
+ },
+ {
+  "text": "and if we use that it gives you an all",
+  "start": 334.52,
+  "duration": 3.64
+ },
+ {
+  "text": "uppercase version of that string and if",
+  "start": 336.4,
+  "duration": 3.12
+ },
+ {
+  "text": "you already have the method out here in",
+  "start": 338.16,
+  "duration": 2.56
+ },
+ {
+  "text": "your code and you want to remind",
+  "start": 339.52,
+  "duration": 2.959
+ },
+ {
+  "text": "yourself what it does you can just hover",
+  "start": 340.72,
+  "duration": 3.44
+ },
+ {
+  "text": "over the method name and a little popup",
+  "start": 342.479,
+  "duration": 3.16
+ },
+ {
+  "text": "will appear with the description one",
+  "start": 344.16,
+  "duration": 3.12
+ },
+ {
+  "text": "thing you can't do is you can't call a",
+  "start": 345.639,
+  "duration": 3.28
+ },
+ {
+  "text": "method on a primitive variable like my",
+  "start": 347.28,
+  "duration": 4.359
+ },
+ {
+  "text": "int here if I try to do my int dot",
+  "start": 348.919,
+  "duration": 4.321
+ },
+ {
+  "text": "nothing pops up it just doesn't work",
+  "start": 351.639,
+  "duration": 3.761
+ },
+ {
+  "text": "speaking of methods you can also create",
+  "start": 353.24,
+  "duration": 3.72
+ },
+ {
+  "text": "your own to create a new method here in",
+  "start": 355.4,
+  "duration": 2.96
+ },
+ {
+  "text": "the same Java file I'll type it out",
+  "start": 356.96,
+  "duration": 2.359
+ },
+ {
+  "text": "first and then we'll talk a bit about",
+  "start": 358.36,
+  "duration": 3.8
+ },
+ {
+  "text": "what it means means private static void",
+  "start": 359.319,
+  "duration": 4.761
+ },
+ {
+  "text": "burp this whole line here is called the",
+  "start": 362.16,
+  "duration": 3.759
+ },
+ {
+  "text": "method declaration and this part right",
+  "start": 364.08,
+  "duration": 3.64
+ },
+ {
+  "text": "here before the parenthesis is the name",
+  "start": 365.919,
+  "duration": 3.441
+ },
+ {
+  "text": "of the method here we called it burp and",
+  "start": 367.72,
+  "duration": 3.199
+ },
+ {
+  "text": "any code that we put between these two",
+  "start": 369.36,
+  "duration": 3.36
+ },
+ {
+  "text": "curly brackets is what it's going to do",
+  "start": 370.919,
+  "duration": 3.201
+ },
+ {
+  "text": "when this method is called let's just",
+  "start": 372.72,
+  "duration": 4.8
+ },
+ {
+  "text": "have it print out burp but if we go",
+  "start": 374.12,
+  "duration": 5.799
+ },
+ {
+  "text": "ahead and save and run our code now",
+  "start": 377.52,
+  "duration": 4.119
+ },
+ {
+  "text": "nothing happens nothing's printed out",
+  "start": 379.919,
+  "duration": 3.12
+ },
+ {
+  "text": "why is that that's because if you",
+  "start": 381.639,
+  "duration": 3.361
+ },
+ {
+  "text": "remember when we run our Java program",
+  "start": 383.039,
+  "duration": 3.841
+ },
+ {
+  "text": "Java just runs everything that we put",
+  "start": 385.0,
+  "duration": 3.96
+ },
+ {
+  "text": "inside our main method and right now",
+  "start": 386.88,
+  "duration": 3.52
+ },
+ {
+  "text": "there's nothing in here here that calls",
+  "start": 388.96,
+  "duration": 3.04
+ },
+ {
+  "text": "this other method that we created so",
+  "start": 390.4,
+  "duration": 3.359
+ },
+ {
+  "text": "let's change that now if we want to call",
+  "start": 392.0,
+  "duration": 3.84
+ },
+ {
+  "text": "this method all we have to do is use its",
+  "start": 393.759,
+  "duration": 4.361
+ },
+ {
+  "text": "name burp and we also need an open and",
+  "start": 395.84,
+  "duration": 4.12
+ },
+ {
+  "text": "close parenthesis whenever you see this",
+  "start": 398.12,
+  "duration": 3.68
+ },
+ {
+  "text": "open and close parenthesis you'll know",
+  "start": 399.96,
+  "duration": 3.639
+ },
+ {
+  "text": "that it's a method being called now if",
+  "start": 401.8,
+  "duration": 3.839
+ },
+ {
+  "text": "we save and run our program successfully",
+  "start": 403.599,
+  "duration": 3.641
+ },
+ {
+  "text": "burps so now we can have our program",
+  "start": 405.639,
+  "duration": 3.521
+ },
+ {
+  "text": "burp whenever we want just by calling",
+  "start": 407.24,
+  "duration": 3.799
+ },
+ {
+  "text": "burp of course a method can be a whole",
+  "start": 409.16,
+  "duration": 3.599
+ },
+ {
+  "text": "lot more complicated than this and a big",
+  "start": 411.039,
+  "duration": 3.481
+ },
+ {
+  "text": "reason to make a method is because you",
+  "start": 412.759,
+  "duration": 3.761
+ },
+ {
+  "text": "might have a whole big complicated chunk",
+  "start": 414.52,
+  "duration": 3.6
+ },
+ {
+  "text": "of code that you don't want to repeat",
+  "start": 416.52,
+  "duration": 2.88
+ },
+ {
+  "text": "package it up in a method and you can",
+  "start": 418.12,
+  "duration": 3.079
+ },
+ {
+  "text": "just just call it as many times you want",
+  "start": 419.4,
+  "duration": 3.44
+ },
+ {
+  "text": "from anywhere in your code just by using",
+  "start": 421.199,
+  "duration": 4.041
+ },
+ {
+  "text": "its name now a method can also take what",
+  "start": 422.84,
+  "duration": 4.639
+ },
+ {
+  "text": "is called parameters so for example if",
+  "start": 425.24,
+  "duration": 4.48
+ },
+ {
+  "text": "this method was called print name",
+  "start": 427.479,
+  "duration": 3.84
+ },
+ {
+  "text": "between these two parentheses is where",
+  "start": 429.72,
+  "duration": 3.039
+ },
+ {
+  "text": "you would put the parameters so let's",
+  "start": 431.319,
+  "duration": 3.401
+ },
+ {
+  "text": "say it had a string parameter that was",
+  "start": 432.759,
+  "duration": 4.041
+ },
+ {
+  "text": "called name and then it just printed out",
+  "start": 434.72,
+  "duration": 6.24
+ },
+ {
+  "text": "my name is plus name this plus is how",
+  "start": 436.8,
+  "duration": 6.04
+ },
+ {
+  "text": "you link two strings together in Java",
+  "start": 440.96,
+  "duration": 4.0
+ },
+ {
+  "text": "that's called concatenating strings but",
+  "start": 442.84,
+  "duration": 3.88
+ },
+ {
+  "text": "now when you call this print name method",
+  "start": 444.96,
+  "duration": 4.0
+ },
+ {
+  "text": "you have to pass in a value for that",
+  "start": 446.72,
+  "duration": 4.12
+ },
+ {
+  "text": "name paramet and you pass in that value",
+  "start": 448.96,
+  "duration": 3.2
+ },
+ {
+  "text": "by putting it between these two",
+  "start": 450.84,
+  "duration": 3.639
+ },
+ {
+  "text": "parentheses uh John and we can run it",
+  "start": 452.16,
+  "duration": 4.68
+ },
+ {
+  "text": "and see that it prints out my name is JN",
+  "start": 454.479,
+  "duration": 3.921
+ },
+ {
+  "text": "you can even take multiple parameters if",
+  "start": 456.84,
+  "duration": 3.24
+ },
+ {
+  "text": "you want just separate them by commas so",
+  "start": 458.4,
+  "duration": 4.359
+ },
+ {
+  "text": "I can also take in like int number and",
+  "start": 460.08,
+  "duration": 3.88
+ },
+ {
+  "text": "when you're calling it you just do the",
+  "start": 462.759,
+  "duration": 2.88
+ },
+ {
+  "text": "same thing you just separate the values",
+  "start": 463.96,
+  "duration": 3.32
+ },
+ {
+  "text": "that you're passing in with a comma if",
+  "start": 465.639,
+  "duration": 3.361
+ },
+ {
+  "text": "you want you can also have your method",
+  "start": 467.28,
+  "duration": 3.479
+ },
+ {
+  "text": "return a value right here in the method",
+  "start": 469.0,
+  "duration": 3.96
+ },
+ {
+  "text": "declaration where we have this void void",
+  "start": 470.759,
+  "duration": 4.241
+ },
+ {
+  "text": "means it's not returning any values but",
+  "start": 472.96,
+  "duration": 3.639
+ },
+ {
+  "text": "if you want it to return a value this is",
+  "start": 475.0,
+  "duration": 3.72
+ },
+ {
+  "text": "where we specify the type of the thing",
+  "start": 476.599,
+  "duration": 3.401
+ },
+ {
+  "text": "that it's going to return so if we want",
+  "start": 478.72,
+  "duration": 3.039
+ },
+ {
+  "text": "it to return a string we can just change",
+  "start": 480.0,
+  "duration": 3.0
+ },
+ {
+  "text": "this to a string but now we have to",
+  "start": 481.759,
+  "duration": 2.601
+ },
+ {
+  "text": "actually return a string somewhere in",
+  "start": 483.0,
+  "duration": 2.96
+ },
+ {
+  "text": "our method so what we can do instead of",
+  "start": 484.36,
+  "duration": 3.92
+ },
+ {
+  "text": "just printing out my name is blah we can",
+  "start": 485.96,
+  "duration": 5.799
+ },
+ {
+  "text": "just change this to return that value my",
+  "start": 488.28,
+  "duration": 5.479
+ },
+ {
+  "text": "name is blah the code that calls this",
+  "start": 491.759,
+  "duration": 3.88
+ },
+ {
+  "text": "can do whatever it wants with the string",
+  "start": 493.759,
+  "duration": 3.241
+ },
+ {
+  "text": "that's returned for example we could",
+  "start": 495.639,
+  "duration": 3.0
+ },
+ {
+  "text": "just print it out ourselves here or if",
+  "start": 497.0,
+  "duration": 3.72
+ },
+ {
+  "text": "we want since this returns a string we",
+  "start": 498.639,
+  "duration": 4.081
+ },
+ {
+  "text": "can actually save that resulting value",
+  "start": 500.72,
+  "duration": 3.72
+ },
+ {
+  "text": "in our own string variable so string",
+  "start": 502.72,
+  "duration": 4.0
+ },
+ {
+  "text": "name equals the result of this method",
+  "start": 504.44,
+  "duration": 3.759
+ },
+ {
+  "text": "call one of the most useful things",
+  "start": 506.72,
+  "duration": 3.12
+ },
+ {
+  "text": "you'll ever use in Java is called called",
+  "start": 508.199,
+  "duration": 3.12
+ },
+ {
+  "text": "conditional statements that's your basic",
+  "start": 509.84,
+  "duration": 3.6
+ },
+ {
+  "text": "if this then that conditional statements",
+  "start": 511.319,
+  "duration": 5.001
+ },
+ {
+  "text": "in Java will look like this if whatever",
+  "start": 513.44,
+  "duration": 5.079
+ },
+ {
+  "text": "condition we put in here is true run",
+  "start": 516.32,
+  "duration": 4.24
+ },
+ {
+  "text": "this stuff otherwise if whatever",
+  "start": 518.519,
+  "duration": 4.0
+ },
+ {
+  "text": "condition we put in here is true run",
+  "start": 520.56,
+  "duration": 3.479
+ },
+ {
+  "text": "this stuff and if neither one of those",
+  "start": 522.519,
+  "duration": 3.601
+ },
+ {
+  "text": "are the case run this and you don't",
+  "start": 524.039,
+  "duration": 3.721
+ },
+ {
+  "text": "necessarily need all three pieces with",
+  "start": 526.12,
+  "duration": 3.24
+ },
+ {
+  "text": "this you might just have an if you might",
+  "start": 527.76,
+  "duration": 3.519
+ },
+ {
+  "text": "just have an if else you don't need all",
+  "start": 529.36,
+  "duration": 3.24
+ },
+ {
+  "text": "three so what kind of conditions can we",
+  "start": 531.279,
+  "duration": 3.081
+ },
+ {
+  "text": "have in here so we could say like if",
+  "start": 532.6,
+  "duration": 6.44
+ },
+ {
+  "text": "name equals John then print this guy is",
+  "start": 534.36,
+  "duration": 7.32
+ },
+ {
+  "text": "awesome aome else if the name equals",
+  "start": 539.04,
+  "duration": 5.6
+ },
+ {
+  "text": "Larry this guy is okay I guess and if",
+  "start": 541.68,
+  "duration": 5.44
+ },
+ {
+  "text": "it's not John and not Larry PR I don't",
+  "start": 544.64,
+  "duration": 4.96
+ },
+ {
+  "text": "know this guy at all this example uses",
+  "start": 547.12,
+  "duration": 3.959
+ },
+ {
+  "text": "strings as its conditions but if you",
+  "start": 549.6,
+  "duration": 3.359
+ },
+ {
+  "text": "want to use the like a number as the",
+  "start": 551.079,
+  "duration": 3.44
+ },
+ {
+  "text": "condition you can do things like if",
+  "start": 552.959,
+  "duration": 4.521
+ },
+ {
+  "text": "number double equals 5 in Java you'll",
+  "start": 554.519,
+  "duration": 4.921
+ },
+ {
+  "text": "use double equals to check equality like",
+  "start": 557.48,
+  "duration": 3.52
+ },
+ {
+  "text": "this that's because the single equals is",
+  "start": 559.44,
+  "duration": 3.399
+ },
+ {
+  "text": "already being used for assigning values",
+  "start": 561.0,
+  "duration": 3.279
+ },
+ {
+  "text": "to variables so just remember to use",
+  "start": 562.839,
+  "duration": 2.961
+ },
+ {
+  "text": "double equals but with numbers you don't",
+  "start": 564.279,
+  "duration": 2.961
+ },
+ {
+  "text": "always just have to check for equals you",
+  "start": 565.8,
+  "duration": 3.08
+ },
+ {
+  "text": "can do other things like if the number",
+  "start": 567.24,
+  "duration": 4.36
+ },
+ {
+  "text": "is greater than 5 or less than 5 or if",
+  "start": 568.88,
+  "duration": 4.079
+ },
+ {
+  "text": "you want to say if the number is not",
+  "start": 571.6,
+  "duration": 3.679
+ },
+ {
+  "text": "equal to 5 you use exclamation point",
+  "start": 572.959,
+  "duration": 4.201
+ },
+ {
+  "text": "equals next if you want to be able to",
+  "start": 575.279,
+  "duration": 3.8
+ },
+ {
+  "text": "repeat a piece of code a whole bunch of",
+  "start": 577.16,
+  "duration": 3.64
+ },
+ {
+  "text": "times without actually copying and",
+  "start": 579.079,
+  "duration": 3.521
+ },
+ {
+  "text": "pasting the same code over and over and",
+  "start": 580.8,
+  "duration": 3.4
+ },
+ {
+  "text": "over again you can use what's called a",
+  "start": 582.6,
+  "duration": 3.88
+ },
+ {
+  "text": "loop one type of Loop in Java is a four",
+  "start": 584.2,
+  "duration": 5.36
+ },
+ {
+  "text": "Loop and it looks like this and I = 0 I",
+  "start": 586.48,
+  "duration": 5.56
+ },
+ {
+  "text": "less than 10 I ++ what this will do is",
+  "start": 589.56,
+  "duration": 4.279
+ },
+ {
+  "text": "run everything inside these curly",
+  "start": 592.04,
+  "duration": 4.2
+ },
+ {
+  "text": "brackets 10 times how it does that is it",
+  "start": 593.839,
+  "duration": 4.881
+ },
+ {
+  "text": "declares this variable I and says hey",
+  "start": 596.24,
+  "duration": 5.48
+ },
+ {
+  "text": "keep a loop while I is less than 10 and",
+  "start": 598.72,
+  "duration": 4.76
+ },
+ {
+  "text": "every time it goes through the loop",
+  "start": 601.72,
+  "duration": 4.52
+ },
+ {
+  "text": "increment I by one that's what this i++",
+  "start": 603.48,
+  "duration": 5.24
+ },
+ {
+  "text": "does so we can have it print out these",
+  "start": 606.24,
+  "duration": 5.8
+ },
+ {
+  "text": "pretzels are making me thirsty if we run",
+  "start": 608.72,
+  "duration": 5.04
+ },
+ {
+  "text": "it it'll print out these pretzels are",
+  "start": 612.04,
+  "duration": 4.039
+ },
+ {
+  "text": "making me thirsty 10 times and we can",
+  "start": 613.76,
+  "duration": 3.92
+ },
+ {
+  "text": "have this for Loop do this however many",
+  "start": 616.079,
+  "duration": 4.041
+ },
+ {
+  "text": "times we want so if we change this 10 to",
+  "start": 617.68,
+  "duration": 4.32
+ },
+ {
+  "text": "a thousand and run our program it'll",
+  "start": 620.12,
+  "duration": 4.159
+ },
+ {
+  "text": "print it out a thousand times one huge",
+  "start": 622.0,
+  "duration": 3.959
+ },
+ {
+  "text": "thing about Java is that it's an",
+  "start": 624.279,
+  "duration": 3.8
+ },
+ {
+  "text": "objectoriented programming language a",
+  "start": 625.959,
+  "duration": 3.721
+ },
+ {
+  "text": "big part of being objectoriented is that",
+  "start": 628.079,
+  "duration": 3.32
+ },
+ {
+  "text": "you can take a whole bunch of code and",
+  "start": 629.68,
+  "duration": 3.52
+ },
+ {
+  "text": "put it in another Java file called a",
+  "start": 631.399,
+  "duration": 3.68
+ },
+ {
+  "text": "class and you can use that code in some",
+  "start": 633.2,
+  "duration": 3.759
+ },
+ {
+  "text": "other Java file like your main file so",
+  "start": 635.079,
+  "duration": 3.641
+ },
+ {
+  "text": "let's do that now we can go over and",
+  "start": 636.959,
+  "duration": 3.721
+ },
+ {
+  "text": "right click on Source again and go to",
+  "start": 638.72,
+  "duration": 4.6
+ },
+ {
+  "text": "new class let's say we want to create a",
+  "start": 640.68,
+  "duration": 4.48
+ },
+ {
+  "text": "cat class so we'll call it cat and you",
+  "start": 643.32,
+  "duration": 3.72
+ },
+ {
+  "text": "can create a method in your class like",
+  "start": 645.16,
+  "duration": 5.28
+ },
+ {
+  "text": "this public static void dingdong which",
+  "start": 647.04,
+  "duration": 5.799
+ },
+ {
+  "text": "prints out ding dong this public keyword",
+  "start": 650.44,
+  "duration": 4.079
+ },
+ {
+  "text": "here makes it so this method can be",
+  "start": 652.839,
+  "duration": 3.881
+ },
+ {
+  "text": "called from any other Java file if you",
+  "start": 654.519,
+  "duration": 3.961
+ },
+ {
+  "text": "remember in our other method we used",
+  "start": 656.72,
+  "duration": 3.559
+ },
+ {
+  "text": "private private makes it so this method",
+  "start": 658.48,
+  "duration": 4.359
+ },
+ {
+  "text": "can only be called from within this file",
+  "start": 660.279,
+  "duration": 3.601
+ },
+ {
+  "text": "that was fine because that's all we",
+  "start": 662.839,
+  "duration": 2.721
+ },
+ {
+  "text": "needed it for but if you make it public",
+  "start": 663.88,
+  "duration": 3.24
+ },
+ {
+  "text": "it can be used anywhere so now we can",
+  "start": 665.56,
+  "duration": 3.6
+ },
+ {
+  "text": "call this cat dingdong method from our",
+  "start": 667.12,
+  "duration": 5.279
+ },
+ {
+  "text": "main program like this we just say cat.",
+  "start": 669.16,
+  "duration": 5.64
+ },
+ {
+  "text": "dingdong so you can absolutely use a",
+  "start": 672.399,
+  "duration": 4.361
+ },
+ {
+  "text": "separate class just like this a place to",
+  "start": 674.8,
+  "duration": 4.08
+ },
+ {
+  "text": "put other methods so they don't clutter",
+  "start": 676.76,
+  "duration": 4.04
+ },
+ {
+  "text": "up your main class but the main use of a",
+  "start": 678.88,
+  "duration": 3.959
+ },
+ {
+  "text": "separate class like this is actually as",
+  "start": 680.8,
+  "duration": 4.76
+ },
+ {
+  "text": "a blueprint to create what are called",
+  "start": 682.839,
+  "duration": 5.361
+ },
+ {
+  "text": "objects so here we have a cat class now",
+  "start": 685.56,
+  "duration": 5.079
+ },
+ {
+  "text": "this class itself isn't a cat object but",
+  "start": 688.2,
+  "duration": 4.84
+ },
+ {
+  "text": "we can use this class to create cat",
+  "start": 690.639,
+  "duration": 4.161
+ },
+ {
+  "text": "objects as many as we want and here's",
+  "start": 693.04,
+  "duration": 3.68
+ },
+ {
+  "text": "how so back in our main program we can",
+  "start": 694.8,
+  "duration": 6.2
+ },
+ {
+  "text": "just say cat my cat equals new cat this",
+  "start": 696.72,
+  "duration": 6.2
+ },
+ {
+  "text": "creates a brand new cat object and",
+  "start": 701.0,
+  "duration": 3.839
+ },
+ {
+  "text": "stores it in this variable my cat and we",
+  "start": 702.92,
+  "duration": 4.039
+ },
+ {
+  "text": "can create another one if we want so cat",
+  "start": 704.839,
+  "duration": 4.721
+ },
+ {
+  "text": "uh another cat equals new cat right now",
+  "start": 706.959,
+  "duration": 4.281
+ },
+ {
+  "text": "we haven't really put much of anything",
+  "start": 709.56,
+  "duration": 3.719
+ },
+ {
+  "text": "in this cat class so our individual cats",
+  "start": 711.24,
+  "duration": 3.32
+ },
+ {
+  "text": "that we've created from it can't really",
+  "start": 713.279,
+  "duration": 3.12
+ },
+ {
+  "text": "do a whole lot but we can change that so",
+  "start": 714.56,
+  "duration": 3.519
+ },
+ {
+  "text": "we know a Cat in real life probably has",
+  "start": 716.399,
+  "duration": 4.56
+ },
+ {
+  "text": "a name and an age and it can meow right",
+  "start": 718.079,
+  "duration": 4.44
+ },
+ {
+  "text": "we can make our cat class like that too",
+  "start": 720.959,
+  "duration": 3.601
+ },
+ {
+  "text": "so that the cats we create can do those",
+  "start": 722.519,
+  "duration": 3.721
+ },
+ {
+  "text": "things so here's how we do that we just",
+  "start": 724.56,
+  "duration": 5.88
+ },
+ {
+  "text": "add string name int age and we'll create",
+  "start": 726.24,
+  "duration": 7.76
+ },
+ {
+  "text": "a new method public void meow that",
+  "start": 730.44,
+  "duration": 5.759
+ },
+ {
+  "text": "prints meow now note that we didn't",
+  "start": 734.0,
+  "duration": 5.079
+ },
+ {
+  "text": "actually set a value for the name or the",
+  "start": 736.199,
+  "duration": 5.281
+ },
+ {
+  "text": "age here remember the class isn't a cat",
+  "start": 739.079,
+  "duration": 4.401
+ },
+ {
+  "text": "in itself it's a blueprint for creating",
+  "start": 741.48,
+  "duration": 3.4
+ },
+ {
+  "text": "cats and it tells you what kind of",
+  "start": 743.48,
+  "duration": 3.12
+ },
+ {
+  "text": "attributes it has and what it can do so",
+  "start": 744.88,
+  "duration": 2.92
+ },
+ {
+  "text": "what this is saying is that each",
+  "start": 746.6,
+  "duration": 3.44
+ },
+ {
+  "text": "individual Cat made from this class can",
+  "start": 747.8,
+  "duration": 4.56
+ },
+ {
+  "text": "have a name it can have an age and it",
+  "start": 750.04,
+  "duration": 4.72
+ },
+ {
+  "text": "can do this thing it can meow and back",
+  "start": 752.36,
+  "duration": 4.24
+ },
+ {
+  "text": "here where we're actually creating our",
+  "start": 754.76,
+  "duration": 3.8
+ },
+ {
+  "text": "individual cats that's when we can",
+  "start": 756.6,
+  "duration": 4.479
+ },
+ {
+  "text": "actually set the name and age of these",
+  "start": 758.56,
+  "duration": 6.12
+ },
+ {
+  "text": "individual cats my cat.n name equals",
+  "start": 761.079,
+  "duration": 7.801
+ },
+ {
+  "text": "Fred and My cat. AG equals 6 we use this",
+  "start": 764.68,
+  "duration": 6.519
+ },
+ {
+  "text": "dot to access the fields on these",
+  "start": 768.88,
+  "duration": 4.44
+ },
+ {
+  "text": "objects very similarly to how we call",
+  "start": 771.199,
+  "duration": 3.64
+ },
+ {
+  "text": "methods but you'll know the difference",
+  "start": 773.32,
+  "duration": 3.28
+ },
+ {
+  "text": "because when we call methods we always",
+  "start": 774.839,
+  "duration": 3.521
+ },
+ {
+  "text": "have an open and close parenthesis and",
+  "start": 776.6,
+  "duration": 3.88
+ },
+ {
+  "text": "when we're accessing field on that class",
+  "start": 778.36,
+  "duration": 3.88
+ },
+ {
+  "text": "like name or age we don't have any",
+  "start": 780.48,
+  "duration": 3.84
+ },
+ {
+  "text": "parentheses and on another cat a whole",
+  "start": 782.24,
+  "duration": 4.52
+ },
+ {
+  "text": "separate cat object we can set its own",
+  "start": 784.32,
+  "duration": 4.879
+ },
+ {
+  "text": "values so another cat.n name equals",
+  "start": 786.76,
+  "duration": 5.199
+ },
+ {
+  "text": "Stella Stella's age is five later on in",
+  "start": 789.199,
+  "duration": 4.601
+ },
+ {
+  "text": "our program we can get those values and",
+  "start": 791.959,
+  "duration": 3.24
+ },
+ {
+  "text": "do whatever we want with them so if we",
+  "start": 793.8,
+  "duration": 2.96
+ },
+ {
+  "text": "want to print out Fred's age later we",
+  "start": 795.199,
+  "duration": 4.121
+ },
+ {
+  "text": "can do that my cat. Ag and it prints out",
+  "start": 796.76,
+  "duration": 5.16
+ },
+ {
+  "text": "six one huge point of confusion for me",
+  "start": 799.32,
+  "duration": 4.759
+ },
+ {
+  "text": "personally when I was learning Java is",
+  "start": 801.92,
+  "duration": 4.32
+ },
+ {
+  "text": "this whole static thing you might have",
+  "start": 804.079,
+  "duration": 4.281
+ },
+ {
+  "text": "noticed in our methods sometimes we use",
+  "start": 806.24,
+  "duration": 4.36
+ },
+ {
+  "text": "this static key keyword and sometimes we",
+  "start": 808.36,
+  "duration": 5.44
+ },
+ {
+  "text": "didn't all this static keyword means is",
+  "start": 810.6,
+  "duration": 6.0
+ },
+ {
+  "text": "that this method can be called without",
+  "start": 813.8,
+  "duration": 5.599
+ },
+ {
+  "text": "using an individual cat object for",
+  "start": 816.6,
+  "duration": 4.96
+ },
+ {
+  "text": "example we made this ding-dong method",
+  "start": 819.399,
+  "duration": 4.0
+ },
+ {
+  "text": "static so back here in our main method",
+  "start": 821.56,
+  "duration": 4.68
+ },
+ {
+  "text": "we could just call cat do dingdong",
+  "start": 823.399,
+  "duration": 4.721
+ },
+ {
+  "text": "notice we're just calling this method on",
+  "start": 826.24,
+  "duration": 4.48
+ },
+ {
+  "text": "the class itself not on any specific cat",
+  "start": 828.12,
+  "duration": 4.24
+ },
+ {
+  "text": "object that we created we don't need to",
+  "start": 830.72,
+  "duration": 3.44
+ },
+ {
+  "text": "create a cat object first if we just",
+  "start": 832.36,
+  "duration": 4.0
+ },
+ {
+  "text": "want to use this method but if it's not",
+  "start": 834.16,
+  "duration": 4.239
+ },
+ {
+  "text": "static like this meow method you can",
+  "start": 836.36,
+  "duration": 3.68
+ },
+ {
+  "text": "only call that method using an",
+  "start": 838.399,
+  "duration": 4.041
+ },
+ {
+  "text": "individual cat object so back here",
+  "start": 840.04,
+  "duration": 5.719
+ },
+ {
+  "text": "notice that I can't call cat. meow just",
+  "start": 842.44,
+  "duration": 4.92
+ },
+ {
+  "text": "using the class name it gives me an",
+  "start": 845.759,
+  "duration": 3.401
+ },
+ {
+  "text": "error that says I can't make a static",
+  "start": 847.36,
+  "duration": 3.76
+ },
+ {
+  "text": "reference to this non-static method but",
+  "start": 849.16,
+  "duration": 3.919
+ },
+ {
+  "text": "down here where I've actually created a",
+  "start": 851.12,
+  "duration": 5.36
+ },
+ {
+  "text": "cat object like my cat I can call meow",
+  "start": 853.079,
+  "duration": 4.961
+ },
+ {
+  "text": "on that just fine whether a certain",
+  "start": 856.48,
+  "duration": 3.2
+ },
+ {
+  "text": "method that you make is static or",
+  "start": 858.04,
+  "duration": 3.44
+ },
+ {
+  "text": "non-static just depends on what makes",
+  "start": 859.68,
+  "duration": 3.48
+ },
+ {
+  "text": "sense for what you're trying to do of",
+  "start": 861.48,
+  "duration": 3.24
+ },
+ {
+  "text": "course Java is much deeper than what can",
+  "start": 863.16,
+  "duration": 3.2
+ },
+ {
+  "text": "be covered in one video like this but",
+  "start": 864.72,
+  "duration": 3.239
+ },
+ {
+  "text": "this should give you a ton of tools that",
+  "start": 866.36,
+  "duration": 3.32
+ },
+ {
+  "text": "you can use and build off to start",
+  "start": 867.959,
+  "duration": 3.88
+ },
+ {
+  "text": "making some awesome programs I do have a",
+  "start": 869.68,
+  "duration": 3.64
+ },
+ {
+  "text": "full Java course available in a link",
+  "start": 871.839,
+  "duration": 2.601
+ },
+ {
+  "text": "down in the description if you're",
+  "start": 873.32,
+  "duration": 3.0
+ },
+ {
+  "text": "interested that goes way more into depth",
+  "start": 874.44,
+  "duration": 3.56
+ },
+ {
+  "text": "on a ton of topics but if not that's",
+  "start": 876.32,
+  "duration": 3.24
+ },
+ {
+  "text": "awesome too I'm just thrilled to have",
+  "start": 878.0,
+  "duration": 3.079
+ },
+ {
+  "text": "you here with me my goal is really just",
+  "start": 879.56,
+  "duration": 3.76
+ },
+ {
+  "text": "to help as many people as I possibly can",
+  "start": 881.079,
+  "duration": 3.641
+ },
+ {
+  "text": "for real if you ever have any sort of",
+  "start": 883.32,
+  "duration": 2.639
+ },
+ {
+  "text": "java questions that I might be able to",
+  "start": 884.72,
+  "duration": 2.64
+ },
+ {
+  "text": "help with just put them in the comments",
+  "start": 885.959,
+  "duration": 3.081
+ },
+ {
+  "text": "and I'll do my best to respond thanks so",
+  "start": 887.36,
+  "duration": 3.32
+ },
+ {
+  "text": "much for watching I'm so glad to have",
+  "start": 889.04,
+  "duration": 3.2
+ },
+ {
+  "text": "you here with me and I'll see you in the",
+  "start": 890.68,
+  "duration": 4.48
+ },
+ {
+  "text": "next video",
+  "start": 892.24,
+  "duration": 2.92
+ }
+]

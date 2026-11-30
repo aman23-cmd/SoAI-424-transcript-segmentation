@@ -1,0 +1,1612 @@
+[
+ {
+  "text": "so far you have learned how to use some\nof the built-in functions in Python such",
+  "start": 3.41,
+  "duration": 5.14
+ },
+ {
+  "text": "as print round and so on in this section\nyou're gonna learn how to write your own",
+  "start": 8.55,
+  "duration": 5.58
+ },
+ {
+  "text": "functions now you might ask but why do\nyou even need to write our own functions",
+  "start": 14.13,
+  "duration": 4.26
+ },
+ {
+  "text": "well when you build a real program that\nprogram is going to consist hundreds or",
+  "start": 18.39,
+  "duration": 6.24
+ },
+ {
+  "text": "thousands of lines of code you shouldn't\nwrite all that code in one file like we",
+  "start": 24.63,
+  "duration": 4.559
+ },
+ {
+  "text": "have done so far you should break that\ncode into smaller more maintainable and",
+  "start": 29.189,
+  "duration": 4.941
+ },
+ {
+  "text": "potentially more reusable chunks we\nrefer to these chunks as functions so",
+  "start": 34.13,
+  "duration": 5.949
+ },
+ {
+  "text": "let me show you how to create your own\ncustom functions we start with the DEF",
+  "start": 40.079,
+  "duration": 5.221
+ },
+ {
+  "text": "keyword which is short for define next\nwe need to give our function and name so",
+  "start": 45.3,
+  "duration": 5.849
+ },
+ {
+  "text": "let's call this greet all the best\npractices you'll learn about naming your",
+  "start": 51.149,
+  "duration": 3.961
+ },
+ {
+  "text": "variables also apply to naming your\nfunctions so make sure your function",
+  "start": 55.11,
+  "duration": 4.17
+ },
+ {
+  "text": "names are meaningful descriptive use\nlowercase letters to name your functions",
+  "start": 59.28,
+  "duration": 5.339
+ },
+ {
+  "text": "and an underscore to separate multiple\nwords now after the name we need to add",
+  "start": 64.619,
+  "duration": 6.151
+ },
+ {
+  "text": "parentheses you will see why shortly and\nthen we'll add a colon now what is going",
+  "start": 70.77,
+  "duration": 6.48
+ },
+ {
+  "text": "to happen you know it you're gonna get\nindentation which means the following",
+  "start": 77.25,
+  "duration": 4.74
+ },
+ {
+  "text": "statements will belong to this function\nso here I'm gonna add two statements hi",
+  "start": 81.99,
+  "duration": 6.72
+ },
+ {
+  "text": "there and welcome aboard both designs\nbelong to this function because they're",
+  "start": 88.71,
+  "duration": 7.68
+ },
+ {
+  "text": "indented now we're done with this\nfunction we need to call it so we remove",
+  "start": 96.39,
+  "duration": 5.76
+ },
+ {
+  "text": "the indentation and we add two line\nbreaks after this function this is what",
+  "start": 102.15,
+  "duration": 5.46
+ },
+ {
+  "text": "Papp 8 recommends to keep our code clean\nand maintainable now if you forget to",
+  "start": 107.61,
+  "duration": 4.86
+ },
+ {
+  "text": "add two line breaks don't worry as soon\nas you save the changes auto-pay of",
+  "start": 112.47,
+  "duration": 4.05
+ },
+ {
+  "text": "eight will automatically add these line\nbreaks for you let me show you so I'm",
+  "start": 116.52,
+  "duration": 4.05
+ },
+ {
+  "text": "gonna remove these line breaks and call\nthis function create with parentheses",
+  "start": 120.57,
+  "duration": 5.729
+ },
+ {
+  "text": "just like how we call the built-in\nfunctions now save the changes there you",
+  "start": 126.299,
+  "duration": 5.91
+ },
+ {
+  "text": "go so we get\ntwo line breaks after our function now",
+  "start": 132.209,
+  "duration": 4.321
+ },
+ {
+  "text": "let's run this program so we get these\ntwo messages on a terminal",
+  "start": 136.53,
+  "duration": 7.58
+ },
+ {
+  "text": "now here is a question for you what is\nthe difference between the greed and",
+  "start": 149.099,
+  "duration": 4.95
+ },
+ {
+  "text": "trent functions the difference is that\nthis print function takes an input",
+  "start": 154.049,
+  "duration": 5.651
+ },
+ {
+  "text": "whereas our greet function doesn't take\nany inputs so let me show you how to",
+  "start": 159.7,
+  "duration": 5.369
+ },
+ {
+  "text": "pass inputs like first name and last\nnames of this function when defining a",
+  "start": 165.069,
+  "duration": 5.101
+ },
+ {
+  "text": "function in between parentheses will\nlist our parameters so here we add two",
+  "start": 170.17,
+  "duration": 5.489
+ },
+ {
+  "text": "parameters like first under like name\nand last underline name now when calling",
+  "start": 175.659,
+  "duration": 6.841
+ },
+ {
+  "text": "this function we need to supply two\nvalues for those parameters we refer to",
+  "start": 182.5,
+  "duration": 5.069
+ },
+ {
+  "text": "them as arguments so maash Hamadan e\nthese are the arguments to the greet",
+  "start": 187.569,
+  "duration": 7.62
+ },
+ {
+  "text": "function that's one of the terms that a\nlot of developers out there don't know",
+  "start": 195.189,
+  "duration": 3.69
+ },
+ {
+  "text": "they don't know the difference between\nparameters and arguments a parameter is",
+  "start": 198.879,
+  "duration": 4.711
+ },
+ {
+  "text": "the input that you define for your\nfunction whereas an argument is the",
+  "start": 203.59,
+  "duration": 4.619
+ },
+ {
+  "text": "actual value for a given parameter okay\nnow let's change line two and instead of",
+  "start": 208.209,
+  "duration": 6.691
+ },
+ {
+  "text": "saying hi there we can greet a person by\ntheir full name so we can convert this",
+  "start": 214.9,
+  "duration": 4.53
+ },
+ {
+  "text": "to a formatted string and has two fields\nhere first name as well as last name",
+  "start": 219.43,
+  "duration": 8.089
+ },
+ {
+  "text": "save the changes run the program and\nthis is what we get in terminal now this",
+  "start": 227.519,
+  "duration": 6.4
+ },
+ {
+  "text": "function is more useful we can reuse it\nand call it with different arguments",
+  "start": 233.919,
+  "duration": 4.081
+ },
+ {
+  "text": "so let's greet John Smith as well run\nthe program so we get hi Muhammad on e",
+  "start": 238.0,
+  "duration": 8.549
+ },
+ {
+  "text": "and hi John Smith now note that by\ndefault all the parameters that you",
+  "start": 246.549,
+  "duration": 5.16
+ },
+ {
+  "text": "define for a function are required so\nhere our greet function takes two",
+  "start": 251.709,
+  "duration": 4.89
+ },
+ {
+  "text": "parameters if I exclude one of these\narguments and save the changes you can",
+  "start": 256.599,
+  "duration": 6.301
+ },
+ {
+  "text": "see we have this red underline so pilant\nis complaining and saying there is no",
+  "start": 262.9,
+  "duration": 4.68
+ },
+ {
+  "text": "value for argument last name also if we\nrun the program we get this type error",
+  "start": 267.58,
+  "duration": 5.22
+ },
+ {
+  "text": "greet missing one required positional\nargument",
+  "start": 272.8,
+  "duration": 5.649
+ },
+ {
+  "text": "so let's put this back now later I will\nshow you how to define optional",
+  "start": 278.449,
+  "duration": 5.19
+ },
+ {
+  "text": "parameters",
+  "start": 283.639,
+  "duration": 2.541
+ },
+ {
+  "text": "so this is the simplified version of\nthis greet function with created earlier",
+  "start": 291.08,
+  "duration": 4.54
+ },
+ {
+  "text": "now in programming we have two types of\nfunctions functions that perform a task",
+  "start": 295.62,
+  "duration": 6.51
+ },
+ {
+  "text": "and functions that calculate and return\na value here are some examples both the",
+  "start": 302.13,
+  "duration": 8.1
+ },
+ {
+  "text": "print and greet functions are examples\nof type 1 the performing a task which is",
+  "start": 310.23,
+  "duration": 5.97
+ },
+ {
+  "text": "printing something on the terminal\nin contrast the brown function is an",
+  "start": 316.2,
+  "duration": 6.75
+ },
+ {
+  "text": "example of a function that calculates\nand returns a value so the functions",
+  "start": 322.95,
+  "duration": 5.16
+ },
+ {
+  "text": "that you create fall into these two\ncategories now let me show you how to",
+  "start": 328.11,
+  "duration": 4.41
+ },
+ {
+  "text": "rewrite this great function but in the\nsecond form so instead of printing this",
+  "start": 332.52,
+  "duration": 4.8
+ },
+ {
+  "text": "string on the terminal we simply return\nit let me show you so I'm gonna delete",
+  "start": 337.32,
+  "duration": 6.0
+ },
+ {
+  "text": "all this code define a new function but\ncall it get underline greeting we add",
+  "start": 343.32,
+  "duration": 8.19
+ },
+ {
+  "text": "the name parameter and simply return\nthis formatted string high name that's",
+  "start": 351.51,
+  "duration": 7.529
+ },
+ {
+  "text": "all we have to do so we use the return\nstatement to return a value from this",
+  "start": 359.039,
+  "duration": 4.111
+ },
+ {
+  "text": "function now we can call this function\nget underlined greeting pass a name like",
+  "start": 363.15,
+  "duration": 7.86
+ },
+ {
+  "text": "Maj because it returns a value we can\nstore that value and a separate variable",
+  "start": 371.01,
+  "duration": 5.73
+ },
+ {
+  "text": "like message now you might be curious\nwhich form of this greeting functions is",
+  "start": 376.74,
+  "duration": 5.429
+ },
+ {
+  "text": "better well with this first\nimplementation we are locked to printing",
+  "start": 382.169,
+  "duration": 4.771
+ },
+ {
+  "text": "something in the terminal in the future\nif you want to write that message in a",
+  "start": 386.94,
+  "duration": 4.26
+ },
+ {
+  "text": "file or send it in an email we have to\ncreate another function so we cannot",
+  "start": 391.2,
+  "duration": 5.189
+ },
+ {
+  "text": "reuse this greet function in other\nscenarios in contrast this second form",
+  "start": 396.389,
+  "duration": 6.09
+ },
+ {
+  "text": "is not tied to printing something on the\nterminal it simply returns a value now",
+  "start": 402.479,
+  "duration": 5.91
+ },
+ {
+  "text": "we get this value and we can do whatever\nwe want with it we can print it on the",
+  "start": 408.389,
+  "duration": 4.741
+ },
+ {
+  "text": "terminal or we can use the built-in open\nfunction to write this message to a file",
+  "start": 413.13,
+  "duration": 6.99
+ },
+ {
+  "text": "so we can create a\nI like Content txt open it for writing",
+  "start": 420.12,
+  "duration": 6.35
+ },
+ {
+  "text": "this returns a file object and then we\ncan call file the right message now",
+  "start": 426.47,
+  "duration": 6.3
+ },
+ {
+  "text": "don't worry about these two lines later\nin the course I'm gonna talk about",
+  "start": 432.77,
+  "duration": 3.54
+ },
+ {
+  "text": "working with files but what I want you\nto take away here is that we have this",
+  "start": 436.31,
+  "duration": 4.44
+ },
+ {
+  "text": "message variable and we can do whatever\nwe want with it we can print it on the",
+  "start": 440.75,
+  "duration": 3.96
+ },
+ {
+  "text": "terminal write it to a file send it in\nan email and so on and one more thing",
+  "start": 444.71,
+  "duration": 5.37
+ },
+ {
+  "text": "before we finish this lecture so here's\nour greet function and as you can see",
+  "start": 450.08,
+  "duration": 4.11
+ },
+ {
+  "text": "we're simply printing a string now if we\ncall great give it a name run the",
+  "start": 454.19,
+  "duration": 7.26
+ },
+ {
+  "text": "program we get this message hi Maj but\nwhat if we put this inside of a call to",
+  "start": 461.45,
+  "duration": 6.39
+ },
+ {
+  "text": "the print function let's see what we get\nwe get high Marsh followed by none what",
+  "start": 467.84,
+  "duration": 7.53
+ },
+ {
+  "text": "is this none is the return value of the\ngreet function so in Python all",
+  "start": 475.37,
+  "duration": 5.549
+ },
+ {
+  "text": "functions by default return the non\nvalue none is an object that represents",
+  "start": 480.919,
+  "duration": 5.101
+ },
+ {
+  "text": "the absence of a value later in the\ncourse you're gonna learn more about not",
+  "start": 486.02,
+  "duration": 4.47
+ },
+ {
+  "text": "what matters now is that all functions\nreturn non by default unless you",
+  "start": 490.49,
+  "duration": 5.489
+ },
+ {
+  "text": "specifically return a value so here if\nwe return some string none will no",
+  "start": 495.979,
+  "duration": 9.361
+ },
+ {
+  "text": "longer be returned now I just want to\nclarify something earlier I told you",
+  "start": 505.34,
+  "duration": 4.079
+ },
+ {
+  "text": "that we have two types of functions in\nprogramming functions that carry out the",
+  "start": 509.419,
+  "duration": 3.87
+ },
+ {
+  "text": "tasks or functions that calculate and\nreturn a value so back to the code we",
+  "start": 513.289,
+  "duration": 5.55
+ },
+ {
+  "text": "previously had so even though this\nfunction returns none by default it is",
+  "start": 518.839,
+  "duration": 5.821
+ },
+ {
+  "text": "still classified as a function that\ncarries out a task",
+  "start": 524.66,
+  "duration": 5.27
+ },
+ {
+  "text": "let's create another function we call it\nincrement you want to use this function",
+  "start": 535.2,
+  "duration": 6.19
+ },
+ {
+  "text": "to increment a number by a given value\nso here we simply return number plus by",
+  "start": 541.39,
+  "duration": 9.32
+ },
+ {
+  "text": "now we can call this function like this\nincrement two and one this returns a",
+  "start": 550.71,
+  "duration": 6.55
+ },
+ {
+  "text": "value so we can store it in a variable\nlike result and then print it on the",
+  "start": 557.26,
+  "duration": 5.76
+ },
+ {
+  "text": "terminal let's run the program we get\nthree beautiful now we can simplify this",
+  "start": 563.02,
+  "duration": 5.88
+ },
+ {
+  "text": "code we have used this result variable\nonly in a single place that is line six",
+  "start": 568.9,
+  "duration": 5.94
+ },
+ {
+  "text": "so we don't really need it so on line\nsix we can replace result with a call to",
+  "start": 574.84,
+  "duration": 6.78
+ },
+ {
+  "text": "increment function like this so when\npython interpreter executes this code",
+  "start": 581.62,
+  "duration": 6.27
+ },
+ {
+  "text": "first it will call the increment\nfunction it will get the result and",
+  "start": 587.89,
+  "duration": 4.71
+ },
+ {
+  "text": "temporary store it in a variable for us\nwe don't see that variable and then it",
+  "start": 592.6,
+  "duration": 4.53
+ },
+ {
+  "text": "will pass that variable as an argument\nto the print function now if we run this",
+  "start": 597.13,
+  "duration": 5.79
+ },
+ {
+  "text": "program we get the exact same result\nbeautiful now we can make this code more",
+  "start": 602.92,
+  "duration": 5.22
+ },
+ {
+  "text": "readable if someone else looks at line\nfive they may not know exactly what",
+  "start": 608.14,
+  "duration": 5.58
+ },
+ {
+  "text": "these arguments are for we can use a\nkeyword argument to make this code more",
+  "start": 613.72,
+  "duration": 5.61
+ },
+ {
+  "text": "readable so this one here is the value\nof this by parameter we can prefix it",
+  "start": 619.33,
+  "duration": 7.37
+ },
+ {
+  "text": "with the name of the parameter like this\nnow we can read this code almost like",
+  "start": 626.7,
+  "duration": 6.04
+ },
+ {
+  "text": "playing English increment two by one so\nif you're calling a function with",
+  "start": 632.74,
+  "duration": 5.4
+ },
+ {
+  "text": "multiple arguments and it's not quite\nclear what is arguments are for you can",
+  "start": 638.14,
+  "duration": 4.98
+ },
+ {
+  "text": "make your code more readable by using\nkeyword arguments so here y equals one",
+  "start": 643.12,
+  "duration": 5.76
+ },
+ {
+  "text": "is a keyword argument",
+  "start": 648.88,
+  "duration": 3.47
+ },
+ {
+  "text": "earlier I told you that all the\nparameters that you define for a",
+  "start": 657.49,
+  "duration": 3.789
+ },
+ {
+  "text": "function are required by default in this\nlecture I'm gonna show you how to make",
+  "start": 661.279,
+  "duration": 5.131
+ },
+ {
+  "text": "the by parameter optional so let's say\nwe don't want to explicitly pass by",
+  "start": 666.41,
+  "duration": 6.75
+ },
+ {
+  "text": "equals one every time we want to call\nthis increment function you want to use",
+  "start": 673.16,
+  "duration": 4.739
+ },
+ {
+  "text": "this function to increment a value by\none so we remove the second argument now",
+  "start": 677.899,
+  "duration": 6.42
+ },
+ {
+  "text": "we need to give this parameter a default\nvalue so we set it to one now if we call",
+  "start": 684.319,
+  "duration": 5.971
+ },
+ {
+  "text": "this function and don't supply the\nsecond argument this default value will",
+  "start": 690.29,
+  "duration": 4.56
+ },
+ {
+  "text": "be used otherwise the value that we\nspecify here will be used let me show",
+  "start": 694.85,
+  "duration": 4.2
+ },
+ {
+  "text": "you so we run this program the result is\nthree but if we pass the second argument",
+  "start": 699.05,
+  "duration": 7.32
+ },
+ {
+  "text": "here we'll increment two by five so we\nwill get seven so you can see it's",
+  "start": 706.37,
+  "duration": 6.899
+ },
+ {
+  "text": "pretty easy to make a parameter optional\njust be aware that all these optional",
+  "start": 713.269,
+  "duration": 4.951
+ },
+ {
+  "text": "parameters should come after the\nrequired parameters in other words I",
+  "start": 718.22,
+  "duration": 5.91
+ },
+ {
+  "text": "cannot add another required parameter\nhere let's call that another I cannot",
+  "start": 724.13,
+  "duration": 6.06
+ },
+ {
+  "text": "add that here if I save the changes you\ncan see we get a red underline here so",
+  "start": 730.19,
+  "duration": 6.329
+ },
+ {
+  "text": "all the optional parameters should come\nafter the required parameters now",
+  "start": 736.519,
+  "duration": 6.211
+ },
+ {
+  "text": "obviously in this case we don't need the\nsecond parameter so let's delete it",
+  "start": 742.73,
+  "duration": 5.99
+ },
+ {
+  "text": "there are times that you may want to\ncreate a function that takes a variable",
+  "start": 754.0,
+  "duration": 4.66
+ },
+ {
+  "text": "number of arguments here is an example\nlet's define this function multiplied",
+  "start": 758.66,
+  "duration": 5.09
+ },
+ {
+  "text": "that takes two parameters x and y and\nsimply returns x times y now we can call",
+  "start": 763.75,
+  "duration": 8.98
+ },
+ {
+  "text": "this function like this\nso far so good but what if you want to",
+  "start": 772.73,
+  "duration": 6.02
+ },
+ {
+  "text": "pass one or two more arguments here that\ndoesn't work because our multiply",
+  "start": 778.75,
+  "duration": 5.64
+ },
+ {
+  "text": "function takes only two parameters to\nsolve this problem we need to replace",
+  "start": 784.39,
+  "duration": 4.98
+ },
+ {
+  "text": "these two parameters with a single\nparameter we use a plural name here to",
+  "start": 789.37,
+  "duration": 5.459
+ },
+ {
+  "text": "indicate that this is a collection of\narguments and then we prefix it with an",
+  "start": 794.829,
+  "duration": 5.281
+ },
+ {
+  "text": "asterisk this is the magical part let me\nshow you what happens when you use an",
+  "start": 800.11,
+  "duration": 5.099
+ },
+ {
+  "text": "asterisk here so temporarily let's\ndelete this line and simply print",
+  "start": 805.209,
+  "duration": 4.981
+ },
+ {
+  "text": "numbers let's see what we get here so\nrun the program we can see all our",
+  "start": 810.19,
+  "duration": 6.149
+ },
+ {
+  "text": "arguments and they're packed in\nparentheses what is this well earlier",
+  "start": 816.339,
+  "duration": 6.481
+ },
+ {
+  "text": "you learned about lists I briefly\nmentioned that you can use square",
+  "start": 822.82,
+  "duration": 4.59
+ },
+ {
+  "text": "brackets to create a list of objects\nlike 2 3 4 5 now later in the course we",
+  "start": 827.41,
+  "duration": 5.609
+ },
+ {
+  "text": "have a comprehensive section about lists\nso don't worry about the details of",
+  "start": 833.019,
+  "duration": 3.931
+ },
+ {
+  "text": "lists and how they work but what I want\nyou to note here is that the only",
+  "start": 836.95,
+  "duration": 4.62
+ },
+ {
+  "text": "difference between this list and what we\nhave here is in the notation so use",
+  "start": 841.57,
+  "duration": 5.97
+ },
+ {
+  "text": "square brackets to create lists and\nparentheses to create topples some",
+  "start": 847.54,
+  "duration": 5.34
+ },
+ {
+  "text": "people call it two poles or two poles so\na top pole is similar to a list in that",
+  "start": 852.88,
+  "duration": 4.949
+ },
+ {
+  "text": "it's a collection of objects the\ndifference is that we cannot modify this",
+  "start": 857.829,
+  "duration": 4.111
+ },
+ {
+  "text": "collection we cannot add a new object to\nthis topple once again",
+  "start": 861.94,
+  "duration": 4.62
+ },
+ {
+  "text": "later in the course we're going to have\na comprehensive section about lists",
+  "start": 866.56,
+  "duration": 3.839
+ },
+ {
+  "text": "tuples and other data structures what\nmatters now is that these topples",
+  "start": 870.399,
+  "duration": 5.611
+ },
+ {
+  "text": "just like lists are each ruble so we can\neach rate over them which means we can",
+  "start": 876.01,
+  "duration": 5.009
+ },
+ {
+  "text": "use them in loops let me show you so\nlet's write for number in numbers :",
+  "start": 881.019,
+  "duration": 8.75
+ },
+ {
+  "text": "let's just print one number at a time\nactually we don't need this line delete",
+  "start": 889.769,
+  "duration": 6.88
+ },
+ {
+  "text": "and run the program so we iterate over\nthis topple and in each iteration we get",
+  "start": 896.649,
+  "duration": 6.391
+ },
+ {
+  "text": "one number and print it on the terminal\nso now with a simple change we can",
+  "start": 903.04,
+  "duration": 4.38
+ },
+ {
+  "text": "calculate the product of all\nnumbers all we have to do is to define a",
+  "start": 907.42,
+  "duration": 5.71
+ },
+ {
+  "text": "variable like total initially we set it\nto 1 and then in each iteration we get",
+  "start": 913.13,
+  "duration": 6.78
+ },
+ {
+  "text": "total and multiplied by the current\nnumber or we can rewrite this statement",
+  "start": 919.91,
+  "duration": 6.2
+ },
+ {
+  "text": "using an Augmented assignment operator\nso total times equal number line 5 and 4",
+  "start": 926.11,
+  "duration": 9.49
+ },
+ {
+  "text": "are exactly identical so I'm gonna use\nline 5 because it's shorter and cleaner",
+  "start": 935.6,
+  "duration": 5.16
+ },
+ {
+  "text": "delete and finally we'll return the\ntotal now one of the issues I see often",
+  "start": 940.76,
+  "duration": 7.44
+ },
+ {
+  "text": "in beginners code is that they don't use\nthis indentation properly so they put",
+  "start": 948.2,
+  "duration": 5.55
+ },
+ {
+  "text": "the return statement here and then they\nwonder why their function doesn't work",
+  "start": 953.75,
+  "duration": 4.23
+ },
+ {
+  "text": "properly if you put the return statement\nhere it will be part of the for loop so",
+  "start": 957.98,
+  "duration": 4.97
+ },
+ {
+  "text": "it will be executed in each iteration in\nthis case after the first iteration",
+  "start": 962.95,
+  "duration": 5.759
+ },
+ {
+  "text": "because of this return statement we'll\nreturn from this multiply function so",
+  "start": 968.709,
+  "duration": 5.201
+ },
+ {
+  "text": "the total will not be calculated\nproperly we need to put this at the same",
+  "start": 973.91,
+  "duration": 4.53
+ },
+ {
+  "text": "level of indentation as other statements\nin this function so here we have our for",
+  "start": 978.44,
+  "duration": 5.88
+ },
+ {
+  "text": "statement we loop over all the numbers\nwe calculate the total and then finally",
+  "start": 984.32,
+  "duration": 5.88
+ },
+ {
+  "text": "return it so with this implementation we\ncan get the result and printed on the",
+  "start": 990.2,
+  "duration": 6.42
+ },
+ {
+  "text": "terminal let's run the program and you\ncan see the product of these numbers is",
+  "start": 996.62,
+  "duration": 6.26
+ },
+ {
+  "text": "120",
+  "start": 1002.88,
+  "duration": 3.0
+ },
+ {
+  "text": "so in the last lecture you learned the\nsyntax to pass a variable number of",
+  "start": 1010.63,
+  "duration": 5.29
+ },
+ {
+  "text": "arguments to a function we have a\nvariation of this syntax with double",
+  "start": 1015.92,
+  "duration": 5.16
+ },
+ {
+  "text": "asterisk and that's what I'm going to\nshow you in this lecture so for this",
+  "start": 1021.08,
+  "duration": 4.35
+ },
+ {
+  "text": "demo let's rename this function to save\nunderline user and rename the argument",
+  "start": 1025.43,
+  "duration": 6.75
+ },
+ {
+  "text": "to user so let's imagine we're gonna use\nthis function to save information about",
+  "start": 1032.18,
+  "duration": 5.61
+ },
+ {
+  "text": "a user now in this function let's just\nprint this user argument we're done with",
+  "start": 1037.79,
+  "duration": 7.47
+ },
+ {
+  "text": "our function let's call it save\nunderline user now instead of passing",
+  "start": 1045.26,
+  "duration": 5.1
+ },
+ {
+  "text": "arbitrary arguments here we can pass\narbitrary keyword arguments remember",
+  "start": 1050.36,
+  "duration": 5.67
+ },
+ {
+  "text": "keyword arguments so we have name equals\nvalue so here we can add multiple",
+  "start": 1056.03,
+  "duration": 5.34
+ },
+ {
+  "text": "keyword arguments like ID equals 1 name\nequals John age equals 22 and so on so",
+  "start": 1061.37,
+  "duration": 9.39
+ },
+ {
+  "text": "we are passing 3 keyword arguments to\nthis function now let's run this program",
+  "start": 1070.76,
+  "duration": 4.73
+ },
+ {
+  "text": "this is what we get look at the syntax\nwe have these curly braces and in",
+  "start": 1075.49,
+  "duration": 5.86
+ },
+ {
+  "text": "between them we have multiple key value\npairs so key colon value comma",
+  "start": 1081.35,
+  "duration": 6.21
+ },
+ {
+  "text": "here's another key value pair and here\nis the last one this object you see here",
+  "start": 1087.56,
+  "duration": 6.36
+ },
+ {
+  "text": "is called a dictionary\nit's another complex type or a data",
+  "start": 1093.92,
+  "duration": 4.02
+ },
+ {
+  "text": "structure in Python and I'm going to\ntalk about that in detail later in the",
+  "start": 1097.94,
+  "duration": 3.87
+ },
+ {
+  "text": "course for now all I want you to take\naway is that when we use double asterisk",
+  "start": 1101.81,
+  "duration": 5.25
+ },
+ {
+  "text": "here we can pass multiple key value\npairs or multiple keyword arguments to a",
+  "start": 1107.06,
+  "duration": 5.19
+ },
+ {
+  "text": "function and Python will automatically\npackage them into a dictionary so this",
+  "start": 1112.25,
+  "duration": 5.61
+ },
+ {
+  "text": "user object here is a dictionary now\nusing the bracket notation we can get",
+  "start": 1117.86,
+  "duration": 5.28
+ },
+ {
+  "text": "the value of various keys in this\ndictionary so we can print user square",
+  "start": 1123.14,
+  "duration": 5.61
+ },
+ {
+  "text": "brackets we pass a string and this is\nthe name of our key like ID let's run",
+  "start": 1128.75,
+  "duration": 5.28
+ },
+ {
+  "text": "the program we get 1 or we can access\nthe value of name key",
+  "start": 1134.03,
+  "duration": 7.08
+ },
+ {
+  "text": "the program so name is John so this is\nhow deeksha Mary's work",
+  "start": 1141.11,
+  "duration": 6.14
+ },
+ {
+  "text": "in programming we have a very important\nconcept called scope which refers to the",
+  "start": 1151.73,
+  "duration": 6.46
+ },
+ {
+  "text": "region of the code where a variable is\ndefined so in this example we have this",
+  "start": 1158.19,
+  "duration": 5.04
+ },
+ {
+  "text": "message variable the scope of this\nvariable is the greet function it only",
+  "start": 1163.23,
+  "duration": 5.13
+ },
+ {
+  "text": "exists inside of this function so if we\ngo outside of this function and try to",
+  "start": 1168.36,
+  "duration": 5.88
+ },
+ {
+  "text": "print message see what happens as soon\nas I save the changes we get this red",
+  "start": 1174.24,
+  "duration": 5.61
+ },
+ {
+  "text": "underlined undefined variable message\nand if we run our program we get this",
+  "start": 1179.85,
+  "duration": 7.079
+ },
+ {
+  "text": "name error name message is not defined\nthe same rule applies to the parameters",
+  "start": 1186.929,
+  "duration": 6.301
+ },
+ {
+  "text": "of our functions so if you add a name\nparameter here and then try to print it",
+  "start": 1193.23,
+  "duration": 5.46
+ },
+ {
+  "text": "outside of the greet function we get the\nsame error so the scope of the name and",
+  "start": 1198.69,
+  "duration": 5.88
+ },
+ {
+  "text": "message variables are the greet function\nand we refer to these variables as local",
+  "start": 1204.57,
+  "duration": 5.13
+ },
+ {
+  "text": "variables in this function they're local\nin this function which means they don't",
+  "start": 1209.7,
+  "duration": 4.29
+ },
+ {
+  "text": "exist anywhere else\nand that means we can have another",
+  "start": 1213.99,
+  "duration": 4.62
+ },
+ {
+  "text": "function let's say send email with a\nparameter with the same name here we can",
+  "start": 1218.61,
+  "duration": 6.779
+ },
+ {
+  "text": "have a message variable but this message\nvariable is completely different from",
+  "start": 1225.389,
+  "duration": 5.971
+ },
+ {
+  "text": "the message variable we have in the\ngreet function and of course the same",
+  "start": 1231.36,
+  "duration": 3.84
+ },
+ {
+  "text": "rule applies to the name parameters in\nthese functions they are completely",
+  "start": 1235.2,
+  "duration": 4.199
+ },
+ {
+  "text": "separate these local variables have a\nshort lifetime",
+  "start": 1239.399,
+  "duration": 3.571
+ },
+ {
+  "text": "so when we call let's say the greet\nfunction and pass a name Python",
+  "start": 1242.97,
+  "duration": 6.659
+ },
+ {
+  "text": "interpreter will allocate some memory\nand have the name and message variables",
+  "start": 1249.629,
+  "duration": 5.13
+ },
+ {
+  "text": "reference those memory locations when we\nfinish executing the greet function",
+  "start": 1254.759,
+  "duration": 4.941
+ },
+ {
+  "text": "because these variables are not\nreferenced or used anywhere else",
+  "start": 1259.7,
+  "duration": 3.78
+ },
+ {
+  "text": "eventually they get garbage collector\nwhich means python interpreter will",
+  "start": 1263.48,
+  "duration": 5.049
+ },
+ {
+  "text": "release the memory that allocated for\nthese variables so these are the local",
+  "start": 1268.529,
+  "duration": 4.711
+ },
+ {
+  "text": "variables in contrast to local variables\nwe have global variables so if we move",
+  "start": 1273.24,
+  "duration": 5.909
+ },
+ {
+  "text": "this message variable outside of\ngreat function now it's a global",
+  "start": 1279.149,
+  "duration": 5.231
+ },
+ {
+  "text": "variable which means it's accessible\nanywhere in this file so the scope of",
+  "start": 1284.38,
+  "duration": 4.98
+ },
+ {
+  "text": "this variable is this file we can use it\nanywhere in this file in any functions",
+  "start": 1289.36,
+  "duration": 4.32
+ },
+ {
+  "text": "or outside of a function now for this\nreason global variables stay in memory",
+  "start": 1293.68,
+  "duration": 5.28
+ },
+ {
+  "text": "for a longer period of time until they\nare garbage collected and you should not",
+  "start": 1298.96,
+  "duration": 4.32
+ },
+ {
+  "text": "use them that often\nin fact global variables are really evil",
+  "start": 1303.28,
+  "duration": 3.72
+ },
+ {
+  "text": "so as a best practice create functions\nwith parameters and local variables",
+  "start": 1307.0,
+  "duration": 5.25
+ },
+ {
+  "text": "now what if here in the greet function\nwe set message to let's say B now let's",
+  "start": 1312.25,
+  "duration": 7.77
+ },
+ {
+  "text": "delete this second function we don't\nreally need it for now so we call the",
+  "start": 1320.02,
+  "duration": 3.539
+ },
+ {
+  "text": "greet function in this function we\nassign a new value to the message",
+  "start": 1323.559,
+  "duration": 3.721
+ },
+ {
+  "text": "variable now let's print this message\nand see what we get",
+  "start": 1327.28,
+  "duration": 5.55
+ },
+ {
+  "text": "what do you think we're gonna get well\nlet's take a look we get a but do we",
+  "start": 1332.83,
+  "duration": 6.15
+ },
+ {
+  "text": "change the value of message variable to\nbe not really because by default python",
+  "start": 1338.98,
+  "duration": 5.97
+ },
+ {
+  "text": "interpreter\ntreats this message variable as a local",
+  "start": 1344.95,
+  "duration": 3.18
+ },
+ {
+  "text": "variable in the greet function even\nthough it has the same name as the",
+  "start": 1348.13,
+  "duration": 4.59
+ },
+ {
+  "text": "global variable and we have on line one\nso these two variables are separate now",
+  "start": 1352.72,
+  "duration": 5.61
+ },
+ {
+  "text": "I've seen some tutorials or even books\nteaching you bad practices for example",
+  "start": 1358.33,
+  "duration": 4.89
+ },
+ {
+  "text": "they show you how to modify the value of\nthis global message variable inside of a",
+  "start": 1363.22,
+  "duration": 5.73
+ },
+ {
+  "text": "function let me show you how to do that\nbut remember this is a bad practice and",
+  "start": 1368.95,
+  "duration": 4.77
+ },
+ {
+  "text": "you should avoid it at all times I will\nexplain the reason in a second so these",
+  "start": 1373.72,
+  "duration": 4.92
+ },
+ {
+  "text": "tutorials or books teach you to use the\nglobal keyword here and reference the",
+  "start": 1378.64,
+  "duration": 6.57
+ },
+ {
+  "text": "message variable when python interpreter\nsees this line it will realize that in",
+  "start": 1385.21,
+  "duration": 5.31
+ },
+ {
+  "text": "this function we want to use the global\nmessage variable so it will not define a",
+  "start": 1390.52,
+  "duration": 5.1
+ },
+ {
+  "text": "local variable in this function now with\nthis change if we run our program you",
+  "start": 1395.62,
+  "duration": 6.63
+ },
+ {
+  "text": "can see we get beyond the terminal\nbecause in this function we are",
+  "start": 1402.25,
+  "duration": 3.6
+ },
+ {
+  "text": "modifying the value of the global\nmessage variable why is this bad because",
+  "start": 1405.85,
+  "duration": 5.73
+ },
+ {
+  "text": "it is possible that you might have\nmultiple functions that rely on the",
+  "start": 1411.58,
+  "duration": 4.47
+ },
+ {
+  "text": "of this global variable if you're\naccidentally or deliberately change the",
+  "start": 1416.05,
+  "duration": 5.22
+ },
+ {
+  "text": "value of this global variable in one\nfunction this might have a side effect",
+  "start": 1421.27,
+  "duration": 4.71
+ },
+ {
+  "text": "in other functions those functions may\nnot behave properly and this way we can",
+  "start": 1425.98,
+  "duration": 5.28
+ },
+ {
+  "text": "create a bug in our program so global\nvariables have always been bad this is",
+  "start": 1431.26,
+  "duration": 5.88
+ },
+ {
+  "text": "not a Python thing this is a discussion\nthat's been going on for decades avoid",
+  "start": 1437.14,
+  "duration": 4.41
+ },
+ {
+  "text": "them as much as you can or if there are\nsituations that you really need to",
+  "start": 1441.55,
+  "duration": 3.72
+ },
+ {
+  "text": "define a variable globally in a file\nthat's okay but do not modify it in a",
+  "start": 1445.27,
+  "duration": 4.86
+ },
+ {
+  "text": "function as you see here this is a\nreally bad practice so that's all about",
+  "start": 1450.13,
+  "duration": 4.62
+ },
+ {
+  "text": "local and global variables",
+  "start": 1454.75,
+  "duration": 3.41
+ },
+ {
+  "text": "one of the questions that often comes in\nprogramming interviews is the fizzbuzz",
+  "start": 1463.809,
+  "duration": 5.32
+ },
+ {
+  "text": "algorithm you might be surprised that\nthere are a lot of developers out there",
+  "start": 1469.129,
+  "duration": 4.14
+ },
+ {
+  "text": "with even years of experience but they\ndon't know how to solve this simple",
+  "start": 1473.269,
+  "duration": 4.35
+ },
+ {
+  "text": "programming problem that's why I decided\nto include this in my course so let's",
+  "start": 1477.619,
+  "duration": 5.04
+ },
+ {
+  "text": "see how this algorithm works and then\nyou can spend 10 to 15 minutes on this",
+  "start": 1482.659,
+  "duration": 4.5
+ },
+ {
+  "text": "exercise on your own so here we have a\nfunction phase buzz that takes on input",
+  "start": 1487.159,
+  "duration": 5.61
+ },
+ {
+  "text": "and depending on the input we give it it\nreturns different results here are the",
+  "start": 1492.769,
+  "duration": 5.52
+ },
+ {
+  "text": "rules if the input that we give it is\ndivisible by 3 it will return the string",
+  "start": 1498.289,
+  "duration": 5.7
+ },
+ {
+  "text": "fist let me show you so we run this\nprogram we get Fitz if the input is",
+  "start": 1503.989,
+  "duration": 6.48
+ },
+ {
+  "text": "divisible by 5 it will return Buzz take\na look here's buzz now the third rule if",
+  "start": 1510.469,
+  "duration": 7.8
+ },
+ {
+  "text": "the input is divisible by both 3 & 5 it\nwill return fizzbuzz so let's pass 15",
+  "start": 1518.269,
+  "duration": 8.58
+ },
+ {
+  "text": "here we'll get fizzbuzz for any other\nnumbers it will return the same input so",
+  "start": 1526.849,
+  "duration": 7.26
+ },
+ {
+  "text": "if I pass 7 it's not divisible by 3 or 5\nit will return 7 itself so spend 10 to",
+  "start": 1534.109,
+  "duration": 9.9
+ },
+ {
+  "text": "15 minutes on this exercise you will see\nmy solution next",
+  "start": 1544.009,
+  "duration": 5.42
+ },
+ {
+  "text": "all right let's see how we can solve\nthis problem so we get the input and",
+  "start": 1553.63,
+  "duration": 4.539
+ },
+ {
+  "text": "check to see if input is divisible by 3\nthen we can set a variable like result",
+  "start": 1558.169,
+  "duration": 7.711
+ },
+ {
+  "text": "to phase\nnow let me temporarily simplify these",
+  "start": 1565.88,
+  "duration": 4.02
+ },
+ {
+  "text": "rules because I want to show you a\nreally cool technique so let's imagine",
+  "start": 1569.9,
+  "duration": 4.889
+ },
+ {
+  "text": "if the input is divisible by 3\nwe'll return fizz otherwise we'll return",
+  "start": 1574.789,
+  "duration": 5.52
+ },
+ {
+  "text": "bus so LS : we set the result to buzz\nand finally we'll return this resolved",
+  "start": 1580.309,
+  "duration": 9.811
+ },
+ {
+  "text": "variable\nthis is one way to implement these rules",
+  "start": 1590.12,
+  "duration": 4.46
+ },
+ {
+  "text": "but it's not the best way there is a\nbetter and cleaner way let me show you",
+  "start": 1594.58,
+  "duration": 4.26
+ },
+ {
+  "text": "so instead of defining this result\nvariable and then returning it we can",
+  "start": 1598.84,
+  "duration": 5.46
+ },
+ {
+  "text": "simply return this string here and also\nhere and then we can get rid of line six",
+  "start": 1604.3,
+  "duration": 8.61
+ },
+ {
+  "text": "so we remove one unnecessary line of\ncode this was one technique the other",
+  "start": 1612.91,
+  "duration": 6.03
+ },
+ {
+  "text": "technique I want to show you is when you\nhave an if statement and in your a flock",
+  "start": 1618.94,
+  "duration": 5.67
+ },
+ {
+  "text": "you're returning a value you don't\nreally need an else clause because if",
+  "start": 1624.61,
+  "duration": 6.12
+ },
+ {
+  "text": "this condition is evaluated to false the\ncontrol moves to the else clause and all",
+  "start": 1630.73,
+  "duration": 5.1
+ },
+ {
+  "text": "we're doing here\nis returning a different value so this",
+  "start": 1635.83,
+  "duration": 4.56
+ },
+ {
+  "text": "is the only possible outcome so here we\ncan remove this else clause and simply",
+  "start": 1640.39,
+  "duration": 5.99
+ },
+ {
+  "text": "return bus so with this technique I\nremove an unnecessary indentation as",
+  "start": 1646.38,
+  "duration": 6.43
+ },
+ {
+  "text": "well I've made our code more linear okay\nnow let's go back to our original",
+  "start": 1652.81,
+  "duration": 4.88
+ },
+ {
+  "text": "algorithm so if the input is divisible\nby three",
+  "start": 1657.69,
+  "duration": 3.55
+ },
+ {
+  "text": "we'll return fizz now we check to see if\nthe input is divisible by five we'll",
+  "start": 1661.24,
+  "duration": 5.58
+ },
+ {
+  "text": "return buzz so here we don't really need\nan Elif because if this condition is",
+  "start": 1666.82,
+  "duration": 6.24
+ },
+ {
+  "text": "false we'll get here anyway\nso we can check if input is divisible by",
+  "start": 1673.06,
+  "duration": 6.66
+ },
+ {
+  "text": "five we will return buzz once again if\nthis condition is false the control",
+  "start": 1679.72,
+  "duration": 7.47
+ },
+ {
+  "text": "moves here now we check to see if the\ninput is divisible by three and it is",
+  "start": 1687.19,
+  "duration": 7.74
+ },
+ {
+  "text": "also divisible by five then we will\nreturn fizz buzz now this expression is",
+  "start": 1694.93,
+  "duration": 8.73
+ },
+ {
+  "text": "a little bit long I would prefer to make\nit more readable by putting parentheses",
+  "start": 1703.66,
+  "duration": 4.71
+ },
+ {
+  "text": "around the first and second parts like\nthis that is cleaner now if this",
+  "start": 1708.37,
+  "duration": 8.88
+ },
+ {
+  "text": "condition is also false the control\nmoves here that means our number is not",
+  "start": 1717.25,
+  "duration": 4.77
+ },
+ {
+  "text": "divisible by three or five so we should\nsimply return the",
+  "start": 1722.02,
+  "duration": 3.759
+ },
+ {
+  "text": "input once again we don't need an else\nor another if we simply return the input",
+  "start": 1725.779,
+  "duration": 5.661
+ },
+ {
+  "text": "now let's run this program and see if\nit's working properly or not so we call",
+  "start": 1731.44,
+  "duration": 5.199
+ },
+ {
+  "text": "our function with three and we get fizz\nbeautiful let's call it with five we get",
+  "start": 1736.639,
+  "duration": 6.99
+ },
+ {
+  "text": "buzz perfect what if we call it with 15\nwe should get fizz bus however we get",
+  "start": 1743.629,
+  "duration": 7.14
+ },
+ {
+  "text": "fizz\nwhat is going on here the reason this",
+  "start": 1750.769,
+  "duration": 3.0
+ },
+ {
+  "text": "happened was because when we pass 15\nhere line two is executed obviously 15",
+  "start": 1753.769,
+  "duration": 6.12
+ },
+ {
+  "text": "is divisible by three so that is why we\nimmediately return fizz to solve this",
+  "start": 1759.889,
+  "duration": 6.0
+ },
+ {
+  "text": "problem we need to move this condition\nwhich is more specific to the top so",
+  "start": 1765.889,
+  "duration": 5.4
+ },
+ {
+  "text": "I've selected these two lines using alt\n+ up I move these lines up beautiful",
+  "start": 1771.289,
+  "duration": 6.39
+ },
+ {
+  "text": "alright now let's run the program one\nmore time so we get fizzbuzz once again",
+  "start": 1777.679,
+  "duration": 5.88
+ },
+ {
+  "text": "let's test it with three now we get\nfares let's test it with five when",
+  "start": 1783.559,
+  "duration": 5.881
+ },
+ {
+  "text": "writing functions don't assume that your\nfunction is working make sure to test it",
+  "start": 1789.44,
+  "duration": 4.349
+ },
+ {
+  "text": "with all different kinds of values let's\ntest it but five we get Buzz beautiful",
+  "start": 1793.789,
+  "duration": 4.89
+ },
+ {
+  "text": "what if you pass seven which is not\ndivisible by three or five we get seven",
+  "start": 1798.679,
+  "duration": 5.49
+ },
+ {
+  "text": "beautiful",
+  "start": 1804.169,
+  "duration": 2.63
+ },
+ {
+  "text": "hi guys thank you for watching this\ntutorial my name is Mohammad Ani and I",
+  "start": 1808.299,
+  "duration": 4.62
+ },
+ {
+  "text": "have tons of tutorials like this for you\non my channel so be sure to subscribe",
+  "start": 1812.919,
+  "duration": 3.81
+ },
+ {
+  "text": "and also please like and share this\nvideo if you want to learn Python",
+  "start": 1816.729,
+  "duration": 4.2
+ },
+ {
+  "text": "properly from scratch with depth I have\na comprehensive python tutorial for you",
+  "start": 1820.929,
+  "duration": 4.71
+ },
+ {
+  "text": "the link is below this video so click\nthe link to get started thank you and",
+  "start": 1825.639,
+  "duration": 4.441
+ },
+ {
+  "text": "have a fantastic day",
+  "start": 1830.08,
+  "duration": 3.049
+ }
+]

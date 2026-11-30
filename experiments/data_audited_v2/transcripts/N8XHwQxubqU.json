@@ -1,0 +1,1952 @@
+[
+ {
+  "text": "Hello everyone and welcome to this",
+  "start": 0.719,
+  "duration": 4.321
+ },
+ {
+  "text": "ultimate super fast crash course on",
+  "start": 2.879,
+  "duration": 5.68
+ },
+ {
+  "text": "database management systems or DBMS.",
+  "start": 5.04,
+  "duration": 5.519
+ },
+ {
+  "text": "Whether you're preparing for an exam, an",
+  "start": 8.559,
+  "duration": 3.521
+ },
+ {
+  "text": "interview, or you simply want to",
+  "start": 10.559,
+  "duration": 2.801
+ },
+ {
+  "text": "strengthen your understanding of",
+  "start": 12.08,
+  "duration": 3.679
+ },
+ {
+  "text": "computer science fundamentals,",
+  "start": 13.36,
+  "duration": 4.16
+ },
+ {
+  "text": "this session will walk you through",
+  "start": 15.759,
+  "duration": 4.161
+ },
+ {
+  "text": "everything you need to know from what",
+  "start": 17.52,
+  "duration": 4.48
+ },
+ {
+  "text": "databases really are to how they are",
+  "start": 19.92,
+  "duration": 4.24
+ },
+ {
+  "text": "designed, managed, and optimized in the",
+  "start": 22.0,
+  "duration": 4.8
+ },
+ {
+  "text": "real world. We'll start from the",
+  "start": 24.16,
+  "duration": 4.8
+ },
+ {
+  "text": "absolute basics and move step by step",
+  "start": 26.8,
+  "duration": 5.2
+ },
+ {
+  "text": "into architecture, normalization, SQL",
+  "start": 28.96,
+  "duration": 5.119
+ },
+ {
+  "text": "commands, and even modern database",
+  "start": 32.0,
+  "duration": 4.559
+ },
+ {
+  "text": "systems like NoSQL and distributed",
+  "start": 34.079,
+  "duration": 5.121
+ },
+ {
+  "text": "databases. By the end of this video,",
+  "start": 36.559,
+  "duration": 4.081
+ },
+ {
+  "text": "you'll have a crystal clear",
+  "start": 39.2,
+  "duration": 3.44
+ },
+ {
+  "text": "understanding of how data is stored,",
+  "start": 40.64,
+  "duration": 4.8
+ },
+ {
+  "text": "retrieved, and maintained, and more",
+  "start": 42.64,
+  "duration": 5.2
+ },
+ {
+  "text": "importantly, why databases are at the",
+  "start": 45.44,
+  "duration": 4.4
+ },
+ {
+  "text": "heart of every modern application you",
+  "start": 47.84,
+  "duration": 4.719
+ },
+ {
+  "text": "use, from social media platforms to",
+  "start": 49.84,
+  "duration": 5.84
+ },
+ {
+  "text": "banking systems. So, make sure you watch",
+  "start": 52.559,
+  "duration": 5.121
+ },
+ {
+  "text": "till the end because each section builds",
+  "start": 55.68,
+  "duration": 4.16
+ },
+ {
+  "text": "on the previous one and missing a single",
+  "start": 57.68,
+  "duration": 5.039
+ },
+ {
+  "text": "concept might break the bigger picture.",
+  "start": 59.84,
+  "duration": 4.639
+ },
+ {
+  "text": "And if you find these kinds of crash",
+  "start": 62.719,
+  "duration": 4.001
+ },
+ {
+  "text": "courses useful, don't forget to like the",
+  "start": 64.479,
+  "duration": 4.241
+ },
+ {
+  "text": "video, share it with your classmates or",
+  "start": 66.72,
+  "duration": 4.64
+ },
+ {
+  "text": "team, and subscribe to the channel. It",
+  "start": 68.72,
+  "duration": 4.079
+ },
+ {
+  "text": "really helps us creating more",
+  "start": 71.36,
+  "duration": 4.24
+ },
+ {
+  "text": "highquality lessons for you. All right,",
+  "start": 72.799,
+  "duration": 5.761
+ },
+ {
+  "text": "let's get started. Let's begin with the",
+  "start": 75.6,
+  "duration": 6.159
+ },
+ {
+  "text": "most basic question. What exactly is a",
+  "start": 78.56,
+  "duration": 4.72
+ },
+ {
+  "text": "database?",
+  "start": 81.759,
+  "duration": 3.921
+ },
+ {
+  "text": "A database is a structured collection of",
+  "start": 83.28,
+  "duration": 4.08
+ },
+ {
+  "text": "related data that can be easily",
+  "start": 85.68,
+  "duration": 4.799
+ },
+ {
+  "text": "accessed, managed, and updated. You",
+  "start": 87.36,
+  "duration": 5.119
+ },
+ {
+  "text": "interact with databases every single",
+  "start": 90.479,
+  "duration": 3.68
+ },
+ {
+  "text": "day. Whether you're checking your",
+  "start": 92.479,
+  "duration": 3.6
+ },
+ {
+  "text": "contact list on your phone, ordering",
+  "start": 94.159,
+  "duration": 3.92
+ },
+ {
+  "text": "food online, or scrolling through a",
+  "start": 96.079,
+  "duration": 5.201
+ },
+ {
+  "text": "social media feed. In all these cases,",
+  "start": 98.079,
+  "duration": 5.201
+ },
+ {
+  "text": "behind the scenes, there's a database",
+  "start": 101.28,
+  "duration": 4.32
+ },
+ {
+  "text": "storing users, posts, orders, and",
+  "start": 103.28,
+  "duration": 3.92
+ },
+ {
+  "text": "interactions.",
+  "start": 105.6,
+  "duration": 4.159
+ },
+ {
+  "text": "Now, to manage all that data, we use a",
+  "start": 107.2,
+  "duration": 6.16
+ },
+ {
+  "text": "database management system or DBMS.",
+  "start": 109.759,
+  "duration": 5.521
+ },
+ {
+  "text": "It's specialized software that allows",
+  "start": 113.36,
+  "duration": 4.24
+ },
+ {
+  "text": "users and applications to store,",
+  "start": 115.28,
+  "duration": 4.08
+ },
+ {
+  "text": "retrieve, and manipulate data",
+  "start": 117.6,
+  "duration": 4.159
+ },
+ {
+  "text": "efficiently while ensuring accuracy and",
+  "start": 119.36,
+  "duration": 5.439
+ },
+ {
+  "text": "security. Think of it as a smart middle",
+  "start": 121.759,
+  "duration": 5.201
+ },
+ {
+  "text": "layer between you and the raw data.",
+  "start": 124.799,
+  "duration": 4.401
+ },
+ {
+  "text": "Without it, handling large volumes of",
+  "start": 126.96,
+  "duration": 3.84
+ },
+ {
+  "text": "information would be extremely",
+  "start": 129.2,
+  "duration": 4.24
+ },
+ {
+  "text": "inefficient and errorprone. Some of the",
+  "start": 130.8,
+  "duration": 6.0
+ },
+ {
+  "text": "most common DBMS examples include MySQL,",
+  "start": 133.44,
+  "duration": 4.879
+ },
+ {
+  "text": "PostgresSQL,",
+  "start": 136.8,
+  "duration": 4.64
+ },
+ {
+  "text": "Oracle database, Microsoft SQL Server,",
+  "start": 138.319,
+  "duration": 6.961
+ },
+ {
+  "text": "and SQL Lite. Before DBMS, data was",
+  "start": 141.44,
+  "duration": 6.08
+ },
+ {
+  "text": "stored using file systems, just plain",
+  "start": 145.28,
+  "duration": 4.48
+ },
+ {
+  "text": "text or CSV files scattered across",
+  "start": 147.52,
+  "duration": 3.76
+ },
+ {
+  "text": "directories.",
+  "start": 149.76,
+  "duration": 3.199
+ },
+ {
+  "text": "But that approach had serious",
+  "start": 151.28,
+  "duration": 3.28
+ },
+ {
+  "text": "limitations.",
+  "start": 152.959,
+  "duration": 3.681
+ },
+ {
+  "text": "There was data redundancy, meaning the",
+  "start": 154.56,
+  "duration": 3.92
+ },
+ {
+  "text": "same information was duplicated across",
+  "start": 156.64,
+  "duration": 3.76
+ },
+ {
+  "text": "multiple files.",
+  "start": 158.48,
+  "duration": 4.16
+ },
+ {
+  "text": "Updating one file didn't update the",
+  "start": 160.4,
+  "duration": 4.88
+ },
+ {
+  "text": "others, leading to inconsistency.",
+  "start": 162.64,
+  "duration": 4.64
+ },
+ {
+  "text": "There were security risks as anyone",
+  "start": 165.28,
+  "duration": 4.319
+ },
+ {
+  "text": "could open or edit files, and there was",
+  "start": 167.28,
+  "duration": 4.319
+ },
+ {
+  "text": "no concurrency control, so multiple",
+  "start": 169.599,
+  "duration": 4.321
+ },
+ {
+  "text": "users accessing the same file often",
+  "start": 171.599,
+  "duration": 5.92
+ },
+ {
+  "text": "cause data corruption. DBMS solved all",
+  "start": 173.92,
+  "duration": 5.12
+ },
+ {
+  "text": "these problems by providing a",
+  "start": 177.519,
+  "duration": 3.841
+ },
+ {
+  "text": "centralized platform that maintains data",
+  "start": 179.04,
+  "duration": 4.72
+ },
+ {
+  "text": "integrity, enforces security rules,",
+  "start": 181.36,
+  "duration": 5.68
+ },
+ {
+  "text": "allows multi-user access, and reduces",
+  "start": 183.76,
+  "duration": 5.839
+ },
+ {
+  "text": "redundancy through normalization.",
+  "start": 187.04,
+  "duration": 4.4
+ },
+ {
+  "text": "It's what makes modern applications",
+  "start": 189.599,
+  "duration": 5.441
+ },
+ {
+  "text": "scalable, efficient, and reliable.",
+  "start": 191.44,
+  "duration": 6.0
+ },
+ {
+  "text": "Most DBMS's follow a three-level",
+  "start": 195.04,
+  "duration": 4.64
+ },
+ {
+  "text": "architecture that separates how data is",
+  "start": 197.44,
+  "duration": 3.84
+ },
+ {
+  "text": "physically stored from how it's",
+  "start": 199.68,
+  "duration": 3.44
+ },
+ {
+  "text": "logically represented and viewed by",
+  "start": 201.28,
+  "duration": 4.959
+ },
+ {
+  "text": "users. This concept is called data",
+  "start": 203.12,
+  "duration": 5.039
+ },
+ {
+  "text": "abstraction, and it simplifies",
+  "start": 206.239,
+  "duration": 3.761
+ },
+ {
+  "text": "complexity by letting users interact",
+  "start": 208.159,
+  "duration": 4.8
+ },
+ {
+  "text": "with data at different levels. At the",
+  "start": 210.0,
+  "duration": 4.879
+ },
+ {
+  "text": "lowest level, we have the internal",
+  "start": 212.959,
+  "duration": 5.041
+ },
+ {
+  "text": "level, also known as the physical level.",
+  "start": 214.879,
+  "duration": 5.041
+ },
+ {
+  "text": "It deals with how data is actually",
+  "start": 218.0,
+  "duration": 4.4
+ },
+ {
+  "text": "stored. The file structures, data",
+  "start": 219.92,
+  "duration": 4.879
+ },
+ {
+  "text": "blocks, indexes and storage paths on the",
+  "start": 222.4,
+  "duration": 5.68
+ },
+ {
+  "text": "disk. Above that is the conceptual level",
+  "start": 224.799,
+  "duration": 6.321
+ },
+ {
+  "text": "or the logical view. It describes what",
+  "start": 228.08,
+  "duration": 4.879
+ },
+ {
+  "text": "data is stored and the relationships",
+  "start": 231.12,
+  "duration": 4.56
+ },
+ {
+  "text": "between different data entities. This is",
+  "start": 232.959,
+  "duration": 4.401
+ },
+ {
+  "text": "the level where database designers",
+  "start": 235.68,
+  "duration": 5.04
+ },
+ {
+  "text": "define tables, keys, and relationships.",
+  "start": 237.36,
+  "duration": 5.439
+ },
+ {
+  "text": "Finally, at the top, we have the",
+  "start": 240.72,
+  "duration": 5.12
+ },
+ {
+  "text": "external level or view level. This is",
+  "start": 242.799,
+  "duration": 5.44
+ },
+ {
+  "text": "what each individual user or application",
+  "start": 245.84,
+  "duration": 5.84
+ },
+ {
+  "text": "sees. For instance, a finance team might",
+  "start": 248.239,
+  "duration": 6.161
+ },
+ {
+  "text": "only see salary details while the HR",
+  "start": 251.68,
+  "duration": 4.72
+ },
+ {
+  "text": "team might see employee records without",
+  "start": 254.4,
+  "duration": 4.399
+ },
+ {
+  "text": "sensitive financial data. This",
+  "start": 256.4,
+  "duration": 4.72
+ },
+ {
+  "text": "three-layer abstraction, external,",
+  "start": 258.799,
+  "duration": 4.641
+ },
+ {
+  "text": "conceptual, and internal allows",
+  "start": 261.12,
+  "duration": 4.72
+ },
+ {
+  "text": "flexibility. If the physical storage",
+  "start": 263.44,
+  "duration": 5.6
+ },
+ {
+  "text": "changes, user views remain unaffected.",
+  "start": 265.84,
+  "duration": 5.6
+ },
+ {
+  "text": "Similarly, you can add new views or",
+  "start": 269.04,
+  "duration": 4.64
+ },
+ {
+  "text": "modify table structures without altering",
+  "start": 271.44,
+  "duration": 4.96
+ },
+ {
+  "text": "how users interact with data. This",
+  "start": 273.68,
+  "duration": 4.48
+ },
+ {
+  "text": "separation of concerns is what makes",
+  "start": 276.4,
+  "duration": 5.28
+ },
+ {
+  "text": "databases both secure and adaptable.",
+  "start": 278.16,
+  "duration": 5.36
+ },
+ {
+  "text": "To represent and organize data",
+  "start": 281.68,
+  "duration": 4.72
+ },
+ {
+  "text": "effectively, we rely on data models,",
+  "start": 283.52,
+  "duration": 4.8
+ },
+ {
+  "text": "frameworks that define how data is",
+  "start": 286.4,
+  "duration": 4.799
+ },
+ {
+  "text": "structured and related. There are four",
+  "start": 288.32,
+  "duration": 5.68
+ },
+ {
+  "text": "major types of data models. The first is",
+  "start": 291.199,
+  "duration": 4.961
+ },
+ {
+  "text": "the hierarchal model where data is",
+  "start": 294.0,
+  "duration": 4.88
+ },
+ {
+  "text": "arranged in a treelike structure. Each",
+  "start": 296.16,
+  "duration": 5.2
+ },
+ {
+  "text": "child record has only one parent, much",
+  "start": 298.88,
+  "duration": 5.039
+ },
+ {
+  "text": "like a company's organizational chart.",
+  "start": 301.36,
+  "duration": 4.8
+ },
+ {
+  "text": "While simple, it lacks flexibility for",
+  "start": 303.919,
+  "duration": 4.881
+ },
+ {
+  "text": "representing complex relationships.",
+  "start": 306.16,
+  "duration": 4.96
+ },
+ {
+  "text": "Next is the network model, which extends",
+  "start": 308.8,
+  "duration": 4.56
+ },
+ {
+  "text": "the hierarchal model by allowing each",
+  "start": 311.12,
+  "duration": 4.96
+ },
+ {
+  "text": "record to have multiple parent records.",
+  "start": 313.36,
+  "duration": 4.72
+ },
+ {
+  "text": "It represents data as a network of",
+  "start": 316.08,
+  "duration": 4.16
+ },
+ {
+  "text": "interconnected nodes, but still requires",
+  "start": 318.08,
+  "duration": 4.72
+ },
+ {
+  "text": "complex pointerbased navigation.",
+  "start": 320.24,
+  "duration": 4.72
+ },
+ {
+  "text": "Then comes the relational model, the",
+  "start": 322.8,
+  "duration": 5.52
+ },
+ {
+  "text": "most widely used model today. Here data",
+  "start": 324.96,
+  "duration": 5.36
+ },
+ {
+  "text": "is stored in tables also called",
+  "start": 328.32,
+  "duration": 4.719
+ },
+ {
+  "text": "relations where each row represents a",
+  "start": 330.32,
+  "duration": 4.8
+ },
+ {
+  "text": "record and each column represents an",
+  "start": 333.039,
+  "duration": 4.641
+ },
+ {
+  "text": "attribute. The relational model is",
+  "start": 335.12,
+  "duration": 4.16
+ },
+ {
+  "text": "powerful because you can query and",
+  "start": 337.68,
+  "duration": 4.32
+ },
+ {
+  "text": "combine data easily using SQL without",
+  "start": 339.28,
+  "duration": 5.759
+ },
+ {
+  "text": "worrying about physical links. Finally,",
+  "start": 342.0,
+  "duration": 5.6
+ },
+ {
+  "text": "we have the objectoriented model where",
+  "start": 345.039,
+  "duration": 4.641
+ },
+ {
+  "text": "data is stored as objects just like an",
+  "start": 347.6,
+  "duration": 4.8
+ },
+ {
+  "text": "object-oriented programming languages.",
+  "start": 349.68,
+  "duration": 4.72
+ },
+ {
+  "text": "Each object contains both data and",
+  "start": 352.4,
+  "duration": 4.0
+ },
+ {
+  "text": "behavior, making it ideal for",
+  "start": 354.4,
+  "duration": 3.92
+ },
+ {
+  "text": "applications where data and functions",
+  "start": 356.4,
+  "duration": 4.799
+ },
+ {
+  "text": "are tightly coupled. A quick way to",
+  "start": 358.32,
+  "duration": 6.4
+ },
+ {
+  "text": "remember their evolution is hn o",
+  "start": 361.199,
+  "duration": 6.0
+ },
+ {
+  "text": "hierarchal network relational",
+  "start": 364.72,
+  "duration": 4.08
+ },
+ {
+  "text": "object-orientated",
+  "start": 367.199,
+  "duration": 4.641
+ },
+ {
+  "text": "from oldest to most modern.",
+  "start": 368.8,
+  "duration": 5.28
+ },
+ {
+  "text": "Before we create a database, we need a",
+  "start": 371.84,
+  "duration": 5.199
+ },
+ {
+  "text": "blueprint, a way to design it visually.",
+  "start": 374.08,
+  "duration": 5.44
+ },
+ {
+  "text": "That's where the entity relationship er",
+  "start": 377.039,
+  "duration": 5.201
+ },
+ {
+  "text": "model comes in. It helps us represent",
+  "start": 379.52,
+  "duration": 4.64
+ },
+ {
+  "text": "entities, their attributes and the",
+  "start": 382.24,
+  "duration": 3.36
+ },
+ {
+  "text": "relationships between them in a",
+  "start": 384.16,
+  "duration": 4.96
+ },
+ {
+  "text": "diagrammatic form. As entity is anything",
+  "start": 385.6,
+  "duration": 5.76
+ },
+ {
+  "text": "that exists independently and has data",
+  "start": 389.12,
+  "duration": 4.96
+ },
+ {
+  "text": "stored about it like a student, course",
+  "start": 391.36,
+  "duration": 5.679
+ },
+ {
+  "text": "or teacher and each entity has",
+  "start": 394.08,
+  "duration": 5.52
+ },
+ {
+  "text": "attributes which are its properties. For",
+  "start": 397.039,
+  "duration": 5.44
+ },
+ {
+  "text": "example, student name, role number or",
+  "start": 399.6,
+  "duration": 6.159
+ },
+ {
+  "text": "marks and entities are connected by",
+  "start": 402.479,
+  "duration": 6.081
+ },
+ {
+  "text": "relationships. For example, student",
+  "start": 405.759,
+  "duration": 5.44
+ },
+ {
+  "text": "enrolls in course or teacher teaches",
+  "start": 408.56,
+  "duration": 5.44
+ },
+ {
+  "text": "course. Attributes can be of different",
+  "start": 411.199,
+  "duration": 5.761
+ },
+ {
+  "text": "types. Simple attributes like name or",
+  "start": 414.0,
+  "duration": 6.0
+ },
+ {
+  "text": "age, composite attributes like full name",
+  "start": 416.96,
+  "duration": 5.92
+ },
+ {
+  "text": "equals first name plus last name,",
+  "start": 420.0,
+  "duration": 5.44
+ },
+ {
+  "text": "derived attributes like age derived from",
+  "start": 422.88,
+  "duration": 5.28
+ },
+ {
+  "text": "date of birth, and multivalued",
+  "start": 425.44,
+  "duration": 5.759
+ },
+ {
+  "text": "attributes like multiple phone numbers.",
+  "start": 428.16,
+  "duration": 5.759
+ },
+ {
+  "text": "Relationships can also be classified as",
+  "start": 431.199,
+  "duration": 5.361
+ },
+ {
+  "text": "one to one where one entity is linked to",
+  "start": 433.919,
+  "duration": 6.321
+ },
+ {
+  "text": "only one of another, one to many such as",
+  "start": 436.56,
+  "duration": 6.96
+ },
+ {
+  "text": "one teacher teaching many students,",
+  "start": 440.24,
+  "duration": 5.76
+ },
+ {
+  "text": "and many to many such as students",
+  "start": 443.52,
+  "duration": 5.76
+ },
+ {
+  "text": "enrolling in multiple courses. In ER",
+  "start": 446.0,
+  "duration": 5.12
+ },
+ {
+  "text": "diagrams, we use rectangles for",
+  "start": 449.28,
+  "duration": 4.319
+ },
+ {
+  "text": "entities, ovals for attributes, and",
+  "start": 451.12,
+  "duration": 4.639
+ },
+ {
+  "text": "diamonds for relationships.",
+  "start": 453.599,
+  "duration": 4.32
+ },
+ {
+  "text": "It's a simple yet powerful way to map",
+  "start": 455.759,
+  "duration": 4.0
+ },
+ {
+  "text": "out the structure before we move into",
+  "start": 457.919,
+  "duration": 4.56
+ },
+ {
+  "text": "database creation.",
+  "start": 459.759,
+  "duration": 5.121
+ },
+ {
+  "text": "Once we've designed our ER diagram, we",
+  "start": 462.479,
+  "duration": 4.241
+ },
+ {
+  "text": "can convert it into tables using the",
+  "start": 464.88,
+  "duration": 5.039
+ },
+ {
+  "text": "relational model. Each entity becomes a",
+  "start": 466.72,
+  "duration": 5.68
+ },
+ {
+  "text": "table, each attribute becomes a column,",
+  "start": 469.919,
+  "duration": 4.56
+ },
+ {
+  "text": "and relationships are represented using",
+  "start": 472.4,
+  "duration": 4.72
+ },
+ {
+  "text": "keys. Let's understand the different",
+  "start": 474.479,
+  "duration": 4.321
+ },
+ {
+  "text": "types of keys that make relational",
+  "start": 477.12,
+  "duration": 5.04
+ },
+ {
+  "text": "databases function correctly. A primary",
+  "start": 478.8,
+  "duration": 6.239
+ },
+ {
+  "text": "key uniquely identifies each record in a",
+  "start": 482.16,
+  "duration": 7.039
+ },
+ {
+  "text": "table. For instance, student ID can be a",
+  "start": 485.039,
+  "duration": 7.041
+ },
+ {
+  "text": "primary key for the student table. A",
+  "start": 489.199,
+  "duration": 5.921
+ },
+ {
+  "text": "candidate key is any attribute or set of",
+  "start": 492.08,
+  "duration": 5.2
+ },
+ {
+  "text": "attributes that could serve as a primary",
+  "start": 495.12,
+  "duration": 5.84
+ },
+ {
+  "text": "key. An alternate key is a candidate key",
+  "start": 497.28,
+  "duration": 7.28
+ },
+ {
+  "text": "that isn't chosen as the primary key. A",
+  "start": 500.96,
+  "duration": 6.0
+ },
+ {
+  "text": "foreign key creates a link between two",
+  "start": 504.56,
+  "duration": 5.039
+ },
+ {
+  "text": "tables by referencing the primary key of",
+  "start": 506.96,
+  "duration": 5.999
+ },
+ {
+  "text": "another table. A composite key is made",
+  "start": 509.599,
+  "duration": 5.521
+ },
+ {
+  "text": "up of two or more attributes used",
+  "start": 512.959,
+  "duration": 5.2
+ },
+ {
+  "text": "together to uniquely identify a record.",
+  "start": 515.12,
+  "duration": 6.08
+ },
+ {
+  "text": "And a super key is any combination of",
+  "start": 518.159,
+  "duration": 5.281
+ },
+ {
+  "text": "attributes that can uniquely identify a",
+  "start": 521.2,
+  "duration": 5.84
+ },
+ {
+  "text": "record even if it contains extra fields.",
+  "start": 523.44,
+  "duration": 6.24
+ },
+ {
+  "text": "Along with keys, we also have integrity",
+  "start": 527.04,
+  "duration": 6.0
+ },
+ {
+  "text": "constraints that ensure data accuracy.",
+  "start": 529.68,
+  "duration": 5.599
+ },
+ {
+  "text": "Domain constraints specify valid data",
+  "start": 533.04,
+  "duration": 5.6
+ },
+ {
+  "text": "types or range for a column. Entity",
+  "start": 535.279,
+  "duration": 5.761
+ },
+ {
+  "text": "integrity ensures that a primary key",
+  "start": 538.64,
+  "duration": 5.6
+ },
+ {
+  "text": "cannot be null. Referential integrity",
+  "start": 541.04,
+  "duration": 5.28
+ },
+ {
+  "text": "ensures that foreign keys refer to",
+  "start": 544.24,
+  "duration": 5.279
+ },
+ {
+  "text": "existing records. And key constraints",
+  "start": 546.32,
+  "duration": 6.079
+ },
+ {
+  "text": "prevent duplicate primary keys.",
+  "start": 549.519,
+  "duration": 5.681
+ },
+ {
+  "text": "Together, keys and constraints maintain",
+  "start": 552.399,
+  "duration": 6.0
+ },
+ {
+  "text": "uniqueness, validity, and consistency,",
+  "start": 555.2,
+  "duration": 7.36
+ },
+ {
+  "text": "the backbone of any reliable database.",
+  "start": 558.399,
+  "duration": 6.88
+ },
+ {
+  "text": "Now imagine you have a huge table that",
+  "start": 562.56,
+  "duration": 4.88
+ },
+ {
+  "text": "stores students, their courses, and",
+  "start": 565.279,
+  "duration": 5.521
+ },
+ {
+  "text": "instructor details all in one place.",
+  "start": 567.44,
+  "duration": 5.76
+ },
+ {
+  "text": "You'd have to update hundreds of rows if",
+  "start": 570.8,
+  "duration": 4.88
+ },
+ {
+  "text": "one instructor changes their name.",
+  "start": 573.2,
+  "duration": 5.52
+ },
+ {
+  "text": "That's inefficient and errorprone. To",
+  "start": 575.68,
+  "duration": 5.839
+ },
+ {
+  "text": "fix this, we use normalization, the",
+  "start": 578.72,
+  "duration": 4.88
+ },
+ {
+  "text": "process of organizing data to reduce",
+  "start": 581.519,
+  "duration": 5.201
+ },
+ {
+  "text": "redundancy and improve integrity. There",
+  "start": 583.6,
+  "duration": 6.96
+ },
+ {
+  "text": "are several levels called normal forms.",
+  "start": 586.72,
+  "duration": 7.36
+ },
+ {
+  "text": "First normal form 1 NF removes repeating",
+  "start": 590.56,
+  "duration": 6.719
+ },
+ {
+  "text": "groups ensuring each cell holds atomic",
+  "start": 594.08,
+  "duration": 6.879
+ },
+ {
+  "text": "values. Second normal form 2NF",
+  "start": 597.279,
+  "duration": 6.24
+ },
+ {
+  "text": "eliminates partial dependency meaning",
+  "start": 600.959,
+  "duration": 5.201
+ },
+ {
+  "text": "all non-key attributes must depend on",
+  "start": 603.519,
+  "duration": 5.281
+ },
+ {
+  "text": "the entire primary key not just a part",
+  "start": 606.16,
+  "duration": 6.56
+ },
+ {
+  "text": "of it. Third normal form 3NF removes",
+  "start": 608.8,
+  "duration": 6.719
+ },
+ {
+  "text": "transitive dependencies ensuring non-key",
+  "start": 612.72,
+  "duration": 5.76
+ },
+ {
+  "text": "attributes don't depend on other non-key",
+  "start": 615.519,
+  "duration": 4.32
+ },
+ {
+  "text": "attributes.",
+  "start": 618.48,
+  "duration": 5.68
+ },
+ {
+  "text": "And finally, Boyce COD normal form BCNF",
+  "start": 619.839,
+  "duration": 7.201
+ },
+ {
+  "text": "is a stricter version of 3NF, ensuring",
+  "start": 624.16,
+  "duration": 6.16
+ },
+ {
+  "text": "every determinant is a candidate key. A",
+  "start": 627.04,
+  "duration": 7.76
+ },
+ {
+  "text": "quick memory trick. A PT atomic,",
+  "start": 630.32,
+  "duration": 7.759
+ },
+ {
+  "text": "partial, transitive. These are the three",
+  "start": 634.8,
+  "duration": 7.279
+ },
+ {
+  "text": "things 1 NF, 2NF, and 3NF remove",
+  "start": 638.079,
+  "duration": 6.721
+ },
+ {
+  "text": "respectively. Normalization makes",
+  "start": 642.079,
+  "duration": 5.601
+ },
+ {
+  "text": "databases cleaner, faster, and easier to",
+  "start": 644.8,
+  "duration": 4.719
+ },
+ {
+  "text": "maintain.",
+  "start": 647.68,
+  "duration": 4.159
+ },
+ {
+  "text": "Once the database is designed, we",
+  "start": 649.519,
+  "duration": 5.201
+ },
+ {
+  "text": "interact with it using SQL, structured",
+  "start": 651.839,
+  "duration": 6.161
+ },
+ {
+  "text": "query language. SQL is the standard",
+  "start": 654.72,
+  "duration": 5.84
+ },
+ {
+  "text": "language used to define, query, and",
+  "start": 658.0,
+  "duration": 5.2
+ },
+ {
+  "text": "manage relational databases.",
+  "start": 660.56,
+  "duration": 4.8
+ },
+ {
+  "text": "SQL commands are grouped into five",
+  "start": 663.2,
+  "duration": 3.68
+ },
+ {
+  "text": "categories.",
+  "start": 665.36,
+  "duration": 4.96
+ },
+ {
+  "text": "DDL, data definition language, define",
+  "start": 666.88,
+  "duration": 5.44
+ },
+ {
+  "text": "structure with commands like create,",
+  "start": 670.32,
+  "duration": 6.079
+ },
+ {
+  "text": "alter, and drop. DML data manipulation",
+  "start": 672.32,
+  "duration": 6.88
+ },
+ {
+  "text": "language modifies data using insert,",
+  "start": 676.399,
+  "duration": 6.961
+ },
+ {
+  "text": "update and delete. DQL data query",
+  "start": 679.2,
+  "duration": 7.36
+ },
+ {
+  "text": "language retrieves data using select.",
+  "start": 683.36,
+  "duration": 6.479
+ },
+ {
+  "text": "DCL data control language controls",
+  "start": 686.56,
+  "duration": 6.8
+ },
+ {
+  "text": "permissions through grant and revoke and",
+  "start": 689.839,
+  "duration": 7.361
+ },
+ {
+  "text": "TCL transaction control language manages",
+  "start": 693.36,
+  "duration": 6.64
+ },
+ {
+  "text": "transactions using commit, roll back and",
+  "start": 697.2,
+  "duration": 6.4
+ },
+ {
+  "text": "safe point. SQL also includes powerful",
+  "start": 700.0,
+  "duration": 7.279
+ },
+ {
+  "text": "clauses like where, group by, having,",
+  "start": 703.6,
+  "duration": 6.4
+ },
+ {
+  "text": "and order by and we can combine data",
+  "start": 707.279,
+  "duration": 4.8
+ },
+ {
+  "text": "from multiple tables using different",
+  "start": 710.0,
+  "duration": 6.0
+ },
+ {
+  "text": "types of joins inner, left, right, and",
+  "start": 712.079,
+  "duration": 7.361
+ },
+ {
+  "text": "full outer joins. We can analyze data",
+  "start": 716.0,
+  "duration": 5.92
+ },
+ {
+  "text": "using aggregate functions like count,",
+  "start": 719.44,
+  "duration": 6.88
+ },
+ {
+  "text": "sum, average, min, and max. To enhance",
+  "start": 721.92,
+  "duration": 7.2
+ },
+ {
+  "text": "performance, databases support views,",
+  "start": 726.32,
+  "duration": 6.319
+ },
+ {
+  "text": "indexes, and stored procedures. A view",
+  "start": 729.12,
+  "duration": 6.24
+ },
+ {
+  "text": "acts like a virtual table. An index",
+  "start": 732.639,
+  "duration": 4.961
+ },
+ {
+  "text": "speeds up searching, and a stored",
+  "start": 735.36,
+  "duration": 5.2
+ },
+ {
+  "text": "procedure stores reusable SQL code for",
+  "start": 737.6,
+  "duration": 4.479
+ },
+ {
+  "text": "automation.",
+  "start": 740.56,
+  "duration": 4.16
+ },
+ {
+  "text": "In real world systems, multiple users",
+  "start": 742.079,
+  "duration": 5.521
+ },
+ {
+  "text": "access and modify data simultaneously.",
+  "start": 744.72,
+  "duration": 5.919
+ },
+ {
+  "text": "To ensure reliability, DBMS manages",
+  "start": 747.6,
+  "duration": 5.359
+ },
+ {
+  "text": "everything through transactions.",
+  "start": 750.639,
+  "duration": 4.801
+ },
+ {
+  "text": "logical units of work such as",
+  "start": 752.959,
+  "duration": 4.401
+ },
+ {
+  "text": "transferring money from one bank account",
+  "start": 755.44,
+  "duration": 4.8
+ },
+ {
+  "text": "to another. Every transaction follows",
+  "start": 757.36,
+  "duration": 6.719
+ },
+ {
+  "text": "the acid properties. Atomicity ensures",
+  "start": 760.24,
+  "duration": 6.32
+ },
+ {
+  "text": "that either all operations succeed or",
+  "start": 764.079,
+  "duration": 6.241
+ },
+ {
+  "text": "none do. Consistency maintains database",
+  "start": 766.56,
+  "duration": 7.279
+ },
+ {
+  "text": "validity. Isolation ensures transactions",
+  "start": 770.32,
+  "duration": 6.16
+ },
+ {
+  "text": "don't interfere with one another. And",
+  "start": 773.839,
+  "duration": 4.961
+ },
+ {
+  "text": "durability guarantees that once a",
+  "start": 776.48,
+  "duration": 4.479
+ },
+ {
+  "text": "transaction is committed, it remains",
+  "start": 778.8,
+  "duration": 4.24
+ },
+ {
+  "text": "even after failures.",
+  "start": 780.959,
+  "duration": 4.081
+ },
+ {
+  "text": "When multiple users access the same",
+  "start": 783.04,
+  "duration": 5.359
+ },
+ {
+  "text": "data, problems can occur. Lost updates,",
+  "start": 785.04,
+  "duration": 6.0
+ },
+ {
+  "text": "dirty reads, unre repeatable reads, and",
+  "start": 788.399,
+  "duration": 6.24
+ },
+ {
+  "text": "phantom reads. To prevent these, DBMS",
+  "start": 791.04,
+  "duration": 6.16
+ },
+ {
+  "text": "uses locking mechanisms and isolation",
+  "start": 794.639,
+  "duration": 6.401
+ },
+ {
+  "text": "levels like read, committed, repeatable",
+  "start": 797.2,
+  "duration": 6.56
+ },
+ {
+  "text": "read, and serializable, balancing",
+  "start": 801.04,
+  "duration": 5.52
+ },
+ {
+  "text": "consistency with performance.",
+  "start": 803.76,
+  "duration": 5.199
+ },
+ {
+  "text": "And in the case of failures, DBMS",
+  "start": 806.56,
+  "duration": 4.88
+ },
+ {
+  "text": "includes backup and recovery mechanisms",
+  "start": 808.959,
+  "duration": 4.721
+ },
+ {
+  "text": "that restore data using logs,",
+  "start": 811.44,
+  "duration": 4.8
+ },
+ {
+  "text": "checkpoints, and replicas,",
+  "start": 813.68,
+  "duration": 4.959
+ },
+ {
+  "text": "ensuring that even after a crash, data",
+  "start": 816.24,
+  "duration": 5.599
+ },
+ {
+  "text": "remains consistent and secure.",
+  "start": 818.639,
+  "duration": 5.601
+ },
+ {
+  "text": "Modern systems often store data across",
+  "start": 821.839,
+  "duration": 5.041
+ },
+ {
+  "text": "multiple servers and locations. This",
+  "start": 824.24,
+  "duration": 5.68
+ },
+ {
+  "text": "leads us to distributed databases where",
+  "start": 826.88,
+  "duration": 4.88
+ },
+ {
+  "text": "data is spread across interconnected",
+  "start": 829.92,
+  "duration": 5.68
+ },
+ {
+  "text": "nodes but appear as one unified system.",
+  "start": 831.76,
+  "duration": 6.96
+ },
+ {
+  "text": "They offer improved reliability, faster",
+  "start": 835.6,
+  "duration": 6.32
+ },
+ {
+  "text": "local access, and better scalability.",
+  "start": 838.72,
+  "duration": 5.44
+ },
+ {
+  "text": "However, managing synchronization and",
+  "start": 841.92,
+  "duration": 4.32
+ },
+ {
+  "text": "maintaining consistency across nodes is",
+  "start": 844.16,
+  "duration": 4.96
+ },
+ {
+  "text": "complex. It's handled using techniques",
+  "start": 846.24,
+  "duration": 6.0
+ },
+ {
+  "text": "like the two-phase commit protocol. As",
+  "start": 849.12,
+  "duration": 5.6
+ },
+ {
+  "text": "data types evolved, not all information",
+  "start": 852.24,
+  "duration": 5.839
+ },
+ {
+  "text": "fit neatly into tables. That's why NoSQL",
+  "start": 854.72,
+  "duration": 6.08
+ },
+ {
+  "text": "databases emerged. optimized for",
+  "start": 858.079,
+  "duration": 4.641
+ },
+ {
+  "text": "unstructured or semi-structured data",
+  "start": 860.8,
+  "duration": 4.56
+ },
+ {
+  "text": "like JSON documents, graphs, and key",
+  "start": 862.72,
+  "duration": 6.72
+ },
+ {
+  "text": "value pairs. Examples include MongoDB",
+  "start": 865.36,
+  "duration": 6.479
+ },
+ {
+  "text": "for document storage, Cassandra for",
+  "start": 869.44,
+  "duration": 6.16
+ },
+ {
+  "text": "distributed column stores, and Neo4j for",
+  "start": 871.839,
+  "duration": 6.0
+ },
+ {
+  "text": "graph-based relationships.",
+  "start": 875.6,
+  "duration": 4.72
+ },
+ {
+  "text": "NoSQL systems trade some relational",
+  "start": 877.839,
+  "duration": 4.641
+ },
+ {
+  "text": "features for flexibility and horizontal",
+  "start": 880.32,
+  "duration": 4.8
+ },
+ {
+  "text": "scalability, making them ideal for big",
+  "start": 882.48,
+  "duration": 5.68
+ },
+ {
+  "text": "data and realtime analytics.",
+  "start": 885.12,
+  "duration": 5.12
+ },
+ {
+  "text": "Let's quickly recap everything we've",
+  "start": 888.16,
+  "duration": 4.56
+ },
+ {
+  "text": "just covered. We started with the",
+  "start": 890.24,
+  "duration": 5.76
+ },
+ {
+  "text": "basics. What a database is and why DBMS",
+  "start": 892.72,
+  "duration": 5.52
+ },
+ {
+  "text": "is far superior to traditional file",
+  "start": 896.0,
+  "duration": 4.959
+ },
+ {
+  "text": "systems. We explored the three-level",
+  "start": 898.24,
+  "duration": 4.48
+ },
+ {
+  "text": "architecture that provides abstraction",
+  "start": 900.959,
+  "duration": 4.801
+ },
+ {
+  "text": "between physical storage and user views.",
+  "start": 902.72,
+  "duration": 5.6
+ },
+ {
+  "text": "We discussed data models from hierarchal",
+  "start": 905.76,
+  "duration": 4.4
+ },
+ {
+  "text": "and network to relational and",
+  "start": 908.32,
+  "duration": 3.68
+ },
+ {
+  "text": "object-oriented.",
+  "start": 910.16,
+  "duration": 4.32
+ },
+ {
+  "text": "We designed ER diagrams and converted",
+  "start": 912.0,
+  "duration": 4.8
+ },
+ {
+  "text": "them into relational tables using keys",
+  "start": 914.48,
+  "duration": 4.159
+ },
+ {
+  "text": "and constraints.",
+  "start": 916.8,
+  "duration": 3.839
+ },
+ {
+  "text": "We learned how normalization reduces",
+  "start": 918.639,
+  "duration": 5.601
+ },
+ {
+  "text": "redundancy and maintains integrity. Then",
+  "start": 920.639,
+  "duration": 6.721
+ },
+ {
+  "text": "we explored SQL commands, joins, and",
+  "start": 924.24,
+  "duration": 5.76
+ },
+ {
+  "text": "aggregate functions. We looked at how",
+  "start": 927.36,
+  "duration": 5.279
+ },
+ {
+  "text": "transactions preserve asset properties",
+  "start": 930.0,
+  "duration": 4.56
+ },
+ {
+  "text": "and how concurrency control prevents",
+  "start": 932.639,
+  "duration": 3.44
+ },
+ {
+  "text": "conflicts.",
+  "start": 934.56,
+  "duration": 3.36
+ },
+ {
+  "text": "Finally, we touched on distributed",
+  "start": 936.079,
+  "duration": 4.801
+ },
+ {
+  "text": "databases and the rise of NoSQL systems",
+  "start": 937.92,
+  "duration": 6.08
+ },
+ {
+  "text": "for large-scale modern applications.",
+  "start": 940.88,
+  "duration": 5.68
+ },
+ {
+  "text": "Databases are everywhere, powering",
+  "start": 944.0,
+  "duration": 4.88
+ },
+ {
+  "text": "social media platforms, banking systems,",
+  "start": 946.56,
+  "duration": 5.36
+ },
+ {
+  "text": "hospitals, and e-commerce websites.",
+  "start": 948.88,
+  "duration": 5.519
+ },
+ {
+  "text": "Every time you make a search, post a",
+  "start": 951.92,
+  "duration": 5.279
+ },
+ {
+  "text": "comment, or transfer money online, a",
+  "start": 954.399,
+  "duration": 4.961
+ },
+ {
+  "text": "DBMS is silently working behind the",
+  "start": 957.199,
+  "duration": 4.08
+ },
+ {
+  "text": "scenes to make it possible.",
+  "start": 959.36,
+  "duration": 5.12
+ },
+ {
+  "text": "Understanding DBMS isn't just about",
+  "start": 961.279,
+  "duration": 6.161
+ },
+ {
+  "text": "memorizing definitions or commands. It's",
+  "start": 964.48,
+  "duration": 4.64
+ },
+ {
+  "text": "about understanding how information is",
+  "start": 967.44,
+  "duration": 4.56
+ },
+ {
+  "text": "stored, protected, and transformed into",
+  "start": 969.12,
+  "duration": 5.519
+ },
+ {
+  "text": "value. As you move forward in your",
+  "start": 972.0,
+  "duration": 5.6
+ },
+ {
+  "text": "computer science journey, mastering DBMS",
+  "start": 974.639,
+  "duration": 4.801
+ },
+ {
+  "text": "will give you the foundation to learn",
+  "start": 977.6,
+  "duration": 4.479
+ },
+ {
+  "text": "advanced topics like data warehousing,",
+  "start": 979.44,
+  "duration": 5.6
+ },
+ {
+  "text": "big data systems, or even AIdriven data",
+  "start": 982.079,
+  "duration": 6.32
+ },
+ {
+  "text": "pipelines. Because at the heart of every",
+  "start": 985.04,
+  "duration": 6.0
+ },
+ {
+  "text": "intelligent system, there's data. And",
+  "start": 988.399,
+  "duration": 4.8
+ },
+ {
+  "text": "behind that data, there's a database",
+  "start": 991.04,
+  "duration": 4.719
+ },
+ {
+  "text": "managing it all efficiently.",
+  "start": 993.199,
+  "duration": 4.481
+ },
+ {
+  "text": "Thank you for watching this complete",
+  "start": 995.759,
+  "duration": 5.44
+ },
+ {
+  "text": "DBMS crash course. If you found this",
+  "start": 997.68,
+  "duration": 6.399
+ },
+ {
+  "text": "helpful, don't forget to like, share,",
+  "start": 1001.199,
+  "duration": 5.2
+ },
+ {
+  "text": "and subscribe for more deep dive videos",
+  "start": 1004.079,
+  "duration": 5.281
+ },
+ {
+  "text": "on computer science, AI, and cloud",
+  "start": 1006.399,
+  "duration": 6.081
+ },
+ {
+  "text": "computing. This is Knowledge Catch,",
+  "start": 1009.36,
+  "duration": 5.36
+ },
+ {
+  "text": "helping you learn complex technologies",
+  "start": 1012.48,
+  "duration": 5.84
+ },
+ {
+  "text": "visually, simply, and powerfully.",
+  "start": 1014.72,
+  "duration": 7.359
+ },
+ {
+  "text": "See you in the next video.",
+  "start": 1018.32,
+  "duration": 3.759
+ }
+]
