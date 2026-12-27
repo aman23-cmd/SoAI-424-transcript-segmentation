@@ -1,20 +1,20 @@
 # Experiments: Semantic vs. Fixed-Length Segmentation for Educational Video Timestamp Retrieval
 
-This directory contains the experimental code, dataset manifests/transcripts, and evaluation outputs comparing semantic segmentation against fixed-length baseline segmentation for timestamp-based retrieval in educational videos[cite: 5, 7, 8].
+This directory contains the experimental code, dataset manifests/transcripts, and evaluation outputs comparing semantic segmentation against fixed-length baseline segmentation for timestamp-based retrieval in educational videos.
 
 > **Important Scope & Integrity Notes**
-> - **Corrected rerun, not an unseen test:** Runs using `data_audited_v2` (`results_audited_v2/`) are **corrected reruns** following the annotation audit of existing development/test videos—not a first evaluation on unseen videos[cite: 5, 6, 7].
+> - **Corrected rerun, not an unseen test:** Runs using `data_audited_v2` (`results_audited_v2/`) are **corrected reruns** following the annotation audit of existing development/test videos—not a first evaluation on unseen videos.
 > - **Segment size:** Our checks suggest that segment size affects the results.
-> - **Bounded claims:** Do not claim improved student learning, quiz generation quality, or broader educational outcomes from these retrieval/segmentation metrics unless separately evaluated[cite: 8].
+> - **Bounded claims:** Do not claim improved student learning, quiz generation quality, or broader educational outcomes from these retrieval/segmentation metrics unless separately evaluated.
 
 ---
 
 ## 1. Dataset, Audit History & Provenance
 
-- **Original study set:** 10 programming videos (`3` `dev`, `7` `test`), single annotator (`A1`) on the saved boundary annotations (`boundaries_final.csv` had `67` boundaries: `22` `dev` + `45` `test`)[cite: 5, 6].
-- **Annotation audit (`Ctqi5Y4X-jA` vs. `drQK8ciCAjY`):** Audit showed that development video `Ctqi5Y4X-jA` (*How to Use Strings in Python - Python Tutorial for Beginners*, `dev`) and test video `drQK8ciCAjY` (*Learn Java in One Video - 15-minute Crash Course*, `test`) are distinct videos with different transcripts, but `Ctqi5Y4X-jA` had been assigned `drQK8ciCAjY`'s Java boundary timestamps and topic labels[cite: 6, 18].
+- **Original study set:** 10 programming videos (`3` `dev`, `7` `test`), single annotator (`A1`) on the saved boundary annotations (`boundaries_final.csv` had `67` boundaries: `22` `dev` + `45` `test`).
+- **Annotation audit (`Ctqi5Y4X-jA` vs. `drQK8ciCAjY`):** Audit showed that development video `Ctqi5Y4X-jA` (*How to Use Strings in Python - Python Tutorial for Beginners*, `dev`) and test video `drQK8ciCAjY` (*Learn Java in One Video - 15-minute Crash Course*, `test`) are distinct videos with different transcripts, but `Ctqi5Y4X-jA` had been assigned `drQK8ciCAjY`'s Java boundary timestamps and topic labels.
 - **Reconciled boundary count (`boundaries_audited_v2.csv`):** After correcting `Ctqi5Y4X-jA` to its Python Strings boundaries (`6` boundaries instead of `7`), the reconciled boundary count is **66 total (`21` `dev` + `45` `test`)**.
-- **Preserve prior outputs:** Keep `data/boundaries_final.csv` and earlier `results*` folders intact; write new runs to a separate output directory and record dataset SHA-256 hashes from `run_manifest.json`[cite: 4, 6, 10].
+- **Preserve prior outputs:** Keep `data/boundaries_final.csv` and earlier `results*` folders intact; write new runs to a separate output directory and record dataset SHA-256 hashes from `run_manifest.json`.
 
 ---
 
@@ -32,15 +32,15 @@ This directory contains the experimental code, dataset manifests/transcripts, an
 - **Dev selection & paired statistics:** Threshold (`[0.35, 0.45, 0.55]`) and fixed window (`[100, W, 250]`, where `W` is pooled mean segment words on `dev` semantic segments) are chosen on `dev` by highest mean of `(boundary_f1, mrr)` (tie-broken by `mrr`), then evaluated once on `test`. Paired differences (`semantic - fixed`) are summarised with Wilcoxon signed-rank p-values across the `7` test videos (interpret cautiously given small sample size).
 
 ### Tokenizer & Token-Limit Check
-- Word counts (`words` / `mean_segment_words`) **do not** guarantee staying within the embedding model's subword/WordPiece token limit (`all-MiniLM-L6-v2` has a max sequence length of 256 tokens). Verify actual tokenizer token counts and any truncation directly using the model's tokenizer before reporting token-limit compliance[cite: 6].
+- Word counts (`words` / `mean_segment_words`) **do not** guarantee staying within the embedding model's subword/WordPiece token limit (`all-MiniLM-L6-v2` has a max sequence length of 256 tokens). Verify actual tokenizer token counts and any truncation directly using the model's tokenizer before reporting token-limit compliance.
 
 ---
 
 ## 3. Environment & Reproducible Commands
 
-- **Recorded environment (`results_audited_v2/run_manifest.json`):** Python `3.13.7`, `sentence-transformers 3.3.1`, embedding model `all-MiniLM-L6-v2`.
+- **Recorded environment (`results_audited_v2/run_manifest.json`):** Python `3.13.7`, `sentence-transformers 3.3.1`, `scipy 1.17.1`, embedding model `all-MiniLM-L6-v2`.
 
-Run from `experiments/` without overwriting existing data or result directories[cite: 4, 10]:
+Run from `experiments/` without overwriting existing data or result directories:
 
 ```powershell
 # 1. Create audited data folder without modifying data/boundaries_final.csv
